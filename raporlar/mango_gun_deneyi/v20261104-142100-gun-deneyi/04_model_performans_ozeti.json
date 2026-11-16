@@ -1,0 +1,45 @@
+{
+    "test_goruntu_sayisi": 545,
+    "test_dogrulugu_guven_araligi95": [
+        0.386637519728668,
+        0.46942295382144206
+    ],
+    "otomatik_sonuc_dogrulugu_guven_araligi95": [
+        0.3956330387113636,
+        0.48152201267292344
+    ],
+    "test_dogrulugu": 0.42752293577981654,
+    "weighted_f1": 0.3769487470128802,
+    "guven_esigi": 0.5,
+    "deneysel_sinif_tahmini_sayisi": 0,
+    "otomatik_sonuc_sayisi": 509,
+    "otomatik_sonuc_orani": 0.9339449541284404,
+    "otomatik_sonuc_dogrulugu": 0.4381139489194499,
+    "incelemeye_giden": 36,
+    "otomatikten_gecen_yanlis": 286,
+    "yuksek_guvenli_yanlis_sayisi": 286,
+    "kategori_bazli": [
+        {
+            "kategori": "hastalik",
+            "kategori_adi": "Hastalık",
+            "sinif_sayisi": 5,
+            "destek": 545,
+            "tam_sinif_dogru": 233,
+            "tam_sinif_dogruluk": 0.42752293577981654,
+            "tam_sinif_alt_sinir95": 0.386637519728668,
+            "tam_sinif_ust_sinir95": 0.46942295382144206,
+            "tur_dogru": 479,
+            "tur_dogruluk": 0.8788990825688073,
+            "tur_alt_sinir95": 0.8488239063212153,
+            "tur_ust_sinir95": 0.9036700737269443,
+            "uyari": ""
+        }
+    ],
+    "model": "resnet18",
+    "plant_id": "mango_gun_deneyi",
+    "model_surumu": "v20261104-142100-gun-deneyi",
+    "grup_bazli_test_dogrulugu": 0.4619718309859155,
+    "test_grup_sayisi": 355,
+    "zayif_destekli_siniflar": [],
+    "degerlendirme_zamani": "2026-11-04T14:38:05"
+}

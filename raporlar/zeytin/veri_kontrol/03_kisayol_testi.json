@@ -1,0 +1,102 @@
+{
+  "genel": {
+    "ornek_sayisi": 3398,
+    "sinif_sayisi": 3,
+    "sans_duzeyi": 0.3333333333333333,
+    "cogunluk_sinifi_orani": 0.4293702177751619,
+    "kenar": {
+      "dogruluk": 0.6539140670982931,
+      "dengeli_dogruluk": 0.6466567580695389,
+      "fark": 0.3133234247362056,
+      "risk": "yüksek"
+    },
+    "tum_goruntu": {
+      "dogruluk": 0.6983519717480872,
+      "dengeli_dogruluk": 0.683518394382149,
+      "fark": 0.3501850610488157,
+      "risk": "yüksek"
+    },
+    "dengeli_dogruluk": 0.6466567580695389,
+    "fark": 0.3133234247362056,
+    "risk": "yüksek",
+    "grup_duyarli": true
+  },
+  "sinif_bazli": [
+    {
+      "sinif": "Halkalı yaprak lekesi (peacock spot)",
+      "destek": 1459,
+      "recall_yalniz_kenar_sayilariyla": 0.6956819739547635
+    },
+    {
+      "sinif": "Sağlıklı zeytin yaprağı",
+      "destek": 1049,
+      "recall_yalniz_kenar_sayilariyla": 0.6263107721639657
+    },
+    {
+      "sinif": "Zeytin akarı (aculus olearius)",
+      "destek": 890,
+      "recall_yalniz_kenar_sayilariyla": 0.6179775280898876
+    }
+  ],
+  "yuksek_riskli_cift_sayisi": 0,
+  "en_ayrisan_ciftler": [
+    {
+      "sinif_a": "Sağlıklı zeytin yaprağı",
+      "sinif_b": "Zeytin akarı (aculus olearius)",
+      "n_a": 1049,
+      "n_b": 890,
+      "dengeli_dogruluk": 0.78780165165326,
+      "dengeli_dogruluk_tum_goruntu": 0.7859127472927668,
+      "risk": "düşük",
+      "not": ""
+    },
+    {
+      "sinif_a": "Halkalı yaprak lekesi (peacock spot)",
+      "sinif_b": "Sağlıklı zeytin yaprağı",
+      "n_a": 1459,
+      "n_b": 1049,
+      "dengeli_dogruluk": 0.7604713128009246,
+      "dengeli_dogruluk_tum_goruntu": 0.8311558186229124,
+      "risk": "düşük",
+      "not": ""
+    },
+    {
+      "sinif_a": "Halkalı yaprak lekesi (peacock spot)",
+      "sinif_b": "Zeytin akarı (aculus olearius)",
+      "n_a": 1459,
+      "n_b": 890,
+      "dengeli_dogruluk": 0.7517181230795296,
+      "dengeli_dogruluk_tum_goruntu": 0.7580719439973509,
+      "risk": "düşük",
+      "not": ""
+    }
+  ],
+  "ozellikler": [
+    "tum_gri_ortalama",
+    "tum_gri_std",
+    "tum_koyu_disi_oran",
+    "tum_acik_oran",
+    "tum_kirmizi",
+    "tum_yesil",
+    "tum_mavi",
+    "tum_doygunluk",
+    "kenar_gri_ortalama",
+    "kenar_gri_std",
+    "kenar_koyu_disi_oran",
+    "kenar_acik_oran",
+    "kenar_kirmizi",
+    "kenar_yesil",
+    "kenar_mavi",
+    "kenar_doygunluk"
+  ],
+  "uyarilar": [],
+  "yorum": [
+    "Yalnızca görüntünün DÖRT KÖŞESİNİN (arka plan) genel parlaklık/renk sayılarıyla çalışan basit bir program dengeli doğrulukta %64.7 elde etti (şans düzeyi %33.3). Kısayol riski: yüksek.",
+    "Tüm görüntünün sayılarıyla (yaprak dahil) %68.4: bu kısmen meşru olabilir (hastalıklı yaprak gerçekten daha sarı/kahverengidir), yalnızca bilgi içindir."
+  ],
+  "oturum_analizi": {
+    "tarihi_olan_goruntu": 0,
+    "toplam": 3398,
+    "not": "EXIF çekim tarihi yok; oturum analizi yapılamadı."
+  }
+}

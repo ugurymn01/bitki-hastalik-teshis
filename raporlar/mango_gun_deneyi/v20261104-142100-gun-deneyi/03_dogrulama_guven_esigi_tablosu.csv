@@ -1,0 +1,11 @@
+﻿guven_esigi,otomatik_sonuc_sayisi,otomatik_sonuc_orani,otomatik_sonuc_dogrulugu,otomatik_dogruluk_alt_sinir95,incelemeye_giden,otomatikten_gecen_yanlis,yakalanan_yanlis_tahmin,incelemeye_giden_dogru_tahmin,secilen_esik,secim_nedeni
+0.5,520,1.0,1.0,0.9926664854414006,0,0,0,0,True,dogrulama_kumesinden_secildi
+0.55,520,1.0,1.0,0.9926664854414006,0,0,0,0,False,
+0.6,520,1.0,1.0,0.9926664854414006,0,0,0,0,False,
+0.65,520,1.0,1.0,0.9926664854414006,0,0,0,0,False,
+0.7,520,1.0,1.0,0.9926664854414006,0,0,0,0,False,
+0.75,520,1.0,1.0,0.9926664854414006,0,0,0,0,False,
+0.8,520,1.0,1.0,0.9926664854414006,0,0,0,0,False,
+0.85,520,1.0,1.0,0.9926664854414006,0,0,0,0,False,
+0.9,520,1.0,1.0,0.9926664854414006,0,0,0,0,False,
+0.95,520,1.0,1.0,0.9926664854414006,0,0,0,0,False,

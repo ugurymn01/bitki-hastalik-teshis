@@ -1,0 +1,225 @@
+{
+  "genel": {
+    "ornek_sayisi": 343,
+    "sinif_sayisi": 9,
+    "sans_duzeyi": 0.1111111111111111,
+    "cogunluk_sinifi_orani": 0.29737609329446063,
+    "kenar": {
+      "dogruluk": 0.23615160349854228,
+      "dengeli_dogruluk": 0.25755053414899964,
+      "fark": 0.14643942303788854,
+      "risk": "düşük"
+    },
+    "tum_goruntu": {
+      "dogruluk": 0.3935860058309038,
+      "dengeli_dogruluk": 0.41204232810948427,
+      "fark": 0.30093121699837316,
+      "risk": "yüksek"
+    },
+    "dengeli_dogruluk": 0.25755053414899964,
+    "fark": 0.14643942303788854,
+    "risk": "düşük",
+    "grup_duyarli": true
+  },
+  "sinif_bazli": [
+    {
+      "sinif": "Azot eksikliği",
+      "destek": 39,
+      "recall_yalniz_kenar_sayilariyla": 0.05128205128205128
+    },
+    {
+      "sinif": "Azot ve magnezyum eksikliği",
+      "destek": 34,
+      "recall_yalniz_kenar_sayilariyla": 0.4117647058823529
+    },
+    {
+      "sinif": "Azot ve potasyum eksikliği",
+      "destek": 102,
+      "recall_yalniz_kenar_sayilariyla": 0.18627450980392157
+    },
+    {
+      "sinif": "Mildiyö hastalığı",
+      "destek": 28,
+      "recall_yalniz_kenar_sayilariyla": 0.17857142857142858
+    },
+    {
+      "sinif": "Potasyum eksikliği",
+      "destek": 30,
+      "recall_yalniz_kenar_sayilariyla": 0.4
+    },
+    {
+      "sinif": "Sağlıklı su kabağı yaprağı",
+      "destek": 31,
+      "recall_yalniz_kenar_sayilariyla": 0.0
+    },
+    {
+      "sinif": "Yaprak lekesi hastalığı",
+      "destek": 28,
+      "recall_yalniz_kenar_sayilariyla": 0.5357142857142857
+    },
+    {
+      "sinif": "Yaprak piresi ve akar zararı",
+      "destek": 28,
+      "recall_yalniz_kenar_sayilariyla": 0.25
+    },
+    {
+      "sinif": "Yaprak piresi zararı",
+      "destek": 23,
+      "recall_yalniz_kenar_sayilariyla": 0.30434782608695654
+    }
+  ],
+  "yuksek_riskli_cift_sayisi": 1,
+  "en_ayrisan_ciftler": [
+    {
+      "sinif_a": "Yaprak lekesi hastalığı",
+      "sinif_b": "Yaprak piresi ve akar zararı",
+      "n_a": 28,
+      "n_b": 28,
+      "dengeli_dogruluk": 0.9107142857142858,
+      "dengeli_dogruluk_tum_goruntu": 0.8928571428571429,
+      "risk": "yüksek",
+      "not": "küçük örnek: sonuç gürültülü"
+    },
+    {
+      "sinif_a": "Yaprak piresi ve akar zararı",
+      "sinif_b": "Yaprak piresi zararı",
+      "n_a": 28,
+      "n_b": 23,
+      "dengeli_dogruluk": 0.827639751552795,
+      "dengeli_dogruluk_tum_goruntu": 0.6972049689440993,
+      "risk": "orta",
+      "not": "küçük örnek: sonuç gürültülü"
+    },
+    {
+      "sinif_a": "Azot ve magnezyum eksikliği",
+      "sinif_b": "Yaprak piresi zararı",
+      "n_a": 34,
+      "n_b": 23,
+      "dengeli_dogruluk": 0.8241687979539642,
+      "dengeli_dogruluk_tum_goruntu": 0.9635549872122762,
+      "risk": "orta",
+      "not": "küçük örnek: sonuç gürültülü"
+    },
+    {
+      "sinif_a": "Potasyum eksikliği",
+      "sinif_b": "Yaprak piresi ve akar zararı",
+      "n_a": 30,
+      "n_b": 28,
+      "dengeli_dogruluk": 0.7952380952380952,
+      "dengeli_dogruluk_tum_goruntu": 0.9130952380952382,
+      "risk": "düşük",
+      "not": "küçük örnek: sonuç gürültülü"
+    },
+    {
+      "sinif_a": "Azot ve magnezyum eksikliği",
+      "sinif_b": "Yaprak lekesi hastalığı",
+      "n_a": 34,
+      "n_b": 28,
+      "dengeli_dogruluk": 0.7867647058823529,
+      "dengeli_dogruluk_tum_goruntu": 0.9348739495798319,
+      "risk": "düşük",
+      "not": "küçük örnek: sonuç gürültülü"
+    },
+    {
+      "sinif_a": "Azot ve magnezyum eksikliği",
+      "sinif_b": "Mildiyö hastalığı",
+      "n_a": 34,
+      "n_b": 28,
+      "dengeli_dogruluk": 0.7867647058823529,
+      "dengeli_dogruluk_tum_goruntu": 0.9348739495798319,
+      "risk": "düşük",
+      "not": "küçük örnek: sonuç gürültülü"
+    },
+    {
+      "sinif_a": "Azot ve potasyum eksikliği",
+      "sinif_b": "Yaprak lekesi hastalığı",
+      "n_a": 102,
+      "n_b": 28,
+      "dengeli_dogruluk": 0.7804621848739496,
+      "dengeli_dogruluk_tum_goruntu": 0.8585434173669468,
+      "risk": "düşük",
+      "not": "küçük örnek: sonuç gürültülü"
+    },
+    {
+      "sinif_a": "Azot ve magnezyum eksikliği",
+      "sinif_b": "Potasyum eksikliği",
+      "n_a": 34,
+      "n_b": 30,
+      "dengeli_dogruluk": 0.7598039215686274,
+      "dengeli_dogruluk_tum_goruntu": 0.9225490196078432,
+      "risk": "düşük",
+      "not": ""
+    }
+  ],
+  "ozellikler": [
+    "tum_gri_ortalama",
+    "tum_gri_std",
+    "tum_koyu_disi_oran",
+    "tum_acik_oran",
+    "tum_kirmizi",
+    "tum_yesil",
+    "tum_mavi",
+    "tum_doygunluk",
+    "kenar_gri_ortalama",
+    "kenar_gri_std",
+    "kenar_koyu_disi_oran",
+    "kenar_acik_oran",
+    "kenar_kirmizi",
+    "kenar_yesil",
+    "kenar_mavi",
+    "kenar_doygunluk"
+  ],
+  "uyarilar": [],
+  "yorum": [
+    "Yalnızca görüntünün DÖRT KÖŞESİNİN (arka plan) genel parlaklık/renk sayılarıyla çalışan basit bir program dengeli doğrulukta %25.8 elde etti (şans düzeyi %11.1). Kısayol riski: düşük.",
+    "Tüm görüntünün sayılarıyla (yaprak dahil) %41.2: bu kısmen meşru olabilir (hastalıklı yaprak gerçekten daha sarı/kahverengidir), yalnızca bilgi içindir.",
+    "Yalnızca arka plan sayılarıyla %90 ve üzeri ayrışan sınıf çiftleri var: Yaprak lekesi hastalığı/Yaprak piresi ve akar zararı (%91). Bu çiftlerde yüksek model doğruluğu hastalık/zararlı bilgisinden değil çekim koşulundan gelebilir."
+  ],
+  "oturum_analizi": {
+    "tarihi_olan_goruntu": 278,
+    "toplam": 343,
+    "aylar_sinif_bazli": {
+      "Azot eksikliği": {
+        "2022-08": 39
+      },
+      "Azot ve magnezyum eksikliği": {
+        "2022-08": 34
+      },
+      "Azot ve potasyum eksikliği": {
+        "2022-08": 102
+      },
+      "Mildiyö hastalığı": {
+        "2022-08": 15
+      },
+      "Potasyum eksikliği": {
+        "2022-08": 12,
+        "2023-05": 5
+      },
+      "Sağlıklı su kabağı yaprağı": {
+        "2022-08": 31
+      },
+      "Yaprak lekesi hastalığı": {
+        "2022-08": 14
+      },
+      "Yaprak piresi ve akar zararı": {
+        "2022-08": 15
+      },
+      "Yaprak piresi zararı": {
+        "2022-08": 11
+      }
+    },
+    "metadata_eksik_oran_sinif_bazli": {
+      "Azot eksikliği": 0.0,
+      "Azot ve magnezyum eksikliği": 0.0,
+      "Azot ve potasyum eksikliği": 0.0,
+      "Mildiyö hastalığı": 0.4642857142857143,
+      "Potasyum eksikliği": 0.43333333333333335,
+      "Sağlıklı su kabağı yaprağı": 0.0,
+      "Yaprak lekesi hastalığı": 0.5,
+      "Yaprak piresi ve akar zararı": 0.4642857142857143,
+      "Yaprak piresi zararı": 0.5217391304347826
+    },
+    "ayrik_donemli_ciftler": [],
+    "metadata_eksikligi_sinifa_bagli": true
+  }
+}

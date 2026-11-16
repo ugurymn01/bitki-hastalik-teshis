@@ -1,0 +1,19 @@
+{
+  "plant_id": "narenciye",
+  "toplam_goruntu_sayisi": 428,
+  "sinif_dagilimi": {
+    "Narenciye siyah lekesi": 2,
+    "Sağlıklı narenciye yaprağı": 426
+  },
+  "atlananlar": {
+    "dis_kume_icinde_birebir_tekrar": 1,
+    "sinif_modelde_yok:Melanose": 13
+  },
+  "uyarilar": [
+    "Küme dengesiz: görüntülerin %100'i 'Sağlıklı narenciye yaprağı'. Genel doğruluk yanıltıcı olur; hastalık sınıfları için bu küme yetersizdir (sınıf bazlı sonuçlara bakın).",
+    "Dış kümede hiç örneği olmayan sınıflar: ['Narenciye kanseri', 'Narenciye yeşillenme hastalığı (HLB)']"
+  ],
+  "ana_bolme_csv": "veri\\islenmis\\narenciye\\narenciye_grup_tabanli_bolumler_v2.csv",
+  "dis_dogrulama_csv": "veri\\islenmis\\narenciye\\narenciye_dis_dogrulama.csv",
+  "dry_run": false
+}

@@ -1,0 +1,49 @@
+{
+    "bitki": "Zeytin Yaprağı Hastalık ve Zararlı",
+    "plant_id": "zeytin",
+    "toplam_goruntu": 3398,
+    "toplam_sinif": 3,
+    "toplam_benzerlik_grubu": 2454,
+    "birden_fazla_goruntulu_grup": 553,
+    "en_buyuk_grup": 76,
+    "bolum_sayilari": {
+        "egitim": 2378,
+        "dogrulama": 511,
+        "test": 509
+    },
+    "goruntu_boyutu": 224,
+    "on_isleme": {
+        "crop_leaf": false,
+        "pad_to_square": true,
+        "pad_color": [
+            255,
+            255,
+            255
+        ],
+        "leaf_saturation_threshold": 30,
+        "leaf_margin_ratio": 0.08,
+        "leaf_max_side": 600
+    },
+    "artirma": {
+        "horizontal_flip": true,
+        "vertical_flip": false,
+        "rotation_degrees": 0,
+        "color_jitter": false
+    },
+    "uyarilar": [
+        "70 yakın görüntü çiftinin etiketleri farklı (olası etiket çelişkisi)."
+    ],
+    "yakin_komsu_kontrolu": {
+        "yakin_cift_sayisi": 0,
+        "etkilenen_goruntu_sayisi": 0,
+        "bolum_ciftleri": {},
+        "test_goruntusu_etkilenen": 0,
+        "dhash_esigi": 4,
+        "phash_esigi": 8,
+        "embedding_esigi": 0.965,
+        "farkli_sinifli_yakin_cift": 70,
+        "test_goruntu_sayisi": 509,
+        "politika": "error"
+    },
+    "olusturma": "2026-11-04T15:08:38"
+}

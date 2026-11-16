@@ -1,0 +1,9 @@
+﻿sinif_indeksi,sinif,turkce_sinif,egitim_goruntu_sayisi,sinif_agirligi,egitimde_kullanildi
+0,anthracnose,Antraknoz (anthracnose),157,1.9514331210191083,True
+1,bacterialspot,Bakteriyel yaprak lekesi (bacterial spot),140,2.188392857142857,True
+2,curl,Yaprak kıvırcıklığı (curl),522,0.5869252873563219,True
+3,healthy,Sağlıklı papaya yaprağı,412,0.743628640776699,True
+4,mealybug,Unlu bit zararı (mealybug),128,2.3935546875,True
+5,mite_disease,Akar zararı (mite disease),368,0.8325407608695652,True
+6,mosaic,Mozaik hastalığı (mosaic),364,0.8416895604395604,True
+7,ringspot,Halkalı leke hastalığı (ringspot),360,0.8510416666666667,True

@@ -1,0 +1,490 @@
+{
+  "genel": {
+    "ornek_sayisi": 2489,
+    "sinif_sayisi": 7,
+    "sans_duzeyi": 0.14285714285714285,
+    "cogunluk_sinifi_orani": 0.24347127360385698,
+    "kenar": {
+      "dogruluk": 0.6376054640417839,
+      "dengeli_dogruluk": 0.5644883386344618,
+      "fark": 0.42163119577731895,
+      "risk": "yüksek"
+    },
+    "tum_goruntu": {
+      "dogruluk": 0.7689835275210928,
+      "dengeli_dogruluk": 0.7076077516122596,
+      "fark": 0.5647506087551168,
+      "risk": "yüksek"
+    },
+    "dengeli_dogruluk": 0.5644883386344618,
+    "fark": 0.42163119577731895,
+    "risk": "yüksek",
+    "grup_duyarli": true
+  },
+  "sinif_bazli": [
+    {
+      "sinif": "Antraknoz meyve çürüklüğü",
+      "destek": 97,
+      "recall_yalniz_kenar_sayilariyla": 0.4020618556701031
+    },
+    {
+      "sinif": "Gri küf (gray mold)",
+      "destek": 475,
+      "recall_yalniz_kenar_sayilariyla": 0.7157894736842105
+    },
+    {
+      "sinif": "Köşeli yaprak lekesi (angular leafspot)",
+      "destek": 435,
+      "recall_yalniz_kenar_sayilariyla": 0.5862068965517241
+    },
+    {
+      "sinif": "Külleme (meyve)",
+      "destek": 134,
+      "recall_yalniz_kenar_sayilariyla": 0.22388059701492538
+    },
+    {
+      "sinif": "Külleme (yaprak)",
+      "destek": 533,
+      "recall_yalniz_kenar_sayilariyla": 0.7711069418386491
+    },
+    {
+      "sinif": "Yaprak lekesi (leaf spot)",
+      "destek": 606,
+      "recall_yalniz_kenar_sayilariyla": 0.6303630363036303
+    },
+    {
+      "sinif": "Çiçek yanıklığı (blossom blight)",
+      "destek": 209,
+      "recall_yalniz_kenar_sayilariyla": 0.6220095693779905
+    }
+  ],
+  "yuksek_riskli_cift_sayisi": 3,
+  "en_ayrisan_ciftler": [
+    {
+      "sinif_a": "Antraknoz meyve çürüklüğü",
+      "sinif_b": "Çiçek yanıklığı (blossom blight)",
+      "n_a": 97,
+      "n_b": 209,
+      "dengeli_dogruluk": 0.9228777191338233,
+      "dengeli_dogruluk_tum_goruntu": 0.9626350318157155,
+      "risk": "yüksek",
+      "not": ""
+    },
+    {
+      "sinif_a": "Gri küf (gray mold)",
+      "sinif_b": "Külleme (yaprak)",
+      "n_a": 475,
+      "n_b": 533,
+      "dengeli_dogruluk": 0.9135321417991508,
+      "dengeli_dogruluk_tum_goruntu": 0.956755208847635,
+      "risk": "yüksek",
+      "not": ""
+    },
+    {
+      "sinif_a": "Antraknoz meyve çürüklüğü",
+      "sinif_b": "Külleme (yaprak)",
+      "n_a": 97,
+      "n_b": 533,
+      "dengeli_dogruluk": 0.9123517920349703,
+      "dengeli_dogruluk_tum_goruntu": 0.9667221136921916,
+      "risk": "yüksek",
+      "not": ""
+    },
+    {
+      "sinif_a": "Külleme (meyve)",
+      "sinif_b": "Çiçek yanıklığı (blossom blight)",
+      "n_a": 134,
+      "n_b": 209,
+      "dengeli_dogruluk": 0.8988609583660645,
+      "dengeli_dogruluk_tum_goruntu": 0.9553131471827465,
+      "risk": "orta",
+      "not": ""
+    },
+    {
+      "sinif_a": "Külleme (meyve)",
+      "sinif_b": "Külleme (yaprak)",
+      "n_a": 134,
+      "n_b": 533,
+      "dengeli_dogruluk": 0.8859945114950576,
+      "dengeli_dogruluk_tum_goruntu": 0.9420906723418554,
+      "risk": "orta",
+      "not": ""
+    },
+    {
+      "sinif_a": "Köşeli yaprak lekesi (angular leafspot)",
+      "sinif_b": "Çiçek yanıklığı (blossom blight)",
+      "n_a": 435,
+      "n_b": 209,
+      "dengeli_dogruluk": 0.883897046691965,
+      "dengeli_dogruluk_tum_goruntu": 0.9504152230105043,
+      "risk": "orta",
+      "not": ""
+    },
+    {
+      "sinif_a": "Köşeli yaprak lekesi (angular leafspot)",
+      "sinif_b": "Külleme (yaprak)",
+      "n_a": 435,
+      "n_b": 533,
+      "dengeli_dogruluk": 0.8818571952297772,
+      "dengeli_dogruluk_tum_goruntu": 0.955224170278838,
+      "risk": "orta",
+      "not": ""
+    },
+    {
+      "sinif_a": "Külleme (yaprak)",
+      "sinif_b": "Yaprak lekesi (leaf spot)",
+      "n_a": 533,
+      "n_b": 606,
+      "dengeli_dogruluk": 0.8598164694518232,
+      "dengeli_dogruluk_tum_goruntu": 0.925008823584047,
+      "risk": "orta",
+      "not": ""
+    }
+  ],
+  "ozellikler": [
+    "tum_gri_ortalama",
+    "tum_gri_std",
+    "tum_koyu_disi_oran",
+    "tum_acik_oran",
+    "tum_kirmizi",
+    "tum_yesil",
+    "tum_mavi",
+    "tum_doygunluk",
+    "kenar_gri_ortalama",
+    "kenar_gri_std",
+    "kenar_koyu_disi_oran",
+    "kenar_acik_oran",
+    "kenar_kirmizi",
+    "kenar_yesil",
+    "kenar_mavi",
+    "kenar_doygunluk"
+  ],
+  "uyarilar": [],
+  "yorum": [
+    "Yalnızca görüntünün DÖRT KÖŞESİNİN (arka plan) genel parlaklık/renk sayılarıyla çalışan basit bir program dengeli doğrulukta %56.4 elde etti (şans düzeyi %14.3). Kısayol riski: yüksek.",
+    "Tüm görüntünün sayılarıyla (yaprak dahil) %70.8: bu kısmen meşru olabilir (hastalıklı yaprak gerçekten daha sarı/kahverengidir), yalnızca bilgi içindir.",
+    "Yalnızca arka plan sayılarıyla %90 ve üzeri ayrışan sınıf çiftleri var: Antraknoz meyve çürüklüğü/Çiçek yanıklığı (blossom blight) (%92), Gri küf (gray mold)/Külleme (yaprak) (%91), Antraknoz meyve çürüklüğü/Külleme (yaprak) (%91). Bu çiftlerde yüksek model doğruluğu hastalık/zararlı bilgisinden değil çekim koşulundan gelebilir."
+  ],
+  "oturum_analizi": {
+    "tarihi_olan_goruntu": 2044,
+    "toplam": 2489,
+    "aylar_sinif_bazli": {
+      "Antraknoz meyve çürüklüğü": {
+        "2005-02": 1,
+        "2010-03": 1,
+        "2011-07": 1,
+        "2012-05": 1,
+        "2014-04": 1,
+        "2014-05": 1,
+        "2015-03": 1,
+        "2018-06": 2
+      },
+      "Gri küf (gray mold)": {
+        "2004-09": 1,
+        "2005-02": 1,
+        "2005-03": 1,
+        "2007-12": 1,
+        "2009-01": 2,
+        "2010-03": 3,
+        "2012-01": 2,
+        "2012-11": 2,
+        "2013-06": 2,
+        "2013-11": 1,
+        "2014-10": 2,
+        "2015-06": 2,
+        "2015-12": 1,
+        "2016-12": 2,
+        "2018-03": 2,
+        "2018-11": 4,
+        "2020-03": 31,
+        "2020-04": 313
+      },
+      "Köşeli yaprak lekesi (angular leafspot)": {
+        "2005-10": 1,
+        "2017-03": 370
+      },
+      "Külleme (meyve)": {
+        "2006-03": 2,
+        "2007-05": 20,
+        "2008-04": 1,
+        "2008-05": 1,
+        "2012-02": 1,
+        "2014-10": 1,
+        "2019-07": 3,
+        "2019-12": 21,
+        "2020-01": 7,
+        "2020-02": 6,
+        "2020-05": 27
+      },
+      "Külleme (yaprak)": {
+        "2019-07": 533
+      },
+      "Yaprak lekesi (leaf spot)": {
+        "2005-10": 1,
+        "2008-01": 1,
+        "2008-10": 5,
+        "2016-07": 451,
+        "2017-01": 1
+      },
+      "Çiçek yanıklığı (blossom blight)": {
+        "2016-01": 1,
+        "2016-04": 208
+      }
+    },
+    "metadata_eksik_oran_sinif_bazli": {
+      "Antraknoz meyve çürüklüğü": 0.9690721649484536,
+      "Gri küf (gray mold)": 0.23789473684210527,
+      "Köşeli yaprak lekesi (angular leafspot)": 0.14942528735632185,
+      "Külleme (meyve)": 0.34328358208955223,
+      "Külleme (yaprak)": 0.0,
+      "Yaprak lekesi (leaf spot)": 0.25577557755775576,
+      "Çiçek yanıklığı (blossom blight)": 0.0
+    },
+    "ayrik_donemli_ciftler": [
+      {
+        "sinif_a": "Gri küf (gray mold)",
+        "sinif_b": "Köşeli yaprak lekesi (angular leafspot)",
+        "aylar_a": [
+          "2004-09",
+          "2005-02",
+          "2005-03",
+          "2007-12",
+          "2009-01",
+          "2010-03",
+          "2012-01",
+          "2012-11",
+          "2013-06",
+          "2013-11",
+          "2014-10",
+          "2015-06",
+          "2015-12",
+          "2016-12",
+          "2018-03",
+          "2018-11",
+          "2020-03",
+          "2020-04"
+        ],
+        "aylar_b": [
+          "2005-10",
+          "2017-03"
+        ]
+      },
+      {
+        "sinif_a": "Gri küf (gray mold)",
+        "sinif_b": "Külleme (yaprak)",
+        "aylar_a": [
+          "2004-09",
+          "2005-02",
+          "2005-03",
+          "2007-12",
+          "2009-01",
+          "2010-03",
+          "2012-01",
+          "2012-11",
+          "2013-06",
+          "2013-11",
+          "2014-10",
+          "2015-06",
+          "2015-12",
+          "2016-12",
+          "2018-03",
+          "2018-11",
+          "2020-03",
+          "2020-04"
+        ],
+        "aylar_b": [
+          "2019-07"
+        ]
+      },
+      {
+        "sinif_a": "Gri küf (gray mold)",
+        "sinif_b": "Yaprak lekesi (leaf spot)",
+        "aylar_a": [
+          "2004-09",
+          "2005-02",
+          "2005-03",
+          "2007-12",
+          "2009-01",
+          "2010-03",
+          "2012-01",
+          "2012-11",
+          "2013-06",
+          "2013-11",
+          "2014-10",
+          "2015-06",
+          "2015-12",
+          "2016-12",
+          "2018-03",
+          "2018-11",
+          "2020-03",
+          "2020-04"
+        ],
+        "aylar_b": [
+          "2005-10",
+          "2008-01",
+          "2008-10",
+          "2016-07",
+          "2017-01"
+        ]
+      },
+      {
+        "sinif_a": "Gri küf (gray mold)",
+        "sinif_b": "Çiçek yanıklığı (blossom blight)",
+        "aylar_a": [
+          "2004-09",
+          "2005-02",
+          "2005-03",
+          "2007-12",
+          "2009-01",
+          "2010-03",
+          "2012-01",
+          "2012-11",
+          "2013-06",
+          "2013-11",
+          "2014-10",
+          "2015-06",
+          "2015-12",
+          "2016-12",
+          "2018-03",
+          "2018-11",
+          "2020-03",
+          "2020-04"
+        ],
+        "aylar_b": [
+          "2016-01",
+          "2016-04"
+        ]
+      },
+      {
+        "sinif_a": "Köşeli yaprak lekesi (angular leafspot)",
+        "sinif_b": "Külleme (meyve)",
+        "aylar_a": [
+          "2005-10",
+          "2017-03"
+        ],
+        "aylar_b": [
+          "2006-03",
+          "2007-05",
+          "2008-04",
+          "2008-05",
+          "2012-02",
+          "2014-10",
+          "2019-07",
+          "2019-12",
+          "2020-01",
+          "2020-02",
+          "2020-05"
+        ]
+      },
+      {
+        "sinif_a": "Köşeli yaprak lekesi (angular leafspot)",
+        "sinif_b": "Külleme (yaprak)",
+        "aylar_a": [
+          "2005-10",
+          "2017-03"
+        ],
+        "aylar_b": [
+          "2019-07"
+        ]
+      },
+      {
+        "sinif_a": "Köşeli yaprak lekesi (angular leafspot)",
+        "sinif_b": "Çiçek yanıklığı (blossom blight)",
+        "aylar_a": [
+          "2005-10",
+          "2017-03"
+        ],
+        "aylar_b": [
+          "2016-01",
+          "2016-04"
+        ]
+      },
+      {
+        "sinif_a": "Külleme (meyve)",
+        "sinif_b": "Yaprak lekesi (leaf spot)",
+        "aylar_a": [
+          "2006-03",
+          "2007-05",
+          "2008-04",
+          "2008-05",
+          "2012-02",
+          "2014-10",
+          "2019-07",
+          "2019-12",
+          "2020-01",
+          "2020-02",
+          "2020-05"
+        ],
+        "aylar_b": [
+          "2005-10",
+          "2008-01",
+          "2008-10",
+          "2016-07",
+          "2017-01"
+        ]
+      },
+      {
+        "sinif_a": "Külleme (meyve)",
+        "sinif_b": "Çiçek yanıklığı (blossom blight)",
+        "aylar_a": [
+          "2006-03",
+          "2007-05",
+          "2008-04",
+          "2008-05",
+          "2012-02",
+          "2014-10",
+          "2019-07",
+          "2019-12",
+          "2020-01",
+          "2020-02",
+          "2020-05"
+        ],
+        "aylar_b": [
+          "2016-01",
+          "2016-04"
+        ]
+      },
+      {
+        "sinif_a": "Külleme (yaprak)",
+        "sinif_b": "Yaprak lekesi (leaf spot)",
+        "aylar_a": [
+          "2019-07"
+        ],
+        "aylar_b": [
+          "2005-10",
+          "2008-01",
+          "2008-10",
+          "2016-07",
+          "2017-01"
+        ]
+      },
+      {
+        "sinif_a": "Külleme (yaprak)",
+        "sinif_b": "Çiçek yanıklığı (blossom blight)",
+        "aylar_a": [
+          "2019-07"
+        ],
+        "aylar_b": [
+          "2016-01",
+          "2016-04"
+        ]
+      },
+      {
+        "sinif_a": "Yaprak lekesi (leaf spot)",
+        "sinif_b": "Çiçek yanıklığı (blossom blight)",
+        "aylar_a": [
+          "2005-10",
+          "2008-01",
+          "2008-10",
+          "2016-07",
+          "2017-01"
+        ],
+        "aylar_b": [
+          "2016-01",
+          "2016-04"
+        ]
+      }
+    ],
+    "metadata_eksikligi_sinifa_bagli": true
+  }
+}

@@ -1,0 +1,12 @@
+{
+    "model": "ResNet18",
+    "test_goruntu_sayisi": 268,
+    "test_dogrulugu": 0.8582089552238806,
+    "weighted_f1": 0.8571382273146391,
+    "grup_bazli_test_dogrulugu": 0.852,
+    "guven_esigi": 0.7,
+    "otomatik_sonuc_sayisi": 220,
+    "otomatik_sonuc_orani": 0.8208955223880597,
+    "otomatik_sonuc_dogrulugu": 0.9318181818181818,
+    "incelemeye_giden": 48
+}

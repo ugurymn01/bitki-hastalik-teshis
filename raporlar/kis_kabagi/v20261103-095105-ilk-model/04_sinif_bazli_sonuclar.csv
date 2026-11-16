@@ -1,0 +1,8 @@
+﻿sinif_indeksi,turkce_sinif,destek,dogru,duyarlilik_recall,recall_alt_sinir95,recall_ust_sinir95,kesinlik_precision,uyari
+0,Sağlıklı kış kabağı yaprağı,12,5,0.4166666666666667,0.19325746190524656,0.6804926643446272,0.3333333333333333,destek < 20: bu sınıfın sonucu istatistiksel olarak zayıf
+1,Potasyum eksikliği,44,26,0.5909090909090909,0.44409492646606574,0.7231235612099317,0.6046511627906976,
+2,Potasyum ve magnezyum eksikliği,8,6,0.75,0.40926987910258916,0.9285223111419724,0.46153846153846156,destek < 20: bu sınıfın sonucu istatistiksel olarak zayıf
+3,Azot eksikliği,9,1,0.1111111111111111,0.019890371327130535,0.4350062147680601,0.2,destek < 20: bu sınıfın sonucu istatistiksel olarak zayıf
+4,Azot ve potasyum eksikliği,58,41,0.7068965517241379,0.5798685554332221,0.8082197217135527,0.7884615384615384,
+5,Azot ve magnezyum eksikliği,6,3,0.5,0.18761280689940868,0.8123871931005913,0.5,destek < 20: bu sınıfın sonucu istatistiksel olarak zayıf
+6,Külleme hastalığı,12,10,0.8333333333333334,0.5519636426153274,0.9530358523851776,0.6666666666666666,destek < 20: bu sınıfın sonucu istatistiksel olarak zayıf

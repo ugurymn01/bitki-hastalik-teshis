@@ -1,0 +1,10 @@
+﻿sinif_indeksi,sinif,turkce_sinif,egitim_goruntu_sayisi,sinif_agirligi,egitimde_kullanildi
+0,healthy,Sağlıklı patlıcan yaprağı,64,0.8315972222222222,True
+1,eb,Epilachna böceği zararı,52,1.0235042735042734,True
+2,fb,Pire böceği zararı,25,2.128888888888889,True
+3,jas,Yaprak piresi zararı,24,2.2175925925925926,True
+4,k,Potasyum eksikliği,73,0.7290715372907154,True
+5,mit,Akar zararı,53,1.0041928721174005,True
+6,mit_eb,Akar ve Epilachna böceği zararı,67,0.7943615257048093,True
+7,n,Azot eksikliği,47,1.132387706855792,True
+8,n_k,Azot ve potasyum eksikliği,74,0.7192192192192193,True

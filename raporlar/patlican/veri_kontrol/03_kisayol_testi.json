@@ -1,0 +1,231 @@
+{
+  "genel": {
+    "ornek_sayisi": 683,
+    "sinif_sayisi": 9,
+    "sans_duzeyi": 0.1111111111111111,
+    "cogunluk_sinifi_orani": 0.15519765739385066,
+    "kenar": {
+      "dogruluk": 0.3806734992679356,
+      "dengeli_dogruluk": 0.38335962521950334,
+      "fark": 0.27224851410839224,
+      "risk": "yüksek"
+    },
+    "tum_goruntu": {
+      "dogruluk": 0.3923865300146413,
+      "dengeli_dogruluk": 0.3951046012708115,
+      "fark": 0.2839934901597004,
+      "risk": "yüksek"
+    },
+    "dengeli_dogruluk": 0.38335962521950334,
+    "fark": 0.27224851410839224,
+    "risk": "yüksek",
+    "grup_duyarli": true
+  },
+  "sinif_bazli": [
+    {
+      "sinif": "Akar ve Epilachna böceği zararı",
+      "destek": 95,
+      "recall_yalniz_kenar_sayilariyla": 0.47368421052631576
+    },
+    {
+      "sinif": "Akar zararı",
+      "destek": 75,
+      "recall_yalniz_kenar_sayilariyla": 0.2
+    },
+    {
+      "sinif": "Azot eksikliği",
+      "destek": 67,
+      "recall_yalniz_kenar_sayilariyla": 0.6119402985074627
+    },
+    {
+      "sinif": "Azot ve potasyum eksikliği",
+      "destek": 106,
+      "recall_yalniz_kenar_sayilariyla": 0.2169811320754717
+    },
+    {
+      "sinif": "Epilachna böceği zararı",
+      "destek": 74,
+      "recall_yalniz_kenar_sayilariyla": 0.33783783783783783
+    },
+    {
+      "sinif": "Pire böceği zararı",
+      "destek": 36,
+      "recall_yalniz_kenar_sayilariyla": 0.4166666666666667
+    },
+    {
+      "sinif": "Potasyum eksikliği",
+      "destek": 105,
+      "recall_yalniz_kenar_sayilariyla": 0.41904761904761906
+    },
+    {
+      "sinif": "Sağlıklı patlıcan yaprağı",
+      "destek": 91,
+      "recall_yalniz_kenar_sayilariyla": 0.45054945054945056
+    },
+    {
+      "sinif": "Yaprak piresi zararı",
+      "destek": 34,
+      "recall_yalniz_kenar_sayilariyla": 0.3235294117647059
+    }
+  ],
+  "yuksek_riskli_cift_sayisi": 7,
+  "en_ayrisan_ciftler": [
+    {
+      "sinif_a": "Akar ve Epilachna böceği zararı",
+      "sinif_b": "Pire böceği zararı",
+      "n_a": 95,
+      "n_b": 36,
+      "dengeli_dogruluk": 0.9425438596491228,
+      "dengeli_dogruluk_tum_goruntu": 0.9406432748538012,
+      "risk": "yüksek",
+      "not": ""
+    },
+    {
+      "sinif_a": "Azot eksikliği",
+      "sinif_b": "Pire böceği zararı",
+      "n_a": 67,
+      "n_b": 36,
+      "dengeli_dogruluk": 0.9338723051409619,
+      "dengeli_dogruluk_tum_goruntu": 0.9701492537313433,
+      "risk": "yüksek",
+      "not": ""
+    },
+    {
+      "sinif_a": "Akar ve Epilachna böceği zararı",
+      "sinif_b": "Azot eksikliği",
+      "n_a": 95,
+      "n_b": 67,
+      "dengeli_dogruluk": 0.9319717203456402,
+      "dengeli_dogruluk_tum_goruntu": 0.8450903377847604,
+      "risk": "yüksek",
+      "not": ""
+    },
+    {
+      "sinif_a": "Akar ve Epilachna böceği zararı",
+      "sinif_b": "Potasyum eksikliği",
+      "n_a": 95,
+      "n_b": 105,
+      "dengeli_dogruluk": 0.925062656641604,
+      "dengeli_dogruluk_tum_goruntu": 0.9145363408521303,
+      "risk": "yüksek",
+      "not": ""
+    },
+    {
+      "sinif_a": "Azot eksikliği",
+      "sinif_b": "Potasyum eksikliği",
+      "n_a": 67,
+      "n_b": 105,
+      "dengeli_dogruluk": 0.9171286425017768,
+      "dengeli_dogruluk_tum_goruntu": 0.9225302061122957,
+      "risk": "yüksek",
+      "not": ""
+    },
+    {
+      "sinif_a": "Akar ve Epilachna böceği zararı",
+      "sinif_b": "Azot ve potasyum eksikliği",
+      "n_a": 95,
+      "n_b": 106,
+      "dengeli_dogruluk": 0.9165342601787487,
+      "dengeli_dogruluk_tum_goruntu": 0.8466732869910626,
+      "risk": "yüksek",
+      "not": ""
+    },
+    {
+      "sinif_a": "Epilachna böceği zararı",
+      "sinif_b": "Pire böceği zararı",
+      "n_a": 74,
+      "n_b": 36,
+      "dengeli_dogruluk": 0.9035285285285286,
+      "dengeli_dogruluk_tum_goruntu": 0.8626126126126126,
+      "risk": "yüksek",
+      "not": ""
+    },
+    {
+      "sinif_a": "Akar zararı",
+      "sinif_b": "Pire böceği zararı",
+      "n_a": 75,
+      "n_b": 36,
+      "dengeli_dogruluk": 0.8983333333333333,
+      "dengeli_dogruluk_tum_goruntu": 0.9188888888888889,
+      "risk": "orta",
+      "not": ""
+    }
+  ],
+  "ozellikler": [
+    "tum_gri_ortalama",
+    "tum_gri_std",
+    "tum_koyu_disi_oran",
+    "tum_acik_oran",
+    "tum_kirmizi",
+    "tum_yesil",
+    "tum_mavi",
+    "tum_doygunluk",
+    "kenar_gri_ortalama",
+    "kenar_gri_std",
+    "kenar_koyu_disi_oran",
+    "kenar_acik_oran",
+    "kenar_kirmizi",
+    "kenar_yesil",
+    "kenar_mavi",
+    "kenar_doygunluk"
+  ],
+  "uyarilar": [],
+  "yorum": [
+    "Yalnızca görüntünün DÖRT KÖŞESİNİN (arka plan) genel parlaklık/renk sayılarıyla çalışan basit bir program dengeli doğrulukta %38.3 elde etti (şans düzeyi %11.1). Kısayol riski: yüksek.",
+    "Tüm görüntünün sayılarıyla (yaprak dahil) %39.5: bu kısmen meşru olabilir (hastalıklı yaprak gerçekten daha sarı/kahverengidir), yalnızca bilgi içindir.",
+    "Yalnızca arka plan sayılarıyla %90 ve üzeri ayrışan sınıf çiftleri var: Akar ve Epilachna böceği zararı/Pire böceği zararı (%94), Azot eksikliği/Pire böceği zararı (%93), Akar ve Epilachna böceği zararı/Azot eksikliği (%93). Bu çiftlerde yüksek model doğruluğu hastalık/zararlı bilgisinden değil çekim koşulundan gelebilir."
+  ],
+  "oturum_analizi": {
+    "tarihi_olan_goruntu": 619,
+    "toplam": 683,
+    "aylar_sinif_bazli": {
+      "Akar ve Epilachna böceği zararı": {
+        "2022-04": 95
+      },
+      "Akar zararı": {
+        "2022-04": 70,
+        "2022-08": 5
+      },
+      "Azot eksikliği": {
+        "2022-04": 45,
+        "2022-08": 1
+      },
+      "Azot ve potasyum eksikliği": {
+        "2022-04": 66,
+        "2022-08": 40
+      },
+      "Epilachna böceği zararı": {
+        "2022-04": 74
+      },
+      "Pire böceği zararı": {
+        "2022-04": 3,
+        "2022-08": 11
+      },
+      "Potasyum eksikliği": {
+        "2022-04": 14,
+        "2022-08": 91
+      },
+      "Sağlıklı patlıcan yaprağı": {
+        "2022-04": 75,
+        "2022-08": 16
+      },
+      "Yaprak piresi zararı": {
+        "2022-04": 7,
+        "2022-08": 6
+      }
+    },
+    "metadata_eksik_oran_sinif_bazli": {
+      "Akar ve Epilachna böceği zararı": 0.0,
+      "Akar zararı": 0.0,
+      "Azot eksikliği": 0.31343283582089554,
+      "Azot ve potasyum eksikliği": 0.0,
+      "Epilachna böceği zararı": 0.0,
+      "Pire böceği zararı": 0.6111111111111112,
+      "Potasyum eksikliği": 0.0,
+      "Sağlıklı patlıcan yaprağı": 0.0,
+      "Yaprak piresi zararı": 0.6176470588235294
+    },
+    "ayrik_donemli_ciftler": [],
+    "metadata_eksikligi_sinifa_bagli": true
+  }
+}

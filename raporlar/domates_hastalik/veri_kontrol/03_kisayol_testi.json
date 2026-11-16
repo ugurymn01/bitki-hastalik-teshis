@@ -1,0 +1,168 @@
+{
+  "genel": {
+    "ornek_sayisi": 622,
+    "sinif_sayisi": 6,
+    "sans_duzeyi": 0.16666666666666666,
+    "cogunluk_sinifi_orani": 0.25241157556270094,
+    "kenar": {
+      "dogruluk": 0.4292604501607717,
+      "dengeli_dogruluk": 0.4116275799127059,
+      "fark": 0.24496091324603922,
+      "risk": "orta"
+    },
+    "tum_goruntu": {
+      "dogruluk": 0.5289389067524116,
+      "dengeli_dogruluk": 0.5200378077105505,
+      "fark": 0.3533711410438839,
+      "risk": "yüksek"
+    },
+    "dengeli_dogruluk": 0.4116275799127059,
+    "fark": 0.24496091324603922,
+    "risk": "orta",
+    "grup_duyarli": true
+  },
+  "sinif_bazli": [
+    {
+      "sinif": "Bakteriyel leke",
+      "destek": 110,
+      "recall_yalniz_kenar_sayilariyla": 0.42727272727272725
+    },
+    {
+      "sinif": "Geç yanıklık",
+      "destek": 98,
+      "recall_yalniz_kenar_sayilariyla": 0.1836734693877551
+    },
+    {
+      "sinif": "Gri leke",
+      "destek": 84,
+      "recall_yalniz_kenar_sayilariyla": 0.23809523809523808
+    },
+    {
+      "sinif": "Külleme",
+      "destek": 157,
+      "recall_yalniz_kenar_sayilariyla": 0.4968152866242038
+    },
+    {
+      "sinif": "Sağlıklı domates yaprağı",
+      "destek": 106,
+      "recall_yalniz_kenar_sayilariyla": 0.7358490566037735
+    },
+    {
+      "sinif": "Siyah küf",
+      "destek": 67,
+      "recall_yalniz_kenar_sayilariyla": 0.3880597014925373
+    }
+  ],
+  "yuksek_riskli_cift_sayisi": 2,
+  "en_ayrisan_ciftler": [
+    {
+      "sinif_a": "Bakteriyel leke",
+      "sinif_b": "Sağlıklı domates yaprağı",
+      "n_a": 110,
+      "n_b": 106,
+      "dengeli_dogruluk": 0.9260720411663808,
+      "dengeli_dogruluk_tum_goruntu": 0.9631217838765009,
+      "risk": "yüksek",
+      "not": ""
+    },
+    {
+      "sinif_a": "Sağlıklı domates yaprağı",
+      "sinif_b": "Siyah küf",
+      "n_a": 106,
+      "n_b": 67,
+      "dengeli_dogruluk": 0.9214305829343847,
+      "dengeli_dogruluk_tum_goruntu": 0.9579695860321036,
+      "risk": "yüksek",
+      "not": ""
+    },
+    {
+      "sinif_a": "Külleme",
+      "sinif_b": "Siyah küf",
+      "n_a": 157,
+      "n_b": 67,
+      "dengeli_dogruluk": 0.868048293564027,
+      "dengeli_dogruluk_tum_goruntu": 0.8264568875368381,
+      "risk": "orta",
+      "not": ""
+    },
+    {
+      "sinif_a": "Gri leke",
+      "sinif_b": "Sağlıklı domates yaprağı",
+      "n_a": 84,
+      "n_b": 106,
+      "dengeli_dogruluk": 0.8553459119496856,
+      "dengeli_dogruluk_tum_goruntu": 0.928796046720575,
+      "risk": "orta",
+      "not": ""
+    },
+    {
+      "sinif_a": "Geç yanıklık",
+      "sinif_b": "Sağlıklı domates yaprağı",
+      "n_a": 98,
+      "n_b": 106,
+      "dengeli_dogruluk": 0.8468425105891413,
+      "dengeli_dogruluk_tum_goruntu": 0.9010396611474778,
+      "risk": "orta",
+      "not": ""
+    },
+    {
+      "sinif_a": "Bakteriyel leke",
+      "sinif_b": "Külleme",
+      "n_a": 110,
+      "n_b": 157,
+      "dengeli_dogruluk": 0.8053850607990736,
+      "dengeli_dogruluk_tum_goruntu": 0.8062825709322525,
+      "risk": "orta",
+      "not": ""
+    },
+    {
+      "sinif_a": "Külleme",
+      "sinif_b": "Sağlıklı domates yaprağı",
+      "n_a": 157,
+      "n_b": 106,
+      "dengeli_dogruluk": 0.7895986059367865,
+      "dengeli_dogruluk_tum_goruntu": 0.8938529022953972,
+      "risk": "düşük",
+      "not": ""
+    },
+    {
+      "sinif_a": "Gri leke",
+      "sinif_b": "Siyah küf",
+      "n_a": 84,
+      "n_b": 67,
+      "dengeli_dogruluk": 0.7392501776830135,
+      "dengeli_dogruluk_tum_goruntu": 0.7630597014925373,
+      "risk": "düşük",
+      "not": ""
+    }
+  ],
+  "ozellikler": [
+    "tum_gri_ortalama",
+    "tum_gri_std",
+    "tum_koyu_disi_oran",
+    "tum_acik_oran",
+    "tum_kirmizi",
+    "tum_yesil",
+    "tum_mavi",
+    "tum_doygunluk",
+    "kenar_gri_ortalama",
+    "kenar_gri_std",
+    "kenar_koyu_disi_oran",
+    "kenar_acik_oran",
+    "kenar_kirmizi",
+    "kenar_yesil",
+    "kenar_mavi",
+    "kenar_doygunluk"
+  ],
+  "uyarilar": [],
+  "yorum": [
+    "Yalnızca görüntünün DÖRT KÖŞESİNİN (arka plan) genel parlaklık/renk sayılarıyla çalışan basit bir program dengeli doğrulukta %41.2 elde etti (şans düzeyi %16.7). Kısayol riski: orta.",
+    "Tüm görüntünün sayılarıyla (yaprak dahil) %52.0: bu kısmen meşru olabilir (hastalıklı yaprak gerçekten daha sarı/kahverengidir), yalnızca bilgi içindir.",
+    "Yalnızca arka plan sayılarıyla %90 ve üzeri ayrışan sınıf çiftleri var: Bakteriyel leke/Sağlıklı domates yaprağı (%93), Sağlıklı domates yaprağı/Siyah küf (%92). Bu çiftlerde yüksek model doğruluğu hastalık/zararlı bilgisinden değil çekim koşulundan gelebilir."
+  ],
+  "oturum_analizi": {
+    "tarihi_olan_goruntu": 0,
+    "toplam": 622,
+    "not": "EXIF çekim tarihi yok; oturum analizi yapılamadı."
+  }
+}

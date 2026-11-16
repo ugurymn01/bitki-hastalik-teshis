@@ -1,0 +1,35 @@
+{
+  "plant_id": "patlican",
+  "kaynak_klasor": "veri\\ham\\sebze_verisi",
+  "olusturulma_zamani": "2026-11-02T14:27:36",
+  "taranan_goruntu_sayisi": 685,
+  "birebir_kopya_grubu_sayisi": 1,
+  "birebir_kopya_olan_fazladan_dosya_sayisi": 1,
+  "farkli_sinif_etiketli_kopya_grubu_sayisi": 1,
+  "kopya_gruplari": [
+    {
+      "sha256": "9a9dbceef94fb739744aeec479aaf601bcaba8b2016730212b8d11993c91d920",
+      "siniflar": [
+        "eggplant__K",
+        "eggplant__healthy"
+      ],
+      "dosyalar": [
+        "veri\\ham\\sebze_verisi\\eggplant__healthy\\eggplant__healthy (82).JPG",
+        "veri\\ham\\sebze_verisi\\eggplant__K\\eggplant__K (1).JPG"
+      ]
+    }
+  ],
+  "farkli_sinif_etiketli_kopya_gruplari": [
+    {
+      "sha256": "9a9dbceef94fb739744aeec479aaf601bcaba8b2016730212b8d11993c91d920",
+      "siniflar": [
+        "eggplant__K",
+        "eggplant__healthy"
+      ],
+      "dosyalar": [
+        "veri\\ham\\sebze_verisi\\eggplant__healthy\\eggplant__healthy (82).JPG",
+        "veri\\ham\\sebze_verisi\\eggplant__K\\eggplant__K (1).JPG"
+      ]
+    }
+  ]
+}

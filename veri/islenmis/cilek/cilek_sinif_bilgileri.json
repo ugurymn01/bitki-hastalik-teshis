@@ -1,0 +1,38 @@
+{
+    "sinif_listesi": [
+        "angular_leafspot",
+        "leaf_spot",
+        "powdery_mildew_leaf",
+        "gray_mold",
+        "anthracnose_fruit_rot",
+        "blossom_blight",
+        "powdery_mildew_fruit"
+    ],
+    "sinif_indeksleri": {
+        "angular_leafspot": 0,
+        "leaf_spot": 1,
+        "powdery_mildew_leaf": 2,
+        "gray_mold": 3,
+        "anthracnose_fruit_rot": 4,
+        "blossom_blight": 5,
+        "powdery_mildew_fruit": 6
+    },
+    "turkce_sinif_adlari": {
+        "angular_leafspot": "Köşeli yaprak lekesi (angular leafspot)",
+        "leaf_spot": "Yaprak lekesi (leaf spot)",
+        "powdery_mildew_leaf": "Külleme (yaprak)",
+        "gray_mold": "Gri küf (gray mold)",
+        "anthracnose_fruit_rot": "Antraknoz meyve çürüklüğü",
+        "blossom_blight": "Çiçek yanıklığı (blossom blight)",
+        "powdery_mildew_fruit": "Külleme (meyve)"
+    },
+    "kategoriler": {
+        "angular_leafspot": "hastalik",
+        "leaf_spot": "hastalik",
+        "powdery_mildew_leaf": "hastalik",
+        "gray_mold": "hastalik",
+        "anthracnose_fruit_rot": "hastalik",
+        "blossom_blight": "hastalik",
+        "powdery_mildew_fruit": "hastalik"
+    }
+}

@@ -1,0 +1,70 @@
+{
+  "plant_id": "domates",
+  "kaynak_klasor": "veri\\ham\\sebze_verisi",
+  "olusturulma_zamani": "2026-10-21T16:24:13",
+  "toplam_goruntu_sayisi": 798,
+  "okunabilir_goruntu_sayisi": 798,
+  "bozuk_goruntuler": [],
+  "en_sik_10_boyut": [
+    {
+      "boyut": [
+        3024,
+        3024
+      ],
+      "goruntu_sayisi": 790
+    },
+    {
+      "boyut": [
+        2850,
+        2850
+      ],
+      "goruntu_sayisi": 2
+    },
+    {
+      "boyut": [
+        2875,
+        2875
+      ],
+      "goruntu_sayisi": 1
+    },
+    {
+      "boyut": [
+        2918,
+        2918
+      ],
+      "goruntu_sayisi": 1
+    },
+    {
+      "boyut": [
+        2843,
+        2843
+      ],
+      "goruntu_sayisi": 1
+    },
+    {
+      "boyut": [
+        2867,
+        2867
+      ],
+      "goruntu_sayisi": 1
+    },
+    {
+      "boyut": [
+        2790,
+        2790
+      ],
+      "goruntu_sayisi": 1
+    },
+    {
+      "boyut": [
+        2516,
+        2515
+      ],
+      "goruntu_sayisi": 1
+    }
+  ],
+  "en_kucuk_kenar": 2515,
+  "en_buyuk_kenar": 3024,
+  "224ten_kucuk_kenarli_goruntuler": [],
+  "2_5ten_buyuk_en_boy_oranli_goruntuler": []
+}

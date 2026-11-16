@@ -1,0 +1,256 @@
+{
+  "genel": {
+    "ornek_sayisi": 798,
+    "sinif_sayisi": 7,
+    "sans_duzeyi": 0.14285714285714285,
+    "cogunluk_sinifi_orani": 0.2957393483709273,
+    "kenar": {
+      "dogruluk": 0.6240601503759399,
+      "dengeli_dogruluk": 0.5138305459925233,
+      "fark": 0.37097340313538046,
+      "risk": "yüksek"
+    },
+    "tum_goruntu": {
+      "dogruluk": 0.7080200501253133,
+      "dengeli_dogruluk": 0.5929874579929653,
+      "fark": 0.4501303151358224,
+      "risk": "yüksek"
+    },
+    "dengeli_dogruluk": 0.5138305459925233,
+    "fark": 0.37097340313538046,
+    "risk": "yüksek",
+    "grup_duyarli": false
+  },
+  "sinif_bazli": [
+    {
+      "sinif": "healthy",
+      "destek": 236,
+      "recall_yalniz_kenar_sayilariyla": 0.4957627118644068
+    },
+    {
+      "sinif": "jas_mit",
+      "destek": 32,
+      "recall_yalniz_kenar_sayilariyla": 0.40625
+    },
+    {
+      "sinif": "k",
+      "destek": 36,
+      "recall_yalniz_kenar_sayilariyla": 0.3888888888888889
+    },
+    {
+      "sinif": "lm",
+      "destek": 207,
+      "recall_yalniz_kenar_sayilariyla": 0.8067632850241546
+    },
+    {
+      "sinif": "mit",
+      "destek": 200,
+      "recall_yalniz_kenar_sayilariyla": 0.78
+    },
+    {
+      "sinif": "n",
+      "destek": 47,
+      "recall_yalniz_kenar_sayilariyla": 0.3191489361702128
+    },
+    {
+      "sinif": "n_k",
+      "destek": 40,
+      "recall_yalniz_kenar_sayilariyla": 0.4
+    }
+  ],
+  "yuksek_riskli_cift_sayisi": 6,
+  "en_ayrisan_ciftler": [
+    {
+      "sinif_a": "mit",
+      "sinif_b": "n_k",
+      "n_a": 200,
+      "n_b": 40,
+      "dengeli_dogruluk": 0.9875,
+      "dengeli_dogruluk_tum_goruntu": 0.995,
+      "risk": "yüksek",
+      "not": ""
+    },
+    {
+      "sinif_a": "lm",
+      "sinif_b": "mit",
+      "n_a": 207,
+      "n_b": 200,
+      "dengeli_dogruluk": 0.9852536231884058,
+      "dengeli_dogruluk_tum_goruntu": 0.9801690821256038,
+      "risk": "yüksek",
+      "not": ""
+    },
+    {
+      "sinif_a": "jas_mit",
+      "sinif_b": "n_k",
+      "n_a": 32,
+      "n_b": 40,
+      "dengeli_dogruluk": 0.984375,
+      "dengeli_dogruluk_tum_goruntu": 0.9625,
+      "risk": "yüksek",
+      "not": ""
+    },
+    {
+      "sinif_a": "jas_mit",
+      "sinif_b": "lm",
+      "n_a": 32,
+      "n_b": 207,
+      "dengeli_dogruluk": 0.9747131642512077,
+      "dengeli_dogruluk_tum_goruntu": 0.8917572463768115,
+      "risk": "yüksek",
+      "not": ""
+    },
+    {
+      "sinif_a": "jas_mit",
+      "sinif_b": "n",
+      "n_a": 32,
+      "n_b": 47,
+      "dengeli_dogruluk": 0.9418218085106382,
+      "dengeli_dogruluk_tum_goruntu": 0.9049202127659575,
+      "risk": "yüksek",
+      "not": ""
+    },
+    {
+      "sinif_a": "mit",
+      "sinif_b": "n",
+      "n_a": 200,
+      "n_b": 47,
+      "dengeli_dogruluk": 0.9105319148936171,
+      "dengeli_dogruluk_tum_goruntu": 0.8998936170212766,
+      "risk": "yüksek",
+      "not": ""
+    },
+    {
+      "sinif_a": "healthy",
+      "sinif_b": "lm",
+      "n_a": 236,
+      "n_b": 207,
+      "dengeli_dogruluk": 0.8863506100057317,
+      "dengeli_dogruluk_tum_goruntu": 0.9719049373618276,
+      "risk": "orta",
+      "not": ""
+    },
+    {
+      "sinif_a": "k",
+      "sinif_b": "n_k",
+      "n_a": 36,
+      "n_b": 40,
+      "dengeli_dogruluk": 0.8597222222222223,
+      "dengeli_dogruluk_tum_goruntu": 0.8722222222222222,
+      "risk": "orta",
+      "not": ""
+    }
+  ],
+  "ozellikler": [
+    "tum_gri_ortalama",
+    "tum_gri_std",
+    "tum_koyu_disi_oran",
+    "tum_acik_oran",
+    "tum_kirmizi",
+    "tum_yesil",
+    "tum_mavi",
+    "tum_doygunluk",
+    "kenar_gri_ortalama",
+    "kenar_gri_std",
+    "kenar_koyu_disi_oran",
+    "kenar_acik_oran",
+    "kenar_kirmizi",
+    "kenar_yesil",
+    "kenar_mavi",
+    "kenar_doygunluk"
+  ],
+  "uyarilar": [],
+  "yorum": [
+    "Yalnızca görüntünün DÖRT KÖŞESİNİN (arka plan) genel parlaklık/renk sayılarıyla çalışan basit bir program dengeli doğrulukta %51.4 elde etti (şans düzeyi %14.3). Kısayol riski: yüksek.",
+    "Tüm görüntünün sayılarıyla (yaprak dahil) %59.3: bu kısmen meşru olabilir (hastalıklı yaprak gerçekten daha sarı/kahverengidir), yalnızca bilgi içindir.",
+    "Yalnızca arka plan sayılarıyla %90 ve üzeri ayrışan sınıf çiftleri var: mit/n_k (%99), lm/mit (%99), jas_mit/n_k (%98). Bu çiftlerde yüksek model doğruluğu hastalık/zararlı bilgisinden değil çekim koşulundan gelebilir."
+  ],
+  "oturum_analizi": {
+    "tarihi_olan_goruntu": 735,
+    "toplam": 798,
+    "aylar_sinif_bazli": {
+      "healthy": {
+        "2022-03": 161,
+        "2022-04": 13,
+        "2022-08": 62
+      },
+      "jas_mit": {
+        "2022-08": 10
+      },
+      "k": {
+        "2022-03": 7,
+        "2022-08": 7
+      },
+      "lm": {
+        "2022-03": 207
+      },
+      "mit": {
+        "2022-08": 200
+      },
+      "n": {
+        "2022-03": 23,
+        "2022-04": 17,
+        "2022-08": 7
+      },
+      "n_k": {
+        "2022-03": 11,
+        "2022-04": 10
+      }
+    },
+    "metadata_eksik_oran_sinif_bazli": {
+      "healthy": 0.0,
+      "jas_mit": 0.6875,
+      "k": 0.6111111111111112,
+      "lm": 0.0,
+      "mit": 0.0,
+      "n": 0.0,
+      "n_k": 0.475
+    },
+    "ayrik_donemli_ciftler": [
+      {
+        "sinif_a": "jas_mit",
+        "sinif_b": "lm",
+        "aylar_a": [
+          "2022-08"
+        ],
+        "aylar_b": [
+          "2022-03"
+        ]
+      },
+      {
+        "sinif_a": "jas_mit",
+        "sinif_b": "n_k",
+        "aylar_a": [
+          "2022-08"
+        ],
+        "aylar_b": [
+          "2022-03",
+          "2022-04"
+        ]
+      },
+      {
+        "sinif_a": "lm",
+        "sinif_b": "mit",
+        "aylar_a": [
+          "2022-03"
+        ],
+        "aylar_b": [
+          "2022-08"
+        ]
+      },
+      {
+        "sinif_a": "mit",
+        "sinif_b": "n_k",
+        "aylar_a": [
+          "2022-08"
+        ],
+        "aylar_b": [
+          "2022-03",
+          "2022-04"
+        ]
+      }
+    ],
+    "metadata_eksikligi_sinifa_bagli": true
+  },
+  "not": "Ham klasörden çalıştı: benzerlik grupları kullanılmadı; aynı yaprağın tekrar çekimleri sonucu hafifçe şişirebilir."
+}

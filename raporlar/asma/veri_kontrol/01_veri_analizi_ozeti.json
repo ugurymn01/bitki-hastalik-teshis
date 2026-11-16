@@ -1,0 +1,60 @@
+{
+    "bitki": "Asma Yaprağı Hastalıkları",
+    "plant_id": "asma",
+    "toplam_goruntu": 2070,
+    "toplam_sinif": 4,
+    "toplam_benzerlik_grubu": 2048,
+    "birden_fazla_goruntulu_grup": 17,
+    "en_buyuk_grup": 4,
+    "bolum_sayilari": {
+        "egitim": 1446,
+        "dogrulama": 312,
+        "test": 312
+    },
+    "goruntu_boyutu": 224,
+    "on_isleme": {
+        "crop_leaf": false,
+        "pad_to_square": false,
+        "pad_color": [
+            255,
+            255,
+            255
+        ],
+        "leaf_saturation_threshold": 30,
+        "leaf_margin_ratio": 0.08,
+        "leaf_max_side": 600
+    },
+    "artirma": {
+        "horizontal_flip": true,
+        "vertical_flip": false,
+        "rotation_degrees": 0,
+        "color_jitter": {
+            "brightness": 0.08,
+            "contrast": 0.08,
+            "saturation": 0.08
+        }
+    },
+    "uyarilar": [
+        "Bölümler arasında 138 yakın komşu çifti bulundu (dHash<=8 ve pHash<=12, veya gömme kosinüsü>=0.0); 168 görüntü etkileniyor, test görüntülerinin 39/312'i. Aynı nesnenin tekrar çekimleri sızıntı yaratıp test doğruluğunu şişirebilir; çiftler yakın komşu raporunda.",
+        "19 yakın görüntü çiftinin etiketleri farklı (olası etiket çelişkisi)."
+    ],
+    "yakin_komsu_kontrolu": {
+        "yakin_cift_sayisi": 138,
+        "etkilenen_goruntu_sayisi": 168,
+        "etkilenen_oran": 0.08115942028985507,
+        "bolum_ciftleri": {
+            "egitim - dogrulama": 62,
+            "egitim - test": 61,
+            "dogrulama - test": 15
+        },
+        "farkli_grupta_olan_cift": 138,
+        "test_goruntusu_etkilenen": 39,
+        "dhash_esigi": 8,
+        "phash_esigi": 12,
+        "embedding_esigi": 0.0,
+        "farkli_sinifli_yakin_cift": 19,
+        "test_goruntu_sayisi": 312,
+        "politika": "warn"
+    },
+    "olusturma": "2026-10-21T14:13:00"
+}

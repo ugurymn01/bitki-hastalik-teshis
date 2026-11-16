@@ -1,0 +1,49 @@
+{
+    "bitki": "Su Kabağı Yaprağı Hastalık, Zararlı ve Besin Eksikliği",
+    "plant_id": "su_kabagi",
+    "toplam_goruntu": 343,
+    "toplam_sinif": 9,
+    "toplam_benzerlik_grubu": 299,
+    "birden_fazla_goruntulu_grup": 29,
+    "en_buyuk_grup": 6,
+    "bolum_sayilari": {
+        "egitim": 242,
+        "dogrulama": 52,
+        "test": 49
+    },
+    "goruntu_boyutu": 224,
+    "on_isleme": {
+        "crop_leaf": false,
+        "pad_to_square": true,
+        "pad_color": [
+            0,
+            0,
+            0
+        ],
+        "leaf_saturation_threshold": 30,
+        "leaf_margin_ratio": 0.08,
+        "leaf_max_side": 600
+    },
+    "artirma": {
+        "horizontal_flip": true,
+        "vertical_flip": false,
+        "rotation_degrees": 0,
+        "color_jitter": false
+    },
+    "uyarilar": [
+        "19 yakın görüntü çiftinin etiketleri farklı (olası etiket çelişkisi)."
+    ],
+    "yakin_komsu_kontrolu": {
+        "yakin_cift_sayisi": 0,
+        "etkilenen_goruntu_sayisi": 0,
+        "bolum_ciftleri": {},
+        "test_goruntusu_etkilenen": 0,
+        "dhash_esigi": 2,
+        "phash_esigi": 4,
+        "embedding_esigi": 0.96,
+        "farkli_sinifli_yakin_cift": 19,
+        "test_goruntu_sayisi": 49,
+        "politika": "error"
+    },
+    "olusturma": "2026-11-04T10:24:07"
+}

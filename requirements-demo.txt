@@ -1,0 +1,12 @@
+# Yaprak teşhis demosu (uygulama/demo.py) için gerekli paketler. Eğitim için requirements-training.txt kullanılır.
+# Torch/torchvision: GPU'nuz varsa CUDA'lı sürümü https://pytorch.org adresinden kurun; yoksa buradaki hâliyle (CPU) çalışır.
+streamlit>=1.50
+torch>=2.4
+torchvision>=0.19
+numpy>=1.26
+pandas>=2.0
+pillow>=10.0
+opencv-python>=4.8
+scikit-learn>=1.3
+matplotlib>=3.8
+PyYAML>=6.0

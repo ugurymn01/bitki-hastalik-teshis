@@ -1,0 +1,13 @@
+                                                         precision    recall  f1-score   support
+
+                            Sağlıklı lif kabağı yaprağı     0.3333    0.1000    0.1538        10
+                                         Azot eksikliği     0.7692    0.9091    0.8333        22
+                            Azot ve magnezyum eksikliği     1.0000    0.8000    0.8889         5
+                                   Kabak tırtılı zararı     0.0000    0.0000    0.0000         5
+                        Kabak yaprak yiyen böcek zararı     0.4500    0.7500    0.5625        12
+Kabak yaprak yiyen böcek ve böcek yumurta kümesi zararı     0.6667    0.3333    0.4444         6
+                Kabak yaprak yiyen böcek ve akar zararı     0.4286    0.7500    0.5455         4
+
+                                               accuracy                         0.6094        64
+                                              macro avg     0.5211    0.5203    0.4898        64
+                                           weighted avg     0.5683    0.6094    0.5612        64

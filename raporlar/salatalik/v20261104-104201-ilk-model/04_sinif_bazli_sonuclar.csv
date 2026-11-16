@@ -1,0 +1,5 @@
+﻿sinif_indeksi,turkce_sinif,destek,dogru,duyarlilik_recall,recall_alt_sinir95,recall_ust_sinir95,kesinlik_precision,uyari
+0,Sağlıklı salatalık yaprağı,5,4,0.8,0.3755282641185388,0.9637768390302125,0.8,destek < 20: bu sınıfın sonucu istatistiksel olarak zayıf
+1,Potasyum eksikliği,7,6,0.8571428571428571,0.48686549668097007,0.9743210440510253,0.46153846153846156,destek < 20: bu sınıfın sonucu istatistiksel olarak zayıf
+2,Azot eksikliği,13,8,0.6153846153846154,0.35522480972268555,0.8229055341876319,0.8888888888888888,destek < 20: bu sınıfın sonucu istatistiksel olarak zayıf
+3,Azot ve potasyum eksikliği,11,7,0.6363636363636364,0.35379677689163724,0.8483377638586862,0.7777777777777778,destek < 20: bu sınıfın sonucu istatistiksel olarak zayıf

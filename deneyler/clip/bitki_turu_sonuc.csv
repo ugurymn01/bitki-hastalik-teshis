@@ -1,0 +1,16 @@
+﻿tur,n,dogruluk,en_cok_karistirilan
+lif_kabagi,40,0.0,"kis_kabagi(31), kudret_nari(5)"
+patlican,40,0.0,"kudret_nari(10), narenciye(8)"
+su_kabagi,40,0.0,"kis_kabagi(27), asma(8)"
+yilan_kabagi,40,0.0,"kis_kabagi(20), kudret_nari(14)"
+zeytin,40,0.075,"mango(26), narenciye(9)"
+salatalik,36,0.111,"kudret_nari(18), asma(8)"
+kudret_nari,40,0.175,"domates(29), asma(3)"
+kahve,40,0.2,"cay(19), mango(6)"
+narenciye,40,0.2,"mango(12), cay(11)"
+cay,40,0.25,"mango(16), narenciye(8)"
+domates,80,0.287,"cay(24), kudret_nari(11)"
+mango,40,0.3,"cay(10), asma(7)"
+cilek,40,0.4,"kudret_nari(11), asma(5)"
+kis_kabagi,40,0.475,"asma(19), kudret_nari(2)"
+asma,40,0.975,kudret_nari(1)

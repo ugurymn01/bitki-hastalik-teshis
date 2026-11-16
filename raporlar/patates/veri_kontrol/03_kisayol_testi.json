@@ -1,0 +1,173 @@
+{
+  "genel": {
+    "ornek_sayisi": 3062,
+    "sinif_sayisi": 7,
+    "sans_duzeyi": 0.14285714285714285,
+    "cogunluk_sinifi_orani": 0.24297844546048333,
+    "kenar": {
+      "dogruluk": 0.28967994774657085,
+      "dengeli_dogruluk": 0.24526389598195467,
+      "fark": 0.10240675312481182,
+      "risk": "düşük"
+    },
+    "tum_goruntu": {
+      "dogruluk": 0.4052906596995428,
+      "dengeli_dogruluk": 0.39628083109383855,
+      "fark": 0.2534236882366957,
+      "risk": "yüksek"
+    },
+    "dengeli_dogruluk": 0.24526389598195467,
+    "fark": 0.10240675312481182,
+    "risk": "düşük",
+    "grup_duyarli": true
+  },
+  "sinif_bazli": [
+    {
+      "sinif": "Bakteriyel hastalık (bacteria)",
+      "destek": 569,
+      "recall_yalniz_kenar_sayilariyla": 0.43409490333919154
+    },
+    {
+      "sinif": "Mantar hastalığı (fungi)",
+      "destek": 744,
+      "recall_yalniz_kenar_sayilariyla": 0.27553763440860213
+    },
+    {
+      "sinif": "Nematod (nematode)",
+      "destek": 67,
+      "recall_yalniz_kenar_sayilariyla": 0.029850746268656716
+    },
+    {
+      "sinif": "Phytophthora kaynaklı hastalık (phytophthora)",
+      "destek": 346,
+      "recall_yalniz_kenar_sayilariyla": 0.28034682080924855
+    },
+    {
+      "sinif": "Sağlıklı patates yaprağı",
+      "destek": 200,
+      "recall_yalniz_kenar_sayilariyla": 0.15
+    },
+    {
+      "sinif": "Virüs hastalığı (virus)",
+      "destek": 531,
+      "recall_yalniz_kenar_sayilariyla": 0.3370998116760829
+    },
+    {
+      "sinif": "Zararlı böcek hasarı (pest)",
+      "destek": 605,
+      "recall_yalniz_kenar_sayilariyla": 0.20991735537190082
+    }
+  ],
+  "yuksek_riskli_cift_sayisi": 0,
+  "en_ayrisan_ciftler": [
+    {
+      "sinif_a": "Bakteriyel hastalık (bacteria)",
+      "sinif_b": "Phytophthora kaynaklı hastalık (phytophthora)",
+      "n_a": 569,
+      "n_b": 346,
+      "dengeli_dogruluk": 0.7550032000162541,
+      "dengeli_dogruluk_tum_goruntu": 0.8223737009457825,
+      "risk": "düşük",
+      "not": ""
+    },
+    {
+      "sinif_a": "Nematod (nematode)",
+      "sinif_b": "Phytophthora kaynaklı hastalık (phytophthora)",
+      "n_a": 67,
+      "n_b": 346,
+      "dengeli_dogruluk": 0.7110905012509706,
+      "dengeli_dogruluk_tum_goruntu": 0.8577128806832888,
+      "risk": "düşük",
+      "not": ""
+    },
+    {
+      "sinif_a": "Phytophthora kaynaklı hastalık (phytophthora)",
+      "sinif_b": "Virüs hastalığı (virus)",
+      "n_a": 346,
+      "n_b": 531,
+      "dengeli_dogruluk": 0.6931218227142593,
+      "dengeli_dogruluk_tum_goruntu": 0.7347680785517564,
+      "risk": "düşük",
+      "not": ""
+    },
+    {
+      "sinif_a": "Bakteriyel hastalık (bacteria)",
+      "sinif_b": "Sağlıklı patates yaprağı",
+      "n_a": 569,
+      "n_b": 200,
+      "dengeli_dogruluk": 0.6904437609841828,
+      "dengeli_dogruluk_tum_goruntu": 0.8195035149384886,
+      "risk": "düşük",
+      "not": ""
+    },
+    {
+      "sinif_a": "Bakteriyel hastalık (bacteria)",
+      "sinif_b": "Virüs hastalığı (virus)",
+      "n_a": 569,
+      "n_b": 531,
+      "dengeli_dogruluk": 0.6747209066025902,
+      "dengeli_dogruluk_tum_goruntu": 0.7801756807297304,
+      "risk": "düşük",
+      "not": ""
+    },
+    {
+      "sinif_a": "Nematod (nematode)",
+      "sinif_b": "Sağlıklı patates yaprağı",
+      "n_a": 67,
+      "n_b": 200,
+      "dengeli_dogruluk": 0.6612313432835821,
+      "dengeli_dogruluk_tum_goruntu": 0.8157089552238805,
+      "risk": "düşük",
+      "not": ""
+    },
+    {
+      "sinif_a": "Phytophthora kaynaklı hastalık (phytophthora)",
+      "sinif_b": "Sağlıklı patates yaprağı",
+      "n_a": 346,
+      "n_b": 200,
+      "dengeli_dogruluk": 0.651893063583815,
+      "dengeli_dogruluk_tum_goruntu": 0.7431791907514451,
+      "risk": "düşük",
+      "not": ""
+    },
+    {
+      "sinif_a": "Bakteriyel hastalık (bacteria)",
+      "sinif_b": "Zararlı böcek hasarı (pest)",
+      "n_a": 569,
+      "n_b": 605,
+      "dengeli_dogruluk": 0.6499774869642261,
+      "dengeli_dogruluk_tum_goruntu": 0.768409127220439,
+      "risk": "düşük",
+      "not": ""
+    }
+  ],
+  "ozellikler": [
+    "tum_gri_ortalama",
+    "tum_gri_std",
+    "tum_koyu_disi_oran",
+    "tum_acik_oran",
+    "tum_kirmizi",
+    "tum_yesil",
+    "tum_mavi",
+    "tum_doygunluk",
+    "kenar_gri_ortalama",
+    "kenar_gri_std",
+    "kenar_koyu_disi_oran",
+    "kenar_acik_oran",
+    "kenar_kirmizi",
+    "kenar_yesil",
+    "kenar_mavi",
+    "kenar_doygunluk"
+  ],
+  "uyarilar": [],
+  "yorum": [
+    "Yalnızca görüntünün DÖRT KÖŞESİNİN (arka plan) genel parlaklık/renk sayılarıyla çalışan basit bir program dengeli doğrulukta %24.5 elde etti (şans düzeyi %14.3). Kısayol riski: düşük.",
+    "Tüm görüntünün sayılarıyla (yaprak dahil) %39.6: bu kısmen meşru olabilir (hastalıklı yaprak gerçekten daha sarı/kahverengidir), yalnızca bilgi içindir.",
+    "Arka plan sayılarıyla belirgin bir kısayol görünmüyor (bu, kısayol olmadığını KANITLAMAZ)."
+  ],
+  "oturum_analizi": {
+    "tarihi_olan_goruntu": 0,
+    "toplam": 3062,
+    "not": "EXIF çekim tarihi yok; oturum analizi yapılamadı."
+  }
+}

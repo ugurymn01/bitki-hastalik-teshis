@@ -1,0 +1,37 @@
+﻿sinif_a,sinif_b,n_a,n_b,dengeli_dogruluk,dengeli_dogruluk_tum_goruntu,risk,not
+Yaprak lekesi hastalığı,Yaprak piresi ve akar zararı,28,28,0.9107142857142858,0.8928571428571429,yüksek,küçük örnek: sonuç gürültülü
+Yaprak piresi ve akar zararı,Yaprak piresi zararı,28,23,0.827639751552795,0.6972049689440993,orta,küçük örnek: sonuç gürültülü
+Azot ve magnezyum eksikliği,Yaprak piresi zararı,34,23,0.8241687979539642,0.9635549872122762,orta,küçük örnek: sonuç gürültülü
+Potasyum eksikliği,Yaprak piresi ve akar zararı,30,28,0.7952380952380952,0.9130952380952382,düşük,küçük örnek: sonuç gürültülü
+Azot ve magnezyum eksikliği,Yaprak lekesi hastalığı,34,28,0.7867647058823529,0.9348739495798319,düşük,küçük örnek: sonuç gürültülü
+Azot ve magnezyum eksikliği,Mildiyö hastalığı,34,28,0.7867647058823529,0.9348739495798319,düşük,küçük örnek: sonuç gürültülü
+Azot ve potasyum eksikliği,Yaprak lekesi hastalığı,102,28,0.7804621848739496,0.8585434173669468,düşük,küçük örnek: sonuç gürültülü
+Azot ve magnezyum eksikliği,Potasyum eksikliği,34,30,0.7598039215686274,0.9225490196078432,düşük,
+Azot ve magnezyum eksikliği,Sağlıklı su kabağı yaprağı,34,31,0.7518975332068312,0.8268500948766604,düşük,
+Potasyum eksikliği,Yaprak lekesi hastalığı,30,28,0.7428571428571429,0.6714285714285715,düşük,küçük örnek: sonuç gürültülü
+Potasyum eksikliği,Yaprak piresi zararı,30,23,0.7362318840579709,0.8079710144927537,düşük,küçük örnek: sonuç gürültülü
+Azot ve potasyum eksikliği,Potasyum eksikliği,102,30,0.7343137254901961,0.8774509803921569,düşük,
+Mildiyö hastalığı,Yaprak piresi ve akar zararı,28,28,0.7142857142857143,0.9285714285714286,düşük,küçük örnek: sonuç gürültülü
+Azot eksikliği,Mildiyö hastalığı,39,28,0.7138278388278387,0.8388278388278387,düşük,küçük örnek: sonuç gürültülü
+Sağlıklı su kabağı yaprağı,Yaprak lekesi hastalığı,31,28,0.7119815668202765,0.8496543778801844,düşük,küçük örnek: sonuç gürültülü
+Azot eksikliği,Yaprak lekesi hastalığı,39,28,0.7110805860805861,0.8516483516483516,düşük,küçük örnek: sonuç gürültülü
+Yaprak lekesi hastalığı,Yaprak piresi zararı,28,23,0.7049689440993789,0.7880434782608696,düşük,küçük örnek: sonuç gürültülü
+Potasyum eksikliği,Sağlıklı su kabağı yaprağı,30,31,0.7048387096774194,0.8693548387096774,düşük,
+Azot eksikliği,Yaprak piresi zararı,39,23,0.6978818283166109,0.8745819397993311,düşük,küçük örnek: sonuç gürültülü
+Azot eksikliği,Yaprak piresi ve akar zararı,39,28,0.6804029304029304,0.7673992673992673,düşük,küçük örnek: sonuç gürültülü
+Azot eksikliği,Azot ve magnezyum eksikliği,39,34,0.6787330316742082,0.7043740573152337,düşük,
+Azot ve magnezyum eksikliği,Azot ve potasyum eksikliği,34,102,0.6666666666666667,0.6519607843137255,düşük,
+Mildiyö hastalığı,Yaprak lekesi hastalığı,28,28,0.6607142857142858,0.7678571428571428,düşük,küçük örnek: sonuç gürültülü
+Azot ve potasyum eksikliği,Mildiyö hastalığı,102,28,0.6488095238095238,0.8438375350140056,düşük,küçük örnek: sonuç gürültülü
+Azot eksikliği,Potasyum eksikliği,39,30,0.6474358974358974,0.8858974358974359,düşük,
+Azot ve potasyum eksikliği,Yaprak piresi ve akar zararı,102,28,0.6376050420168067,0.7755602240896359,düşük,küçük örnek: sonuç gürültülü
+Azot ve magnezyum eksikliği,Yaprak piresi ve akar zararı,34,28,0.6334033613445378,0.8487394957983193,düşük,küçük örnek: sonuç gürültülü
+Azot ve potasyum eksikliği,Yaprak piresi zararı,102,23,0.6221227621483376,0.7819693094629157,düşük,küçük örnek: sonuç gürültülü
+Mildiyö hastalığı,Potasyum eksikliği,28,30,0.6178571428571429,0.6714285714285715,düşük,küçük örnek: sonuç gürültülü
+Sağlıklı su kabağı yaprağı,Yaprak piresi ve akar zararı,31,28,0.5921658986175116,0.6296082949308757,düşük,küçük örnek: sonuç gürültülü
+Mildiyö hastalığı,Yaprak piresi zararı,28,23,0.5822981366459627,0.8773291925465838,düşük,küçük örnek: sonuç gürültülü
+Azot eksikliği,Sağlıklı su kabağı yaprağı,39,31,0.5045492142266336,0.6782464846980976,düşük,
+Sağlıklı su kabağı yaprağı,Yaprak piresi zararı,31,23,0.48106591865357645,0.6914446002805049,düşük,küçük örnek: sonuç gürültülü
+Azot eksikliği,Azot ve potasyum eksikliği,39,102,0.4792609351432881,0.5177224736048266,düşük,
+Azot ve potasyum eksikliği,Sağlıklı su kabağı yaprağı,102,31,0.4615749525616698,0.6263440860215054,düşük,
+Mildiyö hastalığı,Sağlıklı su kabağı yaprağı,28,31,0.45622119815668205,0.663594470046083,düşük,küçük örnek: sonuç gürültülü

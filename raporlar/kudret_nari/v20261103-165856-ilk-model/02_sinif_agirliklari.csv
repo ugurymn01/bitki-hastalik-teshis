@@ -1,0 +1,10 @@
+﻿sinif_indeksi,sinif,turkce_sinif,egitim_goruntu_sayisi,sinif_agirligi,egitimde_kullanildi
+0,healthy,Sağlıklı kudret narı yaprağı,126,0.48500881834215165,True
+1,dm,Mildiyö hastalığı,34,1.7973856209150327,True
+2,jas,Yaprak piresi zararı,25,2.4444444444444446,True
+3,k,Potasyum eksikliği,39,1.566951566951567,True
+4,k_mg,Potasyum ve magnezyum eksikliği,28,2.1825396825396823,True
+5,ls,Yaprak lekesi hastalığı,25,2.4444444444444446,True
+6,n,Azot eksikliği,102,0.599128540305011,True
+7,n_k,Azot ve potasyum eksikliği,90,0.6790123456790124,True
+8,n_mg,Azot ve magnezyum eksikliği,81,0.7544581618655692,True

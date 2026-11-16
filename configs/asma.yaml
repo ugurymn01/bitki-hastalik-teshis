@@ -1,0 +1,79 @@
+# Asma (üzüm) yaprağı hastalık uzman modeli.
+# Değerler 04_transfer_ogrenme_resnet18.ipynb içindeki başarılı eğitimden alınmıştır.
+# Asma notebook'u kahveden farklı bir tarif kullandı: yalnızca yeniden boyutlandırma
+# (kırpma/kareye tamamlama yok), sınıf ağırlıkları, BatchNorm dondurma, karma hassasiyet (AMP)
+# ve hafif ColorJitter. Bu farklar aşağıda açıkça belirtilmiştir.
+
+plant_id: asma
+display_name: Asma Yaprağı Hastalıkları
+
+# --- veri ---
+# Asma bölümleri üç ayrı CSV'dedir (bölüm sütunu yok). split_csv_parts ile okunur;
+# birleşik tablo split_csv yolu BOŞSA yeni dosya olarak yazılır, mevcut CSV'lere dokunulmaz.
+split_csv: veri/islenmis/asma/asma_grup_tabanli_bolumler.csv
+split_csv_parts:
+  egitim: veri_bolumleri/asma_grup_tabanli/egitim.csv
+  dogrulama: veri_bolumleri/asma_grup_tabanli/dogrulama.csv
+  test: veri_bolumleri/asma_grup_tabanli/test.csv
+class_info_json: veri/islenmis/asma/asma_sinif_bilgileri.json
+prepared_image_column: hazir_dosya_yolu
+raw_image_column: dosya_yolu
+label_column: sinif_indeksi
+group_column: benzerlik_grubu
+split_column: yeni_veri_bolumu
+train_split_name: egitim
+validation_split_name: dogrulama
+test_split_name: test
+prepared_image_directory: veri/islenmis/asma/hazir_goruntuler
+
+# --- model ---
+model_architecture: resnet18
+pretrained: true
+image_size: 224
+batch_size: 32
+num_workers: 0
+
+# --- eğitim ---
+stage1_epochs: 8
+fine_tune_epochs: 15
+early_stopping_patience: 5
+stage1_early_stopping_patience: 3
+stage1_learning_rate: 0.001
+backbone_learning_rate: 0.0001
+classifier_learning_rate: 0.0005
+weight_decay: 0.0001
+use_class_weights: true      # notebook: CrossEntropyLoss(weight=...)
+freeze_batchnorm: true       # notebook: BatchNorm eval + parametreleri dondurulmuş
+mixed_precision: true        # notebook: CUDA'da AMP
+deterministic: true          # notebook: cudnn.deterministic=True
+grad_clip_norm: 0            # notebook'ta gradyan kırpma yok
+scheduler_patience: 2
+stage1_scheduler_patience: 1
+random_seed: 42
+
+stage1_checkpoint: modeller/asma/resnet18_asama1_en_iyi.pt
+retrain_stage1: false
+
+# --- güven eşiği ---
+confidence_threshold: 0.70
+confidence_threshold_mode: validation
+
+# --- dönüşümler ---
+# Notebook: Resize((224, 224)) -> yatay çevirme -> ColorJitter(0.08) (eğitimde).
+preprocessing:
+  crop_leaf: false
+  pad_to_square: false
+augmentation:
+  horizontal_flip: true
+  vertical_flip: false
+  rotation_degrees: 0
+  # DİKKAT: Renk artırma varsayılan olarak kapalıdır; ancak asma modelinin başarılı tarifini
+  # birebir yeniden üretmek için BİLEREK ve açıkça etkinleştirilmiştir. Kapatmak için: false
+  color_jitter:
+    brightness: 0.08
+    contrast: 0.08
+    saturation: 0.08
+
+# --- çıktılar ---
+output_model_directory: modeller/asma
+report_directory: raporlar/asma

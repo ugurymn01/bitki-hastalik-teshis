@@ -1,0 +1,5 @@
+﻿sinif_indeksi,sinif,turkce_sinif,egitim_goruntu_sayisi,sinif_agirligi,egitimde_kullanildi
+0,black_spot,Narenciye siyah lekesi,118,0.8792372881355932,True
+1,canker,Narenciye kanseri,114,0.9100877192982456,True
+2,greening,Narenciye yeşillenme hastalığı (HLB),143,0.7255244755244755,True
+3,healthy,Sağlıklı narenciye yaprağı,40,2.59375,True

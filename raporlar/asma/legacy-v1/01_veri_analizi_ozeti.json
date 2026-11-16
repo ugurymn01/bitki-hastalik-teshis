@@ -1,0 +1,18 @@
+{
+    "bitki": "Asma",
+    "baslangictaki_goruntu_sayisi": 2726,
+    "bozuk_goruntu_sayisi": 0,
+    "sha256_sonrasi_goruntu_sayisi": 2393,
+    "algisal_tekrar_kontrolu_sonrasi": 2074,
+    "elle_haric_tutulan_goruntu_sayisi": 4,
+    "modelde_kullanilacak_goruntu_sayisi": 2070,
+    "goruntu_boyutu": "256x256",
+    "renk_modu": "RGB",
+    "karar": "Ham dosyalar korunacak. Model eğitiminde tekrarlar ve görsel incelemede uygunsuz bulunan görüntüler kullanılmayacak.",
+    "elle_haric_tutulan_dosyalar": {
+        "Bacterial Leaf Spot_62.jpg": "Yaprak çok küçük ve ciddi derecede bulanık.",
+        "Bacterial Leaf Spot_56.jpg": "Tek yaprak yerine dal ve gövde ağırlıklı; hastalık belirtisi belirsiz.",
+        "Downey Mildew_29.jpg": "Görüntü fazla bulanık ve yaprak kıvrılmış; belirti yeterince seçilemiyor.",
+        "Powdery Mildew_3.png": "İnsan eli ve doğal ortam içeriyor; veri setinin genel çekim yapısından farklı."
+    }
+}

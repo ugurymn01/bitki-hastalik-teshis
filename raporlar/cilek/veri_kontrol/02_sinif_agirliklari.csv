@@ -1,0 +1,8 @@
+﻿sinif_indeksi,sinif,turkce_sinif,egitim_goruntu_sayisi,sinif_agirligi,egitimde_kullanildi
+0,angular_leafspot,Köşeli yaprak lekesi (angular leafspot),305,0.8163934426229508,True
+1,leaf_spot,Yaprak lekesi (leaf spot),424,0.5872641509433962,True
+2,powdery_mildew_leaf,Külleme (yaprak),373,0.6675603217158177,True
+3,gray_mold,Gri küf (gray mold),333,0.7477477477477478,True
+4,anthracnose_fruit_rot,Antraknoz meyve çürüklüğü,68,3.661764705882353,True
+5,blossom_blight,Çiçek yanıklığı (blossom blight),146,1.7054794520547945,True
+6,powdery_mildew_fruit,Külleme (meyve),94,2.648936170212766,True

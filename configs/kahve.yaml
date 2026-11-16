@@ -1,0 +1,61 @@
+# Kahve yaprağı besin eksikliği uzman modeli.
+# Değerler 07_kahve_model_egitimi.ipynb içindeki başarılı eğitimden alınmıştır.
+# Yollar proje köküne göre, / ayracıyla yazılır.
+
+plant_id: kahve
+display_name: Kahve Yaprağı Besin Eksikliği
+
+# --- veri ---
+split_csv: veri/islenmis/kahve/kahve_grup_tabanli_bolumler.csv
+class_info_json: veri/islenmis/kahve/kahve_sinif_bilgileri.json
+prepared_image_column: hazir_dosya_yolu
+raw_image_column: dosya_yolu
+label_column: sinif_indeksi
+group_column: benzerlik_grubu
+split_column: yeni_veri_bolumu
+train_split_name: egitim
+validation_split_name: dogrulama
+test_split_name: test
+prepared_image_directory: veri/islenmis/kahve/hazir_goruntuler   # hazır 224x224 görüntüler yeniden üretilmez
+model_input_csv: veri/islenmis/kahve/kahve_model_girdileri.csv
+
+# --- model ---
+model_architecture: resnet18
+pretrained: true
+image_size: 224
+batch_size: 32
+num_workers: 0            # Windows/Jupyter uyumu
+
+# --- eğitim ---
+stage1_epochs: 8
+fine_tune_epochs: 15
+early_stopping_patience: 5
+stage1_learning_rate: 0.001
+backbone_learning_rate: 0.0001
+classifier_learning_rate: 0.0005
+weight_decay: 0.0001
+use_class_weights: false  # notebook'ta sınıf ağırlığı kullanılmadı
+grad_clip_norm: 5.0
+random_seed: 42
+
+# Kayıtlı birinci aşama modeli varsa yeniden eğitilmez; ince ayar bundan devam eder.
+stage1_checkpoint: modeller/kahve/resnet18_kahve_asama1_en_iyi.pt
+retrain_stage1: false
+
+# --- güven eşiği ---
+confidence_threshold: 0.70             # mevcut modelin eşiği / yedek değer
+confidence_threshold_mode: validation  # yeni eğitimlerde eşik doğrulama kümesinden seçilir
+
+# --- dönüşümler (kahve: kırp + kareye tamamla + 224; yalnızca yatay çevirme) ---
+preprocessing:
+  crop_leaf: true
+  pad_to_square: true
+augmentation:
+  horizontal_flip: true
+  vertical_flip: false
+  rotation_degrees: 0
+  color_jitter: false
+
+# --- çıktılar ---
+output_model_directory: modeller/kahve
+report_directory: raporlar/kahve

@@ -1,0 +1,46 @@
+{
+    "sinif_listesi": [
+        "healthy",
+        "dm",
+        "jas",
+        "jas_mit",
+        "k",
+        "ls",
+        "n",
+        "n_k",
+        "n_mg"
+    ],
+    "sinif_indeksleri": {
+        "healthy": 0,
+        "dm": 1,
+        "jas": 2,
+        "jas_mit": 3,
+        "k": 4,
+        "ls": 5,
+        "n": 6,
+        "n_k": 7,
+        "n_mg": 8
+    },
+    "turkce_sinif_adlari": {
+        "healthy": "Sağlıklı su kabağı yaprağı",
+        "dm": "Mildiyö hastalığı",
+        "jas": "Yaprak piresi zararı",
+        "jas_mit": "Yaprak piresi ve akar zararı",
+        "k": "Potasyum eksikliği",
+        "ls": "Yaprak lekesi hastalığı",
+        "n": "Azot eksikliği",
+        "n_k": "Azot ve potasyum eksikliği",
+        "n_mg": "Azot ve magnezyum eksikliği"
+    },
+    "kategoriler": {
+        "healthy": "saglikli",
+        "dm": "hastalik",
+        "jas": "zararli",
+        "jas_mit": "zararli",
+        "k": "besin_eksikligi",
+        "ls": "hastalik",
+        "n": "besin_eksikligi",
+        "n_k": "besin_eksikligi",
+        "n_mg": "besin_eksikligi"
+    }
+}

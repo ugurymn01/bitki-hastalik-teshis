@@ -1,0 +1,38 @@
+{
+    "sinif_listesi": [
+        "healthy",
+        "jas_mit",
+        "k",
+        "lm",
+        "mit",
+        "n",
+        "n_k"
+    ],
+    "sinif_indeksleri": {
+        "healthy": 0,
+        "jas_mit": 1,
+        "k": 2,
+        "lm": 3,
+        "mit": 4,
+        "n": 5,
+        "n_k": 6
+    },
+    "turkce_sinif_adlari": {
+        "healthy": "Sağlıklı domates yaprağı",
+        "jas_mit": "Yaprak piresi ve akar zararı",
+        "k": "Potasyum eksikliği",
+        "lm": "Yaprak galeri sineği zararı",
+        "mit": "Akar zararı",
+        "n": "Azot eksikliği",
+        "n_k": "Azot ve potasyum eksikliği"
+    },
+    "kategoriler": {
+        "healthy": "saglikli",
+        "jas_mit": "zararli",
+        "k": "besin_eksikligi",
+        "lm": "zararli",
+        "mit": "zararli",
+        "n": "besin_eksikligi",
+        "n_k": "besin_eksikligi"
+    }
+}

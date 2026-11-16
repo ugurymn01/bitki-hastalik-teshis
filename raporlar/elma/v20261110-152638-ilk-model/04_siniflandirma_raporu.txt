@@ -1,0 +1,9 @@
+                                       precision    recall  f1-score   support
+
+Alternarya yaprak lekesi (alternaria)     0.9937    0.8246    0.9013       382
+ Elma mozaik hastalığı (apple mosaic)     0.9719    1.0000    0.9857       380
+                Sağlıklı elma yaprağı     0.7358    0.9873    0.8432       158
+
+                             accuracy                         0.9250       920
+                            macro avg     0.9005    0.9373    0.9101       920
+                         weighted avg     0.9404    0.9250    0.9262       920

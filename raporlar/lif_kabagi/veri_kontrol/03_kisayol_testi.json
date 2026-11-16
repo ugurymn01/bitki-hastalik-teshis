@@ -1,0 +1,213 @@
+{
+  "genel": {
+    "ornek_sayisi": 430,
+    "sinif_sayisi": 7,
+    "sans_duzeyi": 0.14285714285714285,
+    "cogunluk_sinifi_orani": 0.3488372093023256,
+    "kenar": {
+      "dogruluk": 0.43488372093023253,
+      "dengeli_dogruluk": 0.3739672390695409,
+      "fark": 0.23111009621239803,
+      "risk": "orta"
+    },
+    "tum_goruntu": {
+      "dogruluk": 0.45348837209302323,
+      "dengeli_dogruluk": 0.3989042415385127,
+      "fark": 0.2560470986813699,
+      "risk": "yüksek"
+    },
+    "dengeli_dogruluk": 0.3739672390695409,
+    "fark": 0.23111009621239803,
+    "risk": "orta",
+    "grup_duyarli": true
+  },
+  "sinif_bazli": [
+    {
+      "sinif": "Azot eksikliği",
+      "destek": 150,
+      "recall_yalniz_kenar_sayilariyla": 0.6
+    },
+    {
+      "sinif": "Azot ve magnezyum eksikliği",
+      "destek": 34,
+      "recall_yalniz_kenar_sayilariyla": 0.4411764705882353
+    },
+    {
+      "sinif": "Kabak tırtılı zararı",
+      "destek": 33,
+      "recall_yalniz_kenar_sayilariyla": 0.3333333333333333
+    },
+    {
+      "sinif": "Kabak yaprak yiyen böcek ve akar zararı",
+      "destek": 25,
+      "recall_yalniz_kenar_sayilariyla": 0.24
+    },
+    {
+      "sinif": "Kabak yaprak yiyen böcek ve böcek yumurta kümesi zararı",
+      "destek": 39,
+      "recall_yalniz_kenar_sayilariyla": 0.3333333333333333
+    },
+    {
+      "sinif": "Kabak yaprak yiyen böcek zararı",
+      "destek": 80,
+      "recall_yalniz_kenar_sayilariyla": 0.525
+    },
+    {
+      "sinif": "Sağlıklı lif kabağı yaprağı",
+      "destek": 69,
+      "recall_yalniz_kenar_sayilariyla": 0.14492753623188406
+    }
+  ],
+  "yuksek_riskli_cift_sayisi": 0,
+  "en_ayrisan_ciftler": [
+    {
+      "sinif_a": "Azot eksikliği",
+      "sinif_b": "Kabak tırtılı zararı",
+      "n_a": 150,
+      "n_b": 33,
+      "dengeli_dogruluk": 0.8824242424242424,
+      "dengeli_dogruluk_tum_goruntu": 0.9142424242424243,
+      "risk": "orta",
+      "not": ""
+    },
+    {
+      "sinif_a": "Azot eksikliği",
+      "sinif_b": "Kabak yaprak yiyen böcek zararı",
+      "n_a": 150,
+      "n_b": 80,
+      "dengeli_dogruluk": 0.8566666666666667,
+      "dengeli_dogruluk_tum_goruntu": 0.895,
+      "risk": "orta",
+      "not": ""
+    },
+    {
+      "sinif_a": "Azot ve magnezyum eksikliği",
+      "sinif_b": "Kabak yaprak yiyen böcek zararı",
+      "n_a": 34,
+      "n_b": 80,
+      "dengeli_dogruluk": 0.8327205882352942,
+      "dengeli_dogruluk_tum_goruntu": 0.9121323529411764,
+      "risk": "orta",
+      "not": ""
+    },
+    {
+      "sinif_a": "Azot ve magnezyum eksikliği",
+      "sinif_b": "Sağlıklı lif kabağı yaprağı",
+      "n_a": 34,
+      "n_b": 69,
+      "dengeli_dogruluk": 0.8318414322250639,
+      "dengeli_dogruluk_tum_goruntu": 0.8687127024722933,
+      "risk": "orta",
+      "not": ""
+    },
+    {
+      "sinif_a": "Azot ve magnezyum eksikliği",
+      "sinif_b": "Kabak yaprak yiyen böcek ve akar zararı",
+      "n_a": 34,
+      "n_b": 25,
+      "dengeli_dogruluk": 0.7917647058823529,
+      "dengeli_dogruluk_tum_goruntu": 0.9505882352941176,
+      "risk": "düşük",
+      "not": "küçük örnek: sonuç gürültülü"
+    },
+    {
+      "sinif_a": "Kabak tırtılı zararı",
+      "sinif_b": "Kabak yaprak yiyen böcek ve böcek yumurta kümesi zararı",
+      "n_a": 33,
+      "n_b": 39,
+      "dengeli_dogruluk": 0.7913752913752914,
+      "dengeli_dogruluk_tum_goruntu": 0.824009324009324,
+      "risk": "düşük",
+      "not": ""
+    },
+    {
+      "sinif_a": "Azot eksikliği",
+      "sinif_b": "Kabak yaprak yiyen böcek ve akar zararı",
+      "n_a": 150,
+      "n_b": 25,
+      "dengeli_dogruluk": 0.7833333333333334,
+      "dengeli_dogruluk_tum_goruntu": 0.9066666666666667,
+      "risk": "düşük",
+      "not": "küçük örnek: sonuç gürültülü"
+    },
+    {
+      "sinif_a": "Azot ve magnezyum eksikliği",
+      "sinif_b": "Kabak tırtılı zararı",
+      "n_a": 34,
+      "n_b": 33,
+      "dengeli_dogruluk": 0.7754010695187166,
+      "dengeli_dogruluk_tum_goruntu": 0.8952762923351159,
+      "risk": "düşük",
+      "not": ""
+    }
+  ],
+  "ozellikler": [
+    "tum_gri_ortalama",
+    "tum_gri_std",
+    "tum_koyu_disi_oran",
+    "tum_acik_oran",
+    "tum_kirmizi",
+    "tum_yesil",
+    "tum_mavi",
+    "tum_doygunluk",
+    "kenar_gri_ortalama",
+    "kenar_gri_std",
+    "kenar_koyu_disi_oran",
+    "kenar_acik_oran",
+    "kenar_kirmizi",
+    "kenar_yesil",
+    "kenar_mavi",
+    "kenar_doygunluk"
+  ],
+  "uyarilar": [],
+  "yorum": [
+    "Yalnızca görüntünün DÖRT KÖŞESİNİN (arka plan) genel parlaklık/renk sayılarıyla çalışan basit bir program dengeli doğrulukta %37.4 elde etti (şans düzeyi %14.3). Kısayol riski: orta.",
+    "Tüm görüntünün sayılarıyla (yaprak dahil) %39.9: bu kısmen meşru olabilir (hastalıklı yaprak gerçekten daha sarı/kahverengidir), yalnızca bilgi içindir."
+  ],
+  "oturum_analizi": {
+    "tarihi_olan_goruntu": 395,
+    "toplam": 430,
+    "aylar_sinif_bazli": {
+      "Azot eksikliği": {
+        "2022-07": 119,
+        "2022-08": 8,
+        "2023-05": 23
+      },
+      "Azot ve magnezyum eksikliği": {
+        "2022-07": 13,
+        "2022-08": 1
+      },
+      "Kabak tırtılı zararı": {
+        "2022-08": 33
+      },
+      "Kabak yaprak yiyen böcek ve akar zararı": {
+        "2022-07": 1,
+        "2022-08": 9
+      },
+      "Kabak yaprak yiyen böcek ve böcek yumurta kümesi zararı": {
+        "2022-07": 29,
+        "2022-08": 10
+      },
+      "Kabak yaprak yiyen böcek zararı": {
+        "2022-07": 9,
+        "2022-08": 71
+      },
+      "Sağlıklı lif kabağı yaprağı": {
+        "2022-07": 18,
+        "2022-08": 41,
+        "2023-05": 10
+      }
+    },
+    "metadata_eksik_oran_sinif_bazli": {
+      "Azot eksikliği": 0.0,
+      "Azot ve magnezyum eksikliği": 0.5882352941176471,
+      "Kabak tırtılı zararı": 0.0,
+      "Kabak yaprak yiyen böcek ve akar zararı": 0.6,
+      "Kabak yaprak yiyen böcek ve böcek yumurta kümesi zararı": 0.0,
+      "Kabak yaprak yiyen böcek zararı": 0.0,
+      "Sağlıklı lif kabağı yaprağı": 0.0
+    },
+    "ayrik_donemli_ciftler": [],
+    "metadata_eksikligi_sinifa_bagli": true
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "plant_id": "patlican",
+  "kaynak_klasor": "veri\\ham\\sebze_verisi",
+  "olusturulma_zamani": "2026-11-02T14:27:33",
+  "toplam_goruntu_sayisi": 685,
+  "okunabilir_goruntu_sayisi": 685,
+  "bozuk_goruntuler": [],
+  "en_sik_10_boyut": [
+    {
+      "boyut": [
+        3024,
+        3024
+      ],
+      "goruntu_sayisi": 685
+    }
+  ],
+  "en_kucuk_kenar": 3024,
+  "en_buyuk_kenar": 3024,
+  "224ten_kucuk_kenarli_goruntuler": [],
+  "2_5ten_buyuk_en_boy_oranli_goruntuler": []
+}

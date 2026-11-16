@@ -1,0 +1,80 @@
+{
+    "test_goruntu_sayisi": 68,
+    "test_dogrulugu_guven_araligi95": [
+        0.5433701723652863,
+        0.7628590875621094
+    ],
+    "otomatik_sonuc_dogrulugu_guven_araligi95": [
+        0.5924270453692919,
+        0.8939290451059105
+    ],
+    "test_dogrulugu": 0.6617647058823529,
+    "weighted_f1": 0.6464336413298352,
+    "guven_esigi": 0.7,
+    "deneysel_sinif_tahmini_sayisi": 18,
+    "otomatik_sonuc_sayisi": 27,
+    "otomatik_sonuc_orani": 0.39705882352941174,
+    "otomatik_sonuc_dogrulugu": 0.7777777777777778,
+    "incelemeye_giden": 41,
+    "otomatikten_gecen_yanlis": 6,
+    "yuksek_guvenli_yanlis_sayisi": 8,
+    "kategori_bazli": [
+        {
+            "kategori": "saglikli",
+            "kategori_adi": "Sağlıklı",
+            "sinif_sayisi": 1,
+            "destek": 9,
+            "tam_sinif_dogru": 1,
+            "tam_sinif_dogruluk": 0.1111111111111111,
+            "tam_sinif_alt_sinir95": 0.019890371327130535,
+            "tam_sinif_ust_sinir95": 0.4350062147680601,
+            "tur_dogru": 1,
+            "tur_dogruluk": 0.1111111111111111,
+            "tur_alt_sinir95": 0.019890371327130535,
+            "tur_ust_sinir95": 0.4350062147680601,
+            "uyari": "destek < 20: sonuç zayıf"
+        },
+        {
+            "kategori": "besin_eksikligi",
+            "kategori_adi": "Besin eksikliği",
+            "sinif_sayisi": 3,
+            "destek": 54,
+            "tam_sinif_dogru": 39,
+            "tam_sinif_dogruluk": 0.7222222222222222,
+            "tam_sinif_alt_sinir95": 0.5910930359127778,
+            "tam_sinif_ust_sinir95": 0.823833245517888,
+            "tur_dogru": 47,
+            "tur_dogruluk": 0.8703703703703703,
+            "tur_alt_sinir95": 0.7557801946793228,
+            "tur_ust_sinir95": 0.9357636077051201,
+            "uyari": ""
+        },
+        {
+            "kategori": "hastalik",
+            "kategori_adi": "Hastalık",
+            "sinif_sayisi": 1,
+            "destek": 5,
+            "tam_sinif_dogru": 5,
+            "tam_sinif_dogruluk": 1.0,
+            "tam_sinif_alt_sinir95": 0.5655085052479191,
+            "tam_sinif_ust_sinir95": 1.0,
+            "tur_dogru": 5,
+            "tur_dogruluk": 1.0,
+            "tur_alt_sinir95": 0.5655085052479191,
+            "tur_ust_sinir95": 1.0,
+            "uyari": "destek < 20: sonuç zayıf"
+        }
+    ],
+    "model": "resnet18",
+    "plant_id": "yilan_kabagi",
+    "model_surumu": "v20261103-174351-ilk-model",
+    "grup_bazli_test_dogrulugu": 0.6617647058823529,
+    "test_grup_sayisi": 68,
+    "zayif_destekli_siniflar": [
+        "Sağlıklı yılan kabağı yaprağı",
+        "Potasyum eksikliği",
+        "Yaprak lekesi hastalığı",
+        "Azot eksikliği"
+    ],
+    "degerlendirme_zamani": "2026-11-04T09:30:28"
+}

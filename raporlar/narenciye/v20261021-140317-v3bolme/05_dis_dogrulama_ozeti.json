@@ -1,0 +1,35 @@
+{
+    "plant_id": "narenciye",
+    "model_surumu": "v20261021-140317-v3bolme",
+    "dis_dogrulama_csv": "veri/islenmis/narenciye/narenciye_dis_dogrulama.csv",
+    "guven_esigi": 0.7,
+    "tum_goruntuler": {
+        "goruntu_sayisi": 428,
+        "dogruluk": 0.780373831775701,
+        "guven_araligi95": [
+            0.738753129688519,
+            0.8170062042894952
+        ],
+        "otomatik_sonuc_orani": 0.5630841121495327,
+        "otomatikten_gecen_yanlis": 33
+    },
+    "egitimle_yakin_goruntu_sayisi": 0,
+    "egitimle_yakin_haric_temiz": {
+        "goruntu_sayisi": 428,
+        "dogruluk": 0.780373831775701,
+        "guven_araligi95": [
+            0.738753129688519,
+            0.8170062042894952
+        ],
+        "otomatik_sonuc_orani": 0.5630841121495327,
+        "otomatikten_gecen_yanlis": 33
+    },
+    "sinif_dagilimi": {
+        "Narenciye siyah lekesi": 2,
+        "Narenciye kanseri": 0,
+        "Narenciye yeşillenme hastalığı (HLB)": 0,
+        "Sağlıklı narenciye yaprağı": 426
+    },
+    "uyari": "Bu küme model/eşik seçiminde kullanılmaz; yalnızca raporlanır. Sınıf dağılımı dengesiz olabilir: genel doğruluk yerine sınıf bazlı sonuçlara bakın.",
+    "degerlendirme_zamani": "2026-10-21T14:04:32"
+}

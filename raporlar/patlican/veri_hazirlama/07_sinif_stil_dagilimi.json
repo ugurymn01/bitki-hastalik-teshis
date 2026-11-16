@@ -1,0 +1,151 @@
+{
+  "plant_id": "patlican",
+  "kaynak_klasor": "veri\\ham\\sebze_verisi",
+  "olusturulma_zamani": "2026-11-02T14:08:40",
+  "siniflar": [
+    {
+      "sinif": "eggplant__EB",
+      "toplam_goruntu_sayisi": 74,
+      "dosya_turleri": {
+        ".jpg": 74
+      },
+      "en_sik_5_boyut": [
+        {
+          "boyut": [
+            3024,
+            3024
+          ],
+          "goruntu_sayisi": 74
+        }
+      ]
+    },
+    {
+      "sinif": "eggplant__FB",
+      "toplam_goruntu_sayisi": 36,
+      "dosya_turleri": {
+        ".jpg": 36
+      },
+      "en_sik_5_boyut": [
+        {
+          "boyut": [
+            3024,
+            3024
+          ],
+          "goruntu_sayisi": 36
+        }
+      ]
+    },
+    {
+      "sinif": "eggplant__healthy",
+      "toplam_goruntu_sayisi": 92,
+      "dosya_turleri": {
+        ".jpg": 92
+      },
+      "en_sik_5_boyut": [
+        {
+          "boyut": [
+            3024,
+            3024
+          ],
+          "goruntu_sayisi": 92
+        }
+      ]
+    },
+    {
+      "sinif": "eggplant__JAS",
+      "toplam_goruntu_sayisi": 34,
+      "dosya_turleri": {
+        ".jpg": 34
+      },
+      "en_sik_5_boyut": [
+        {
+          "boyut": [
+            3024,
+            3024
+          ],
+          "goruntu_sayisi": 34
+        }
+      ]
+    },
+    {
+      "sinif": "eggplant__K",
+      "toplam_goruntu_sayisi": 106,
+      "dosya_turleri": {
+        ".jpg": 106
+      },
+      "en_sik_5_boyut": [
+        {
+          "boyut": [
+            3024,
+            3024
+          ],
+          "goruntu_sayisi": 106
+        }
+      ]
+    },
+    {
+      "sinif": "eggplant__MIT",
+      "toplam_goruntu_sayisi": 75,
+      "dosya_turleri": {
+        ".jpg": 75
+      },
+      "en_sik_5_boyut": [
+        {
+          "boyut": [
+            3024,
+            3024
+          ],
+          "goruntu_sayisi": 75
+        }
+      ]
+    },
+    {
+      "sinif": "eggplant__MIT_EB",
+      "toplam_goruntu_sayisi": 95,
+      "dosya_turleri": {
+        ".jpg": 95
+      },
+      "en_sik_5_boyut": [
+        {
+          "boyut": [
+            3024,
+            3024
+          ],
+          "goruntu_sayisi": 95
+        }
+      ]
+    },
+    {
+      "sinif": "eggplant__N",
+      "toplam_goruntu_sayisi": 67,
+      "dosya_turleri": {
+        ".jpg": 67
+      },
+      "en_sik_5_boyut": [
+        {
+          "boyut": [
+            3024,
+            3024
+          ],
+          "goruntu_sayisi": 67
+        }
+      ]
+    },
+    {
+      "sinif": "eggplant__N_K",
+      "toplam_goruntu_sayisi": 106,
+      "dosya_turleri": {
+        ".jpg": 106
+      },
+      "en_sik_5_boyut": [
+        {
+          "boyut": [
+            3024,
+            3024
+          ],
+          "goruntu_sayisi": 106
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+                                      precision    recall  f1-score   support
+
+              Narenciye siyah lekesi     0.9048    0.7917    0.8444        24
+                   Narenciye kanseri     1.0000    0.8750    0.9333        24
+Narenciye yeşillenme hastalığı (HLB)     0.8235    1.0000    0.9032        28
+          Sağlıklı narenciye yaprağı     1.0000    1.0000    1.0000         9
+
+                            accuracy                         0.9059        85
+                           macro avg     0.9321    0.9167    0.9203        85
+                        weighted avg     0.9150    0.9059    0.9054        85

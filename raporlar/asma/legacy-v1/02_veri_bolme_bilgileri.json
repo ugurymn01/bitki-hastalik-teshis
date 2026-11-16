@@ -1,0 +1,28 @@
+{
+    "bitki": "Asma",
+    "rastgele_tohum": 42,
+    "bolme_oranlari": {
+        "egitim": 0.7,
+        "dogrulama": 0.15,
+        "test": 0.15
+    },
+    "goruntu_sayilari": {
+        "toplam": 2070,
+        "egitim": 1449,
+        "dogrulama": 310,
+        "test": 311
+    },
+    "sinif_etiketleri": {
+        "asma_kullemesi": 0,
+        "asma_mildiyosu": 1,
+        "bakteriyel_yaprak_lekesi": 2,
+        "saglikli_yaprak": 3
+    },
+    "sinif_agirliklari": {
+        "asma_kullemesi": 1.326923,
+        "asma_mildiyosu": 0.536667,
+        "bakteriyel_yaprak_lekesi": 5.25,
+        "saglikli_yaprak": 0.838542
+    },
+    "veri_sizintisi_tespit_edildi": false
+}

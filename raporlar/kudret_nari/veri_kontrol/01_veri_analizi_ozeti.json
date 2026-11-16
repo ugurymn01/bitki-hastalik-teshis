@@ -1,0 +1,47 @@
+{
+    "bitki": "Kudret Narı Yaprağı Hastalık, Zararlı, Besin Eksikliği",
+    "plant_id": "kudret_nari",
+    "toplam_goruntu": 783,
+    "toplam_sinif": 9,
+    "toplam_benzerlik_grubu": 779,
+    "birden_fazla_goruntulu_grup": 4,
+    "en_buyuk_grup": 2,
+    "bolum_sayilari": {
+        "egitim": 550,
+        "dogrulama": 117,
+        "test": 116
+    },
+    "goruntu_boyutu": 224,
+    "on_isleme": {
+        "crop_leaf": false,
+        "pad_to_square": true,
+        "pad_color": [
+            0,
+            0,
+            0
+        ],
+        "leaf_saturation_threshold": 30,
+        "leaf_margin_ratio": 0.08,
+        "leaf_max_side": 600
+    },
+    "artirma": {
+        "horizontal_flip": true,
+        "vertical_flip": false,
+        "rotation_degrees": 0,
+        "color_jitter": false
+    },
+    "uyarilar": [],
+    "yakin_komsu_kontrolu": {
+        "yakin_cift_sayisi": 0,
+        "etkilenen_goruntu_sayisi": 0,
+        "bolum_ciftleri": {},
+        "test_goruntusu_etkilenen": 0,
+        "dhash_esigi": 2,
+        "phash_esigi": 4,
+        "embedding_esigi": 0.98,
+        "farkli_sinifli_yakin_cift": 0,
+        "test_goruntu_sayisi": 116,
+        "politika": "error"
+    },
+    "olusturma": "2026-11-03T15:03:58"
+}

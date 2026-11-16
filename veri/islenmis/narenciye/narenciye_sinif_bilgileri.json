@@ -1,0 +1,20 @@
+{
+  "sinif_listesi": [
+    "black_spot",
+    "canker",
+    "greening",
+    "healthy"
+  ],
+  "sinif_indeksleri": {
+    "black_spot": 0,
+    "canker": 1,
+    "greening": 2,
+    "healthy": 3
+  },
+  "turkce_sinif_adlari": {
+    "black_spot": "Narenciye siyah lekesi",
+    "canker": "Narenciye kanseri",
+    "greening": "Narenciye yeşillenme hastalığı (HLB)",
+    "healthy": "Sağlıklı narenciye yaprağı"
+  }
+}

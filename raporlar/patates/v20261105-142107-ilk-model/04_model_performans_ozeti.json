@@ -1,0 +1,77 @@
+{
+    "test_goruntu_sayisi": 458,
+    "test_dogrulugu_guven_araligi95": [
+        0.6506590123247709,
+        0.7347545147373213
+    ],
+    "otomatik_sonuc_dogrulugu_guven_araligi95": [
+        0.728767775602654,
+        0.8213516421329388
+    ],
+    "test_dogrulugu": 0.6943231441048034,
+    "weighted_f1": 0.6886642329733251,
+    "guven_esigi": 0.7,
+    "deneysel_sinif_tahmini_sayisi": 13,
+    "otomatik_sonuc_sayisi": 307,
+    "otomatik_sonuc_orani": 0.6703056768558951,
+    "otomatik_sonuc_dogrulugu": 0.7785016286644951,
+    "incelemeye_giden": 151,
+    "otomatikten_gecen_yanlis": 68,
+    "yuksek_guvenli_yanlis_sayisi": 71,
+    "kategori_bazli": [
+        {
+            "kategori": "saglikli",
+            "kategori_adi": "Sağlıklı",
+            "sinif_sayisi": 1,
+            "destek": 30,
+            "tam_sinif_dogru": 23,
+            "tam_sinif_dogruluk": 0.7666666666666667,
+            "tam_sinif_alt_sinir95": 0.5907132766967574,
+            "tam_sinif_ust_sinir95": 0.8820776078949878,
+            "tur_dogru": 23,
+            "tur_dogruluk": 0.7666666666666667,
+            "tur_alt_sinir95": 0.5907132766967574,
+            "tur_ust_sinir95": 0.8820776078949878,
+            "uyari": ""
+        },
+        {
+            "kategori": "zararli",
+            "kategori_adi": "Zararlı (böcek/akar)",
+            "sinif_sayisi": 2,
+            "destek": 101,
+            "tam_sinif_dogru": 63,
+            "tam_sinif_dogruluk": 0.6237623762376238,
+            "tam_sinif_alt_sinir95": 0.5263845938651245,
+            "tam_sinif_ust_sinir95": 0.7120703705764712,
+            "tur_dogru": 65,
+            "tur_dogruluk": 0.6435643564356436,
+            "tur_alt_sinir95": 0.5464728305457442,
+            "tur_ust_sinir95": 0.7301349282065068,
+            "uyari": ""
+        },
+        {
+            "kategori": "hastalik",
+            "kategori_adi": "Hastalık",
+            "sinif_sayisi": 4,
+            "destek": 327,
+            "tam_sinif_dogru": 232,
+            "tam_sinif_dogruluk": 0.709480122324159,
+            "tam_sinif_alt_sinir95": 0.6580653074848694,
+            "tam_sinif_ust_sinir95": 0.7560301387951632,
+            "tur_dogru": 287,
+            "tur_dogruluk": 0.8776758409785933,
+            "tur_alt_sinir95": 0.837711433483356,
+            "tur_ust_sinir95": 0.9088694076200603,
+            "uyari": ""
+        }
+    ],
+    "model": "resnet18",
+    "plant_id": "patates",
+    "model_surumu": "v20261105-142107-ilk-model",
+    "grup_bazli_test_dogrulugu": 0.6894977168949772,
+    "test_grup_sayisi": 438,
+    "zayif_destekli_siniflar": [
+        "Nematod (nematode)"
+    ],
+    "degerlendirme_zamani": "2026-11-05T14:41:23"
+}

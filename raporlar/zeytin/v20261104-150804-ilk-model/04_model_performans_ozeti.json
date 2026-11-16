@@ -1,0 +1,75 @@
+{
+    "test_goruntu_sayisi": 509,
+    "test_dogrulugu_guven_araligi95": [
+        0.8771825194762408,
+        0.9281343658934329
+    ],
+    "otomatik_sonuc_dogrulugu_guven_araligi95": [
+        0.8987440130017988,
+        0.9457924102962553
+    ],
+    "test_dogrulugu": 0.9056974459724951,
+    "weighted_f1": 0.9057095449737325,
+    "guven_esigi": 0.65,
+    "deneysel_sinif_tahmini_sayisi": 0,
+    "otomatik_sonuc_sayisi": 484,
+    "otomatik_sonuc_orani": 0.9508840864440079,
+    "otomatik_sonuc_dogrulugu": 0.9256198347107438,
+    "incelemeye_giden": 25,
+    "otomatikten_gecen_yanlis": 36,
+    "yuksek_guvenli_yanlis_sayisi": 36,
+    "kategori_bazli": [
+        {
+            "kategori": "saglikli",
+            "kategori_adi": "Sağlıklı",
+            "sinif_sayisi": 1,
+            "destek": 157,
+            "tam_sinif_dogru": 143,
+            "tam_sinif_dogruluk": 0.910828025477707,
+            "tam_sinif_alt_sinir95": 0.8558916184304337,
+            "tam_sinif_ust_sinir95": 0.946139696851185,
+            "tur_dogru": 143,
+            "tur_dogruluk": 0.910828025477707,
+            "tur_alt_sinir95": 0.8558916184304337,
+            "tur_ust_sinir95": 0.946139696851185,
+            "uyari": ""
+        },
+        {
+            "kategori": "zararli",
+            "kategori_adi": "Zararlı (böcek/akar)",
+            "sinif_sayisi": 1,
+            "destek": 133,
+            "tam_sinif_dogru": 126,
+            "tam_sinif_dogruluk": 0.9473684210526315,
+            "tam_sinif_alt_sinir95": 0.8953439962165648,
+            "tam_sinif_ust_sinir95": 0.9742745992982493,
+            "tur_dogru": 126,
+            "tur_dogruluk": 0.9473684210526315,
+            "tur_alt_sinir95": 0.8953439962165648,
+            "tur_ust_sinir95": 0.9742745992982493,
+            "uyari": ""
+        },
+        {
+            "kategori": "hastalik",
+            "kategori_adi": "Hastalık",
+            "sinif_sayisi": 1,
+            "destek": 219,
+            "tam_sinif_dogru": 192,
+            "tam_sinif_dogruluk": 0.8767123287671232,
+            "tam_sinif_alt_sinir95": 0.8265659010468595,
+            "tam_sinif_ust_sinir95": 0.9138703550202302,
+            "tur_dogru": 192,
+            "tur_dogruluk": 0.8767123287671232,
+            "tur_alt_sinir95": 0.8265659010468595,
+            "tur_ust_sinir95": 0.9138703550202302,
+            "uyari": ""
+        }
+    ],
+    "model": "resnet18",
+    "plant_id": "zeytin",
+    "model_surumu": "v20261104-150804-ilk-model",
+    "grup_bazli_test_dogrulugu": 0.9034907597535934,
+    "test_grup_sayisi": 487,
+    "zayif_destekli_siniflar": [],
+    "degerlendirme_zamani": "2026-11-04T15:19:18"
+}

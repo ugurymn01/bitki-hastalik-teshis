@@ -1,0 +1,9 @@
+                                      precision    recall  f1-score   support
+
+             Sağlıklı zeytin yaprağı     0.8882    0.9108    0.8994       157
+      Zeytin akarı (aculus olearius)     0.8750    0.9474    0.9097       133
+Halkalı yaprak lekesi (peacock spot)     0.9412    0.8767    0.9078       219
+
+                            accuracy                         0.9057       509
+                           macro avg     0.9015    0.9116    0.9056       509
+                        weighted avg     0.9075    0.9057    0.9057       509

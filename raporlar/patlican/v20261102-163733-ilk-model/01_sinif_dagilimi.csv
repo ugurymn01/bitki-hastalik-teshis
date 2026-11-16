@@ -1,0 +1,10 @@
+﻿sinif_indeksi,sinif,turkce_sinif,goruntu_sayisi
+0,healthy,Sağlıklı patlıcan yaprağı,91
+1,eb,Epilachna böceği zararı,74
+2,fb,Pire böceği zararı,36
+3,jas,Yaprak piresi zararı,34
+4,k,Potasyum eksikliği,105
+5,mit,Akar zararı,75
+6,mit_eb,Akar ve Epilachna böceği zararı,95
+7,n,Azot eksikliği,67
+8,n_k,Azot ve potasyum eksikliği,106

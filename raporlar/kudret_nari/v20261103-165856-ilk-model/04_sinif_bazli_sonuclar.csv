@@ -1,0 +1,10 @@
+﻿sinif_indeksi,turkce_sinif,destek,dogru,duyarlilik_recall,recall_alt_sinir95,recall_ust_sinir95,kesinlik_precision,uyari
+0,Sağlıklı kudret narı yaprağı,27,22,0.8148148148148148,0.6330094349480825,0.9181941342571468,0.6285714285714286,
+1,Mildiyö hastalığı,7,1,0.14285714285714285,0.02567895594897479,0.51313450331903,0.2,destek < 20: bu sınıfın sonucu istatistiksel olarak zayıf
+2,Yaprak piresi zararı,5,5,1.0,0.5655085052479191,1.0,0.8333333333333334,destek < 20: bu sınıfın sonucu istatistiksel olarak zayıf
+3,Potasyum eksikliği,8,7,0.875,0.5291051942301386,0.9775830911367038,1.0,destek < 20: bu sınıfın sonucu istatistiksel olarak zayıf
+4,Potasyum ve magnezyum eksikliği,6,3,0.5,0.18761280689940868,0.8123871931005913,1.0,destek < 20: bu sınıfın sonucu istatistiksel olarak zayıf
+5,Yaprak lekesi hastalığı,5,0,0.0,0.0,0.43449149475208104,0.0,destek < 20: bu sınıfın sonucu istatistiksel olarak zayıf
+6,Azot eksikliği,22,8,0.36363636363636365,0.19732972772607899,0.5704865065628195,0.4444444444444444,
+7,Azot ve potasyum eksikliği,19,12,0.631578947368421,0.4103915749815672,0.8085072762372616,0.8571428571428571,destek < 20: bu sınıfın sonucu istatistiksel olarak zayıf
+8,Azot ve magnezyum eksikliği,17,10,0.5882352941176471,0.36005074385515545,0.7838921396086862,0.43478260869565216,destek < 20: bu sınıfın sonucu istatistiksel olarak zayıf

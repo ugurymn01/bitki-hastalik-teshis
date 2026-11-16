@@ -1,0 +1,123 @@
+{
+  "plant_id": "domates",
+  "kaynak_klasor": "veri\\ham\\sebze_verisi",
+  "olusturulma_zamani": "2026-10-21T16:23:14",
+  "taranan_goruntu_sayisi": 798,
+  "birebir_kopya_grubu_sayisi": 5,
+  "birebir_kopya_olan_fazladan_dosya_sayisi": 5,
+  "farkli_sinif_etiketli_kopya_grubu_sayisi": 5,
+  "kopya_gruplari": [
+    {
+      "sha256": "28511586e038610e38771eac56f22fc3d44e51495e2ae7bab3dd645a3891db89",
+      "siniflar": [
+        "tomato__K",
+        "tomato__N"
+      ],
+      "dosyalar": [
+        "veri\\ham\\sebze_verisi\\tomato__K\\tomato__K (12).JPG",
+        "veri\\ham\\sebze_verisi\\tomato__N\\tomato__N (16).JPG"
+      ]
+    },
+    {
+      "sha256": "5c05ae81e5345f790f6df2bfc305232f1eadd02356f05de836fb29226f13f2fb",
+      "siniflar": [
+        "tomato__MIT",
+        "tomato__N"
+      ],
+      "dosyalar": [
+        "veri\\ham\\sebze_verisi\\tomato__MIT\\tomato__MIT (8).JPG",
+        "veri\\ham\\sebze_verisi\\tomato__N\\tomato__N (26).JPG"
+      ]
+    },
+    {
+      "sha256": "6923e80a8a9b0e8a5e44724228765ccae4ccadc82b293528841d0d1dc0238e8b",
+      "siniflar": [
+        "tomato__MIT",
+        "tomato__N"
+      ],
+      "dosyalar": [
+        "veri\\ham\\sebze_verisi\\tomato__MIT\\tomato__MIT (1).JPG",
+        "veri\\ham\\sebze_verisi\\tomato__N\\tomato__N (21).JPG"
+      ]
+    },
+    {
+      "sha256": "9a5cff1927054f31858963cd77f5f0b2a5a1548fb539035199a22f29982ae62f",
+      "siniflar": [
+        "tomato__K",
+        "tomato__N"
+      ],
+      "dosyalar": [
+        "veri\\ham\\sebze_verisi\\tomato__K\\tomato__K (31).JPG",
+        "veri\\ham\\sebze_verisi\\tomato__N\\tomato__N (25).JPG"
+      ]
+    },
+    {
+      "sha256": "b35feddb65008fd76748a4bb9e35ca47da9bb51ef9bdb6924a1ca39916d98a3e",
+      "siniflar": [
+        "tomato__K",
+        "tomato__N"
+      ],
+      "dosyalar": [
+        "veri\\ham\\sebze_verisi\\tomato__K\\tomato__K (27).JPG",
+        "veri\\ham\\sebze_verisi\\tomato__N\\tomato__N (13).JPG"
+      ]
+    }
+  ],
+  "farkli_sinif_etiketli_kopya_gruplari": [
+    {
+      "sha256": "28511586e038610e38771eac56f22fc3d44e51495e2ae7bab3dd645a3891db89",
+      "siniflar": [
+        "tomato__K",
+        "tomato__N"
+      ],
+      "dosyalar": [
+        "veri\\ham\\sebze_verisi\\tomato__K\\tomato__K (12).JPG",
+        "veri\\ham\\sebze_verisi\\tomato__N\\tomato__N (16).JPG"
+      ]
+    },
+    {
+      "sha256": "5c05ae81e5345f790f6df2bfc305232f1eadd02356f05de836fb29226f13f2fb",
+      "siniflar": [
+        "tomato__MIT",
+        "tomato__N"
+      ],
+      "dosyalar": [
+        "veri\\ham\\sebze_verisi\\tomato__MIT\\tomato__MIT (8).JPG",
+        "veri\\ham\\sebze_verisi\\tomato__N\\tomato__N (26).JPG"
+      ]
+    },
+    {
+      "sha256": "6923e80a8a9b0e8a5e44724228765ccae4ccadc82b293528841d0d1dc0238e8b",
+      "siniflar": [
+        "tomato__MIT",
+        "tomato__N"
+      ],
+      "dosyalar": [
+        "veri\\ham\\sebze_verisi\\tomato__MIT\\tomato__MIT (1).JPG",
+        "veri\\ham\\sebze_verisi\\tomato__N\\tomato__N (21).JPG"
+      ]
+    },
+    {
+      "sha256": "9a5cff1927054f31858963cd77f5f0b2a5a1548fb539035199a22f29982ae62f",
+      "siniflar": [
+        "tomato__K",
+        "tomato__N"
+      ],
+      "dosyalar": [
+        "veri\\ham\\sebze_verisi\\tomato__K\\tomato__K (31).JPG",
+        "veri\\ham\\sebze_verisi\\tomato__N\\tomato__N (25).JPG"
+      ]
+    },
+    {
+      "sha256": "b35feddb65008fd76748a4bb9e35ca47da9bb51ef9bdb6924a1ca39916d98a3e",
+      "siniflar": [
+        "tomato__K",
+        "tomato__N"
+      ],
+      "dosyalar": [
+        "veri\\ham\\sebze_verisi\\tomato__K\\tomato__K (27).JPG",
+        "veri\\ham\\sebze_verisi\\tomato__N\\tomato__N (13).JPG"
+      ]
+    }
+  ]
+}

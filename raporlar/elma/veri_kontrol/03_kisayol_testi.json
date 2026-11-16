@@ -1,0 +1,102 @@
+{
+  "genel": {
+    "ornek_sayisi": 6100,
+    "sinif_sayisi": 3,
+    "sans_duzeyi": 0.3333333333333333,
+    "cogunluk_sinifi_orani": 0.41360655737704916,
+    "kenar": {
+      "dogruluk": 0.6442622950819672,
+      "dengeli_dogruluk": 0.6352298888179413,
+      "fark": 0.301896555484608,
+      "risk": "yüksek"
+    },
+    "tum_goruntu": {
+      "dogruluk": 0.7031147540983607,
+      "dengeli_dogruluk": 0.7082553349162405,
+      "fark": 0.37492200158290717,
+      "risk": "yüksek"
+    },
+    "dengeli_dogruluk": 0.6352298888179413,
+    "fark": 0.301896555484608,
+    "risk": "yüksek",
+    "grup_duyarli": true
+  },
+  "sinif_bazli": [
+    {
+      "sinif": "Alternarya yaprak lekesi (alternaria)",
+      "destek": 2523,
+      "recall_yalniz_kenar_sayilariyla": 0.5683709869203329
+    },
+    {
+      "sinif": "Elma mozaik hastalığı (apple mosaic)",
+      "destek": 2523,
+      "recall_yalniz_kenar_sayilariyla": 0.7395957193816884
+    },
+    {
+      "sinif": "Sağlıklı elma yaprağı",
+      "destek": 1054,
+      "recall_yalniz_kenar_sayilariyla": 0.5977229601518027
+    }
+  ],
+  "yuksek_riskli_cift_sayisi": 0,
+  "en_ayrisan_ciftler": [
+    {
+      "sinif_a": "Elma mozaik hastalığı (apple mosaic)",
+      "sinif_b": "Sağlıklı elma yaprağı",
+      "n_a": 2523,
+      "n_b": 1054,
+      "dengeli_dogruluk": 0.8719892736351186,
+      "dengeli_dogruluk_tum_goruntu": 0.9016772448690267,
+      "risk": "orta",
+      "not": ""
+    },
+    {
+      "sinif_a": "Alternarya yaprak lekesi (alternaria)",
+      "sinif_b": "Elma mozaik hastalığı (apple mosaic)",
+      "n_a": 2523,
+      "n_b": 2523,
+      "dengeli_dogruluk": 0.7449464922711058,
+      "dengeli_dogruluk_tum_goruntu": 0.7780420134760206,
+      "risk": "düşük",
+      "not": ""
+    },
+    {
+      "sinif_a": "Alternarya yaprak lekesi (alternaria)",
+      "sinif_b": "Sağlıklı elma yaprağı",
+      "n_a": 2523,
+      "n_b": 1054,
+      "dengeli_dogruluk": 0.7151156231738217,
+      "dengeli_dogruluk_tum_goruntu": 0.7477563155214908,
+      "risk": "düşük",
+      "not": ""
+    }
+  ],
+  "ozellikler": [
+    "tum_gri_ortalama",
+    "tum_gri_std",
+    "tum_koyu_disi_oran",
+    "tum_acik_oran",
+    "tum_kirmizi",
+    "tum_yesil",
+    "tum_mavi",
+    "tum_doygunluk",
+    "kenar_gri_ortalama",
+    "kenar_gri_std",
+    "kenar_koyu_disi_oran",
+    "kenar_acik_oran",
+    "kenar_kirmizi",
+    "kenar_yesil",
+    "kenar_mavi",
+    "kenar_doygunluk"
+  ],
+  "uyarilar": [],
+  "yorum": [
+    "Yalnızca görüntünün DÖRT KÖŞESİNİN (arka plan) genel parlaklık/renk sayılarıyla çalışan basit bir program dengeli doğrulukta %63.5 elde etti (şans düzeyi %33.3). Kısayol riski: yüksek.",
+    "Tüm görüntünün sayılarıyla (yaprak dahil) %70.8: bu kısmen meşru olabilir (hastalıklı yaprak gerçekten daha sarı/kahverengidir), yalnızca bilgi içindir."
+  ],
+  "oturum_analizi": {
+    "tarihi_olan_goruntu": 0,
+    "toplam": 6100,
+    "not": "EXIF çekim tarihi yok; oturum analizi yapılamadı."
+  }
+}

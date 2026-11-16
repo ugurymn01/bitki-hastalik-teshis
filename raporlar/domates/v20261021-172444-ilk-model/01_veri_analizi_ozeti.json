@@ -1,0 +1,47 @@
+{
+    "bitki": "Domates Yaprağı Zararlı ve Besin Eksikliği",
+    "plant_id": "domates",
+    "toplam_goruntu": 751,
+    "toplam_sinif": 7,
+    "toplam_benzerlik_grubu": 702,
+    "birden_fazla_goruntulu_grup": 41,
+    "en_buyuk_grup": 6,
+    "bolum_sayilari": {
+        "egitim": 526,
+        "dogrulama": 114,
+        "test": 111
+    },
+    "goruntu_boyutu": 224,
+    "on_isleme": {
+        "crop_leaf": false,
+        "pad_to_square": true,
+        "pad_color": [
+            0,
+            0,
+            0
+        ],
+        "leaf_saturation_threshold": 30,
+        "leaf_margin_ratio": 0.08,
+        "leaf_max_side": 600
+    },
+    "artirma": {
+        "horizontal_flip": true,
+        "vertical_flip": false,
+        "rotation_degrees": 0,
+        "color_jitter": false
+    },
+    "uyarilar": [],
+    "yakin_komsu_kontrolu": {
+        "yakin_cift_sayisi": 0,
+        "etkilenen_goruntu_sayisi": 0,
+        "bolum_ciftleri": {},
+        "test_goruntusu_etkilenen": 0,
+        "dhash_esigi": 4,
+        "phash_esigi": 8,
+        "embedding_esigi": 0.96,
+        "farkli_sinifli_yakin_cift": 0,
+        "test_goruntu_sayisi": 111,
+        "politika": "error"
+    },
+    "olusturma": "2026-10-21T17:25:32"
+}

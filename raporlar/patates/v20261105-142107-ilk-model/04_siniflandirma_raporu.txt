@@ -1,0 +1,13 @@
+                                               precision    recall  f1-score   support
+
+                     Sağlıklı patates yaprağı     0.5750    0.7667    0.6571        30
+               Bakteriyel hastalık (bacteria)     0.8387    0.9176    0.8764        85
+                     Mantar hastalığı (fungi)     0.5890    0.7748    0.6693       111
+Phytophthora kaynaklı hastalık (phytophthora)     0.7407    0.3846    0.5063        52
+                      Virüs hastalığı (virus)     0.8421    0.6076    0.7059        79
+                  Zararlı böcek hasarı (pest)     0.6707    0.6044    0.6358        91
+                           Nematod (nematode)     0.6154    0.8000    0.6957        10
+
+                                     accuracy                         0.6943       458
+                                    macro avg     0.6960    0.6937    0.6781       458
+                                 weighted avg     0.7121    0.6943    0.6887       458

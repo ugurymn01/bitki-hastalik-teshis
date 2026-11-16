@@ -1,0 +1,58 @@
+{
+  "plant_id": "narenciye",
+  "kaynak_klasor": "veri\\ham\\narenciye",
+  "olusturulma_zamani": "2026-10-21T11:37:03",
+  "sinif_basina_ornek_sayisi": 5,
+  "siniflar": [
+    {
+      "sinif": "Black spot",
+      "ornek_dosyalar": [
+        "veri\\ham\\narenciye\\Black spot\\74.jpg",
+        "veri\\ham\\narenciye\\Black spot\\b (183).png",
+        "veri\\ham\\narenciye\\Black spot\\b (241).png",
+        "veri\\ham\\narenciye\\Black spot\\b (47).png",
+        "veri\\ham\\narenciye\\Black spot\\bl (6).png"
+      ]
+    },
+    {
+      "sinif": "canker",
+      "ornek_dosyalar": [
+        "veri\\ham\\narenciye\\canker\\1.png.png",
+        "veri\\ham\\narenciye\\canker\\135.p.png",
+        "veri\\ham\\narenciye\\canker\\25.pn.png",
+        "veri\\ham\\narenciye\\canker\\61.pn.png",
+        "veri\\ham\\narenciye\\canker\\99.pn.png"
+      ]
+    },
+    {
+      "sinif": "greening",
+      "ornek_dosyalar": [
+        "veri\\ham\\narenciye\\greening\\g (1).png",
+        "veri\\ham\\narenciye\\greening\\g (144).png",
+        "veri\\ham\\narenciye\\greening\\g (190).png",
+        "veri\\ham\\narenciye\\greening\\g (52).png",
+        "veri\\ham\\narenciye\\greening\\g (99).png"
+      ]
+    },
+    {
+      "sinif": "healthy",
+      "ornek_dosyalar": [
+        "veri\\ham\\narenciye\\healthy\\1.png.png",
+        "veri\\ham\\narenciye\\healthy\\h (156).jpg",
+        "veri\\ham\\narenciye\\healthy\\h (265).jpg",
+        "veri\\ham\\narenciye\\healthy\\h (374).jpg",
+        "veri\\ham\\narenciye\\healthy\\h (99).jpg"
+      ]
+    },
+    {
+      "sinif": "Melanose",
+      "ornek_dosyalar": [
+        "veri\\ham\\narenciye\\Melanose\\142.jpg",
+        "veri\\ham\\narenciye\\Melanose\\33.jpg",
+        "veri\\ham\\narenciye\\Melanose\\SAM_3927Catla.jpg",
+        "veri\\ham\\narenciye\\Melanose\\SAM_3937Catla.jpg",
+        "veri\\ham\\narenciye\\Melanose\\SAM_4840Catla.jpg"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+    "test_goruntu_sayisi": 791,
+    "test_dogrulugu_guven_araligi95": [
+        0.7577525919207465,
+        0.8146885082934346
+    ],
+    "otomatik_sonuc_dogrulugu_guven_araligi95": [
+        0.8420273600527417,
+        0.8949176352719121
+    ],
+    "test_dogrulugu": 0.7876106194690266,
+    "weighted_f1": 0.7868846675543693,
+    "guven_esigi": 0.7,
+    "deneysel_sinif_tahmini_sayisi": 0,
+    "otomatik_sonuc_sayisi": 619,
+    "otomatik_sonuc_orani": 0.7825537294563844,
+    "otomatik_sonuc_dogrulugu": 0.8707592891760905,
+    "incelemeye_giden": 172,
+    "otomatikten_gecen_yanlis": 80,
+    "yuksek_guvenli_yanlis_sayisi": 80,
+    "kategori_bazli": [
+        {
+            "kategori": "saglikli",
+            "kategori_adi": "Sağlıklı",
+            "sinif_sayisi": 1,
+            "destek": 140,
+            "tam_sinif_dogru": 130,
+            "tam_sinif_dogruluk": 0.9285714285714286,
+            "tam_sinif_alt_sinir95": 0.8735089694457876,
+            "tam_sinif_ust_sinir95": 0.9607420399979341,
+            "tur_dogru": 130,
+            "tur_dogruluk": 0.9285714285714286,
+            "tur_alt_sinir95": 0.8735089694457876,
+            "tur_ust_sinir95": 0.9607420399979341,
+            "uyari": ""
+        },
+        {
+            "kategori": "zararli",
+            "kategori_adi": "Zararlı (böcek/akar)",
+            "sinif_sayisi": 3,
+            "destek": 360,
+            "tam_sinif_dogru": 293,
+            "tam_sinif_dogruluk": 0.8138888888888889,
+            "tam_sinif_alt_sinir95": 0.7704460366187813,
+            "tam_sinif_ust_sinir95": 0.8507033866467277,
+            "tur_dogru": 330,
+            "tur_dogruluk": 0.9166666666666666,
+            "tur_alt_sinir95": 0.8835288082626117,
+            "tur_ust_sinir95": 0.9410058243907188,
+            "uyari": ""
+        },
+        {
+            "kategori": "hastalik",
+            "kategori_adi": "Hastalık",
+            "sinif_sayisi": 3,
+            "destek": 291,
+            "tam_sinif_dogru": 200,
+            "tam_sinif_dogruluk": 0.6872852233676976,
+            "tam_sinif_alt_sinir95": 0.6318706636424944,
+            "tam_sinif_ust_sinir95": 0.7378193665296386,
+            "tur_dogru": 261,
+            "tur_dogruluk": 0.8969072164948454,
+            "tur_alt_sinir95": 0.8566430302830224,
+            "tur_ust_sinir95": 0.9268285015496636,
+            "uyari": ""
+        }
+    ],
+    "model": "resnet18",
+    "plant_id": "cay",
+    "model_surumu": "v20261104-164748-ilk-model",
+    "grup_bazli_test_dogrulugu": 0.7841726618705036,
+    "test_grup_sayisi": 695,
+    "zayif_destekli_siniflar": [],
+    "degerlendirme_zamani": "2026-11-04T17:00:48"
+}

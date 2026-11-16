@@ -1,0 +1,13 @@
+﻿standart_etiket,turkce_ad,goruntu_sayisi,veri_bolumu,oran_yuzde
+asma_kullemesi,Asma Küllemesi,273,Eğitim,18.84
+asma_mildiyosu,Asma Mildiyösü,675,Eğitim,46.58
+bakteriyel_yaprak_lekesi,Bakteriyel Yaprak Lekesi,69,Eğitim,4.76
+saglikli_yaprak,Sağlıklı Yaprak,432,Eğitim,29.81
+asma_kullemesi,Asma Küllemesi,58,Doğrulama,18.71
+asma_mildiyosu,Asma Mildiyösü,145,Doğrulama,46.77
+bakteriyel_yaprak_lekesi,Bakteriyel Yaprak Lekesi,15,Doğrulama,4.84
+saglikli_yaprak,Sağlıklı Yaprak,92,Doğrulama,29.68
+asma_kullemesi,Asma Küllemesi,59,Test,18.97
+asma_mildiyosu,Asma Mildiyösü,145,Test,46.62
+bakteriyel_yaprak_lekesi,Bakteriyel Yaprak Lekesi,14,Test,4.5
+saglikli_yaprak,Sağlıklı Yaprak,93,Test,29.9

@@ -1,0 +1,93 @@
+{
+  "plant_id": "domates",
+  "secim_kriterleri": {
+    "uzantilar": "hepsi",
+    "tam_boyut": "kısıt yok",
+    "en_kucuk_kenar": "kısıt yok",
+    "haric_siniflar": []
+  },
+  "benzerlik_esikleri": {
+    "dhash": 4,
+    "phash": 8,
+    "embedding_kosinus": 0.96,
+    "yalniz_ayni_sinif_birlestirilir": true
+  },
+  "toplam_satir_sayisi": 751,
+  "benzerlik_grubu_sayisi": 702,
+  "bolum_sayilari": {
+    "dogrulama": 114,
+    "egitim": 526,
+    "test": 111
+  },
+  "bagimsiz_sizinti_kontrolu": {
+    "bolme_esigi": {
+      "dhash_esigi": 4,
+      "phash_esigi": 8,
+      "embedding_esigi": 0.96,
+      "ayni_sinifli_yakin_cift": 0,
+      "farkli_sinifli_yakin_cift": 0,
+      "test_goruntusu_etkilenen": 0
+    },
+    "daha_gevsek_bilgi": {
+      "dhash_esigi": 6,
+      "phash_esigi": 12,
+      "embedding_esigi": 0.9199999999999999,
+      "ayni_sinifli_yakin_cift": 2499,
+      "farkli_sinifli_yakin_cift": 1859,
+      "test_goruntusu_etkilenen": 100
+    }
+  },
+  "farkli_sinif_etiketli_yakin_cift_sayisi": 28,
+  "etiket_celiskisi_nedeniyle_cikarilan_goruntu_sayisi": 47,
+  "etiket_celiskisi_nedeniyle_cikarilanlar": [
+    "veri\\ham\\sebze_verisi\\tomato__JAS_MIT\\tomato__JAS_MIT (1).JPG",
+    "veri\\ham\\sebze_verisi\\tomato__JAS_MIT\\tomato__JAS_MIT (23).JPG",
+    "veri\\ham\\sebze_verisi\\tomato__K\\tomato__K (12).JPG",
+    "veri\\ham\\sebze_verisi\\tomato__K\\tomato__K (25).JPG",
+    "veri\\ham\\sebze_verisi\\tomato__K\\tomato__K (27).JPG",
+    "veri\\ham\\sebze_verisi\\tomato__K\\tomato__K (31).JPG",
+    "veri\\ham\\sebze_verisi\\tomato__LM\\tomato__LM (110).JPG",
+    "veri\\ham\\sebze_verisi\\tomato__LM\\tomato__LM (118).JPG",
+    "veri\\ham\\sebze_verisi\\tomato__LM\\tomato__LM (135).JPG",
+    "veri\\ham\\sebze_verisi\\tomato__LM\\tomato__LM (136).JPG",
+    "veri\\ham\\sebze_verisi\\tomato__LM\\tomato__LM (161).JPG",
+    "veri\\ham\\sebze_verisi\\tomato__MIT\\tomato__MIT (1).JPG",
+    "veri\\ham\\sebze_verisi\\tomato__MIT\\tomato__MIT (105).JPG",
+    "veri\\ham\\sebze_verisi\\tomato__MIT\\tomato__MIT (163).JPG",
+    "veri\\ham\\sebze_verisi\\tomato__MIT\\tomato__MIT (176).JPG",
+    "veri\\ham\\sebze_verisi\\tomato__MIT\\tomato__MIT (23).JPG",
+    "veri\\ham\\sebze_verisi\\tomato__MIT\\tomato__MIT (8).JPG",
+    "veri\\ham\\sebze_verisi\\tomato__N\\tomato__N (10).JPG",
+    "veri\\ham\\sebze_verisi\\tomato__N\\tomato__N (13).JPG",
+    "veri\\ham\\sebze_verisi\\tomato__N\\tomato__N (16).JPG",
+    "veri\\ham\\sebze_verisi\\tomato__N\\tomato__N (18).JPG",
+    "veri\\ham\\sebze_verisi\\tomato__N\\tomato__N (20).JPG",
+    "veri\\ham\\sebze_verisi\\tomato__N\\tomato__N (21).JPG",
+    "veri\\ham\\sebze_verisi\\tomato__N\\tomato__N (25).JPG",
+    "veri\\ham\\sebze_verisi\\tomato__N\\tomato__N (26).JPG",
+    "veri\\ham\\sebze_verisi\\tomato__N\\tomato__N (27).JPG",
+    "veri\\ham\\sebze_verisi\\tomato__N\\tomato__N (5).JPG",
+    "veri\\ham\\sebze_verisi\\tomato__N\\tomato__N (9).JPG",
+    "veri\\ham\\sebze_verisi\\tomato__N_K\\tomato__N_K (22).JPG",
+    "veri\\ham\\sebze_verisi\\tomato__N_K\\tomato__N_K (26).JPG",
+    "veri\\ham\\sebze_verisi\\tomato__N_K\\tomato__N_K (27).JPG",
+    "veri\\ham\\sebze_verisi\\tomato__healthy\\tomato__healthy (101).JPG",
+    "veri\\ham\\sebze_verisi\\tomato__healthy\\tomato__healthy (127).JPG",
+    "veri\\ham\\sebze_verisi\\tomato__healthy\\tomato__healthy (128).JPG",
+    "veri\\ham\\sebze_verisi\\tomato__healthy\\tomato__healthy (174).JPG",
+    "veri\\ham\\sebze_verisi\\tomato__healthy\\tomato__healthy (18).JPG",
+    "veri\\ham\\sebze_verisi\\tomato__healthy\\tomato__healthy (200).JPG",
+    "veri\\ham\\sebze_verisi\\tomato__healthy\\tomato__healthy (21).JPG",
+    "veri\\ham\\sebze_verisi\\tomato__healthy\\tomato__healthy (210).JPG",
+    "veri\\ham\\sebze_verisi\\tomato__healthy\\tomato__healthy (212).JPG",
+    "veri\\ham\\sebze_verisi\\tomato__healthy\\tomato__healthy (24).JPG",
+    "veri\\ham\\sebze_verisi\\tomato__healthy\\tomato__healthy (30).JPG",
+    "veri\\ham\\sebze_verisi\\tomato__healthy\\tomato__healthy (37).JPG",
+    "veri\\ham\\sebze_verisi\\tomato__healthy\\tomato__healthy (43).JPG",
+    "veri\\ham\\sebze_verisi\\tomato__healthy\\tomato__healthy (58).JPG",
+    "veri\\ham\\sebze_verisi\\tomato__healthy\\tomato__healthy (78).JPG",
+    "veri\\ham\\sebze_verisi\\tomato__healthy\\tomato__healthy (84).JPG"
+  ],
+  "bolunme_csv_yolu": "veri\\islenmis\\domates\\domates_grup_tabanli_bolumler_v1.csv",
+  "dry_run": false
+}

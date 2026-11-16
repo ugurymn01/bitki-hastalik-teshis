@@ -1,0 +1,8 @@
+﻿sinif_indeksi,turkce_sinif,destek,dogru,duyarlilik_recall,recall_alt_sinir95,recall_ust_sinir95,kesinlik_precision,uyari
+0,Sağlıklı domates yaprağı,33,22,0.6666666666666666,0.4960758179994997,0.8024997053219629,0.7333333333333333,
+1,Yaprak piresi ve akar zararı,4,2,0.5,0.15003570882017148,0.8499642911798285,0.6666666666666666,destek < 20: bu sınıfın sonucu istatistiksel olarak zayıf
+2,Potasyum eksikliği,5,0,0.0,0.0,0.43449149475208104,0.0,destek < 20: bu sınıfın sonucu istatistiksel olarak zayıf
+3,Yaprak galeri sineği zararı,30,26,0.8666666666666667,0.7031831605558306,0.9469043057578189,0.9285714285714286,
+4,Akar zararı,29,27,0.9310344827586207,0.7803505240414808,0.9808791359020055,0.6923076923076923,
+5,Azot eksikliği,5,3,0.6,0.23071993220883708,0.8823817688407467,0.5,destek < 20: bu sınıfın sonucu istatistiksel olarak zayıf
+6,Azot ve potasyum eksikliği,5,3,0.6,0.23071993220883708,0.8823817688407467,0.75,destek < 20: bu sınıfın sonucu istatistiksel olarak zayıf

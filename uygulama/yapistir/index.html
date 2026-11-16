@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<style>
+  html, body { margin: 0; background: transparent; font-family: 'Instrument Sans', system-ui, sans-serif; }
+  #kutu {
+    box-sizing: border-box; height: 92px; border: 1.5px dashed #CBD5C6; border-radius: 10px;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px;
+    color: #5D6E62; text-align: center; padding: 0 12px; cursor: pointer; outline: none;
+    background: #F1F4EE;
+  }
+  #kutu:focus { border-color: #1F4D33; background: #E3EADF; }
+  #kutu b { color: #17261D; font-weight: 600; }
+  #durum { font-size: 0.85rem; min-height: 1.1em; }
+  #durum.ok { color: #1F4D33; font-weight: 600; }
+  #durum.hata { color: #B8780A; }
+</style>
+</head>
+<body>
+<div id="kutu" tabindex="0">
+  <b>Ekran görüntüsünü yapıştırın</b>
+  <span>Önce buraya tıklayın, sonra Ctrl+V</span>
+  <span id="durum"></span>
+</div>
+<script>
+  // Streamlit özel bileşen protokolü (derleme gerektirmez)
+  function gonder(tip, veri) {
+    window.parent.postMessage(Object.assign({ isStreamlitMessage: true, type: tip }, veri), "*");
+  }
+  gonder("streamlit:componentReady", { apiVersion: 1 });
+  gonder("streamlit:setFrameHeight", { height: 100 });
+
+  const kutu = document.getElementById("kutu");
+  const durum = document.getElementById("durum");
+  function yaz(metin, sinif) { durum.textContent = metin; durum.className = sinif || ""; }
+
+  kutu.addEventListener("click", () => kutu.focus());
+
+  function isle(blob) {
+    const adres = URL.createObjectURL(blob);
+    const resim = new Image();
+    resim.onload = () => {
+      // Çok büyük ekran görüntülerini küçült (en uzun kenar 1600 px) ve beyaz zeminli JPEG yap
+      const oran = Math.min(1, 1600 / Math.max(resim.width, resim.height));
+      const tuval = document.createElement("canvas");
+      tuval.width = Math.round(resim.width * oran);
+      tuval.height = Math.round(resim.height * oran);
+      const ctx = tuval.getContext("2d");
+      ctx.fillStyle = "#ffffff";
+      ctx.fillRect(0, 0, tuval.width, tuval.height);
+      ctx.drawImage(resim, 0, 0, tuval.width, tuval.height);
+      URL.revokeObjectURL(adres);
+      gonder("streamlit:setComponentValue", {
+        value: { id: Date.now(), veri: tuval.toDataURL("image/jpeg", 0.92) },
+        dataType: "json",
+      });
+      yaz("Görüntü alındı. Yenisi için tekrar yapıştırın.", "ok");
+    };
+    resim.onerror = () => yaz("Görüntü okunamadı.", "hata");
+    resim.src = adres;
+  }
+
+  document.addEventListener("paste", (olay) => {
+    const ogeler = (olay.clipboardData && olay.clipboardData.items) || [];
+    for (const oge of ogeler) {
+      if (oge.type.startsWith("image/")) {
+        olay.preventDefault();
+        isle(oge.getAsFile());
+        return;
+      }
+    }
+    yaz("Panoda görüntü yok. Önce ekran görüntüsü alın (Win+Shift+S).", "hata");
+  });
+</script>
+</body>
+</html>

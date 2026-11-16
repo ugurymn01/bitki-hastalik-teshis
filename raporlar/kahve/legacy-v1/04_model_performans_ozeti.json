@@ -1,0 +1,27 @@
+{
+    "test_goruntu_sayisi": 268,
+    "test_dogrulugu_guven_araligi95": [
+        0.8113704374554322,
+        0.8949232276789696
+    ],
+    "otomatik_sonuc_dogrulugu_guven_araligi95": [
+        0.8900794297804419,
+        0.9580566453509519
+    ],
+    "test_dogrulugu": 0.8582089552238806,
+    "weighted_f1": 0.8571382273146391,
+    "guven_esigi": 0.7,
+    "otomatik_sonuc_sayisi": 219,
+    "otomatik_sonuc_orani": 0.8171641791044776,
+    "otomatik_sonuc_dogrulugu": 0.9315068493150684,
+    "incelemeye_giden": 49,
+    "otomatikten_gecen_yanlis": 15,
+    "yuksek_guvenli_yanlis_sayisi": 15,
+    "model": "resnet18",
+    "plant_id": "kahve",
+    "model_surumu": "legacy-v1",
+    "grup_bazli_test_dogrulugu": 0.852,
+    "test_grup_sayisi": 250,
+    "zayif_destekli_siniflar": [],
+    "degerlendirme_zamani": "2026-10-21T14:12:49"
+}

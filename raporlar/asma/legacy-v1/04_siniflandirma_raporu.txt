@@ -1,0 +1,10 @@
+                          precision    recall  f1-score   support
+
+          Asma Küllemesi     0.9508    0.9831    0.9667        59
+          Asma Mildiyösü     0.9862    0.9795    0.9828       146
+Bakteriyel Yaprak Lekesi     1.0000    1.0000    1.0000        15
+         Sağlıklı Yaprak     0.9780    0.9674    0.9727        92
+
+                accuracy                         0.9776       312
+               macro avg     0.9788    0.9825    0.9805       312
+            weighted avg     0.9778    0.9776    0.9776       312

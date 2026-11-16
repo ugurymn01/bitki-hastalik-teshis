@@ -1,0 +1,7 @@
+﻿sinif_a,sinif_b,n_a,n_b,dengeli_dogruluk,dengeli_dogruluk_tum_goruntu,risk,not
+Azot ve potasyum eksikliği,Sağlıklı salatalık yaprağı,76,34,0.8003095975232198,0.8034055727554179,orta,
+Potasyum eksikliği,Sağlıklı salatalık yaprağı,50,34,0.7476470588235294,0.7429411764705882,düşük,
+Azot eksikliği,Sağlıklı salatalık yaprağı,89,34,0.721083939193655,0.7232319894249835,düşük,
+Azot eksikliği,Potasyum eksikliği,89,50,0.7176404494382023,0.7432584269662921,düşük,
+Azot eksikliği,Azot ve potasyum eksikliği,89,76,0.6201212300413956,0.710156712004731,düşük,
+Azot ve potasyum eksikliği,Potasyum eksikliği,76,50,0.6123684210526316,0.6984210526315789,düşük,

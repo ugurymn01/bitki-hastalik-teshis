@@ -1,0 +1,40 @@
+{
+  "plant_id": "domates",
+  "kaynak_klasor": "veri\\ham\\sebze_verisi",
+  "olusturulma_zamani": "2026-10-21T16:23:09",
+  "sinif_sayisi": 7,
+  "toplam_goruntu_sayisi": 798,
+  "dosya_turleri": {
+    ".jpg": 798
+  },
+  "siniflar": [
+    {
+      "sinif": "tomato__healthy",
+      "goruntu_sayisi": 236
+    },
+    {
+      "sinif": "tomato__JAS_MIT",
+      "goruntu_sayisi": 32
+    },
+    {
+      "sinif": "tomato__K",
+      "goruntu_sayisi": 36
+    },
+    {
+      "sinif": "tomato__LM",
+      "goruntu_sayisi": 207
+    },
+    {
+      "sinif": "tomato__MIT",
+      "goruntu_sayisi": 200
+    },
+    {
+      "sinif": "tomato__N",
+      "goruntu_sayisi": 47
+    },
+    {
+      "sinif": "tomato__N_K",
+      "goruntu_sayisi": 40
+    }
+  ]
+}

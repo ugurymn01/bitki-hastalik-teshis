@@ -1,0 +1,22 @@
+﻿sinif_a,sinif_b,n_a,n_b,dengeli_dogruluk,dengeli_dogruluk_tum_goruntu,risk,not
+Azot eksikliği,Kabak tırtılı zararı,150,33,0.8824242424242424,0.9142424242424243,orta,
+Azot eksikliği,Kabak yaprak yiyen böcek zararı,150,80,0.8566666666666667,0.895,orta,
+Azot ve magnezyum eksikliği,Kabak yaprak yiyen böcek zararı,34,80,0.8327205882352942,0.9121323529411764,orta,
+Azot ve magnezyum eksikliği,Sağlıklı lif kabağı yaprağı,34,69,0.8318414322250639,0.8687127024722933,orta,
+Azot ve magnezyum eksikliği,Kabak yaprak yiyen böcek ve akar zararı,34,25,0.7917647058823529,0.9505882352941176,düşük,küçük örnek: sonuç gürültülü
+Kabak tırtılı zararı,Kabak yaprak yiyen böcek ve böcek yumurta kümesi zararı,33,39,0.7913752913752914,0.824009324009324,düşük,
+Azot eksikliği,Kabak yaprak yiyen böcek ve akar zararı,150,25,0.7833333333333334,0.9066666666666667,düşük,küçük örnek: sonuç gürültülü
+Azot ve magnezyum eksikliği,Kabak tırtılı zararı,34,33,0.7754010695187166,0.8952762923351159,düşük,
+Kabak yaprak yiyen böcek ve akar zararı,Kabak yaprak yiyen böcek ve böcek yumurta kümesi zararı,25,39,0.7589743589743589,0.7774358974358975,düşük,küçük örnek: sonuç gürültülü
+Kabak yaprak yiyen böcek ve böcek yumurta kümesi zararı,Kabak yaprak yiyen böcek zararı,39,80,0.7589743589743589,0.7649038461538462,düşük,
+Azot eksikliği,Azot ve magnezyum eksikliği,150,34,0.726078431372549,0.8109803921568628,düşük,
+Azot eksikliği,Sağlıklı lif kabağı yaprağı,150,69,0.7176811594202899,0.7533333333333333,düşük,
+Azot ve magnezyum eksikliği,Kabak yaprak yiyen böcek ve böcek yumurta kümesi zararı,34,39,0.702865761689291,0.9064856711915535,düşük,
+Kabak tırtılı zararı,Kabak yaprak yiyen böcek ve akar zararı,33,25,0.6884848484848485,0.5078787878787879,düşük,küçük örnek: sonuç gürültülü
+Kabak yaprak yiyen böcek ve böcek yumurta kümesi zararı,Sağlıklı lif kabağı yaprağı,39,69,0.6700111482720179,0.7246376811594203,düşük,
+Azot eksikliği,Kabak yaprak yiyen böcek ve böcek yumurta kümesi zararı,150,39,0.6364102564102564,0.7220512820512821,düşük,
+Kabak yaprak yiyen böcek ve akar zararı,Sağlıklı lif kabağı yaprağı,25,69,0.6240579710144927,0.6568115942028986,düşük,küçük örnek: sonuç gürültülü
+Kabak yaprak yiyen böcek ve akar zararı,Kabak yaprak yiyen böcek zararı,25,80,0.5875,0.55375,düşük,küçük örnek: sonuç gürültülü
+Kabak yaprak yiyen böcek zararı,Sağlıklı lif kabağı yaprağı,80,69,0.5796195652173912,0.5911231884057971,düşük,
+Kabak tırtılı zararı,Sağlıklı lif kabağı yaprağı,33,69,0.5757575757575757,0.658102766798419,düşük,
+Kabak tırtılı zararı,Kabak yaprak yiyen böcek zararı,33,80,0.5469696969696969,0.5996212121212121,düşük,

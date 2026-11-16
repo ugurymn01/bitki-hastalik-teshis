@@ -1,0 +1,6 @@
+﻿sinif_indeksi,turkce_sinif,destek,dogru,duyarlilik_recall,recall_alt_sinir95,recall_ust_sinir95,kesinlik_precision,uyari
+0,Sağlıklı yılan kabağı yaprağı,9,1,0.1111111111111111,0.019890371327130535,0.4350062147680601,0.16666666666666666,destek < 20: bu sınıfın sonucu istatistiksel olarak zayıf
+1,Potasyum eksikliği,8,5,0.625,0.30573785458380187,0.863158240538479,1.0,destek < 20: bu sınıfın sonucu istatistiksel olarak zayıf
+2,Yaprak lekesi hastalığı,5,5,1.0,0.5655085052479191,1.0,0.7142857142857143,destek < 20: bu sınıfın sonucu istatistiksel olarak zayıf
+3,Azot eksikliği,15,9,0.6,0.357464427565077,0.8017577191740534,0.6923076923076923,destek < 20: bu sınıfın sonucu istatistiksel olarak zayıf
+4,Azot ve potasyum eksikliği,31,25,0.8064516129032258,0.6371939644454013,0.9081311641365236,0.6756756756756757,

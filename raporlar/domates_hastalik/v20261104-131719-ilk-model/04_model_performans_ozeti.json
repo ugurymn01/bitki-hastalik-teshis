@@ -1,0 +1,66 @@
+{
+    "test_goruntu_sayisi": 92,
+    "test_dogrulugu_guven_araligi95": [
+        0.7117948361760426,
+        0.872502587907028
+    ],
+    "otomatik_sonuc_dogrulugu_guven_araligi95": [
+        0.7819948926528207,
+        0.9337632383595474
+    ],
+    "test_dogrulugu": 0.8043478260869565,
+    "weighted_f1": 0.8040645301718313,
+    "guven_esigi": 0.7,
+    "deneysel_sinif_tahmini_sayisi": 0,
+    "otomatik_sonuc_sayisi": 73,
+    "otomatik_sonuc_orani": 0.7934782608695652,
+    "otomatik_sonuc_dogrulugu": 0.8767123287671232,
+    "incelemeye_giden": 19,
+    "otomatikten_gecen_yanlis": 9,
+    "yuksek_guvenli_yanlis_sayisi": 9,
+    "kategori_bazli": [
+        {
+            "kategori": "saglikli",
+            "kategori_adi": "Sağlıklı",
+            "sinif_sayisi": 1,
+            "destek": 16,
+            "tam_sinif_dogru": 16,
+            "tam_sinif_dogruluk": 1.0,
+            "tam_sinif_alt_sinir95": 0.8063865817272802,
+            "tam_sinif_ust_sinir95": 1.0,
+            "tur_dogru": 16,
+            "tur_dogruluk": 1.0,
+            "tur_alt_sinir95": 0.8063865817272802,
+            "tur_ust_sinir95": 1.0,
+            "uyari": "destek < 20: sonuç zayıf"
+        },
+        {
+            "kategori": "hastalik",
+            "kategori_adi": "Hastalık",
+            "sinif_sayisi": 5,
+            "destek": 76,
+            "tam_sinif_dogru": 58,
+            "tam_sinif_dogruluk": 0.7631578947368421,
+            "tam_sinif_alt_sinir95": 0.6563840337948657,
+            "tam_sinif_ust_sinir95": 0.8446079302940304,
+            "tur_dogru": 76,
+            "tur_dogruluk": 1.0,
+            "tur_alt_sinir95": 0.9518847317689024,
+            "tur_ust_sinir95": 0.9999999999999999,
+            "uyari": ""
+        }
+    ],
+    "model": "resnet18",
+    "plant_id": "domates_hastalik",
+    "model_surumu": "v20261104-131719-ilk-model",
+    "grup_bazli_test_dogrulugu": 0.8043478260869565,
+    "test_grup_sayisi": 92,
+    "zayif_destekli_siniflar": [
+        "Sağlıklı domates yaprağı",
+        "Bakteriyel leke",
+        "Siyah küf",
+        "Gri leke",
+        "Geç yanıklık"
+    ],
+    "degerlendirme_zamani": "2026-11-04T13:19:59"
+}

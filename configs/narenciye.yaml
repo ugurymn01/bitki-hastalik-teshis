@@ -1,0 +1,64 @@
+# Narenciye yaprağı hastalık uzman modeli — ilk güvenilir veri sürümü.
+plant_id: narenciye
+display_name: Narenciye Yaprağı Hastalıkları
+
+# Ham veri korunur. Bölünme CSV'si yalnızca aynı kaynak tarzındaki (256x256 PNG) dört sınıfı içerir.
+# v3: aynı yaprağın tekrar çekimleri hash + gömme (kosinüs 0.93) ile gruplanarak bölündü ve aynı yaprağın
+# iki farklı sınıfta göründüğü 26 görüntü (etiket çelişkisi) çıkarıldı. v1 bölmesinde tekrar çekimler
+# eğitim/test arasına dağılmıştı (sızıntı). v1 ve v2 CSV'leri silinmedi; v1 modeli arşivde.
+split_csv: veri/islenmis/narenciye/narenciye_grup_tabanli_bolumler_v3.csv
+class_info_json: veri/islenmis/narenciye/narenciye_sinif_bilgileri.json
+prepared_image_column: hazir_dosya_yolu
+raw_image_column: dosya_yolu
+label_column: sinif_indeksi
+group_column: benzerlik_grubu
+split_column: yeni_veri_bolumu
+train_split_name: egitim
+validation_split_name: dogrulama
+test_split_name: test
+prepared_image_directory: veri/islenmis/narenciye/hazir_goruntuler
+
+model_architecture: resnet18
+pretrained: true
+image_size: 224
+batch_size: 32
+num_workers: 0
+
+stage1_epochs: 8
+fine_tune_epochs: 15
+early_stopping_patience: 5
+stage1_early_stopping_patience: 3
+stage1_learning_rate: 0.001
+backbone_learning_rate: 0.0001
+classifier_learning_rate: 0.0005
+weight_decay: 0.0001
+use_class_weights: true
+grad_clip_norm: 5.0
+random_seed: 42
+retrain_stage1: false
+
+confidence_threshold: 0.70
+confidence_threshold_mode: validation
+
+# Önizlemede görüntüler zaten kare ve yaprak odaklıydı; HSV kırpma uygulanmaz.
+preprocessing:
+  crop_leaf: false
+  pad_to_square: false
+augmentation:
+  horizontal_flip: true
+  vertical_flip: false
+  rotation_degrees: 0
+  color_jitter: false
+
+# Bağımsız yakın-komşu kontrolü: eğitimden önce CSV'ye güvenmeden görüntüler yeniden karşılaştırılır.
+near_duplicate_policy: error            # warn | error | off
+near_duplicate_dhash_threshold: 8
+near_duplicate_phash_threshold: 12
+near_duplicate_embedding_threshold: 0.93   # veri setine bağlı; prepare_dataset --step embedding-calibration ile seçildi
+
+# Dış doğrulama (model/eşik seçiminde KULLANILMAZ, yalnız raporlanır). Not: bu küme neredeyse yalnızca
+# sağlıklı yaprak içerir; hastalık sınıfları için dış doğrulama yapılamaz.
+external_validation_csv: veri/islenmis/narenciye/narenciye_dis_dogrulama.csv
+
+output_model_directory: modeller/narenciye
+report_directory: raporlar/narenciye

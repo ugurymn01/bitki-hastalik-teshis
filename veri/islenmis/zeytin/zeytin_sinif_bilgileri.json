@@ -1,0 +1,22 @@
+{
+    "sinif_listesi": [
+        "healthy",
+        "aculus_olearius",
+        "olive_peacock_spot"
+    ],
+    "sinif_indeksleri": {
+        "healthy": 0,
+        "aculus_olearius": 1,
+        "olive_peacock_spot": 2
+    },
+    "turkce_sinif_adlari": {
+        "healthy": "Sağlıklı zeytin yaprağı",
+        "aculus_olearius": "Zeytin akarı (aculus olearius)",
+        "olive_peacock_spot": "Halkalı yaprak lekesi (peacock spot)"
+    },
+    "kategoriler": {
+        "healthy": "saglikli",
+        "aculus_olearius": "zararli",
+        "olive_peacock_spot": "hastalik"
+    }
+}

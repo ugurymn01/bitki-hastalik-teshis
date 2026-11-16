@@ -1,0 +1,76 @@
+{
+  "plant_id": "narenciye",
+  "secim_kriterleri": {
+    "uzanti": ".png",
+    "boyut": [
+      256,
+      256
+    ],
+    "haric_siniflar": [
+      "Melanose"
+    ]
+  },
+  "benzerlik_esikleri": {
+    "dhash": 8,
+    "phash": 12,
+    "embedding_kosinus": 0.93,
+    "yalniz_ayni_sinif_birlestirilir": true
+  },
+  "toplam_satir_sayisi": 568,
+  "benzerlik_grubu_sayisi": 449,
+  "bolum_sayilari": {
+    "dogrulama": 86,
+    "egitim": 397,
+    "test": 85
+  },
+  "bagimsiz_sizinti_kontrolu": {
+    "bolme_esigi": {
+      "dhash_esigi": 8,
+      "phash_esigi": 12,
+      "embedding_esigi": 0.93,
+      "ayni_sinifli_yakin_cift": 0,
+      "farkli_sinifli_yakin_cift": 0,
+      "test_goruntusu_etkilenen": 0
+    },
+    "daha_gevsek_bilgi": {
+      "dhash_esigi": 10,
+      "phash_esigi": 16,
+      "embedding_esigi": 0.89,
+      "ayni_sinifli_yakin_cift": 185,
+      "farkli_sinifli_yakin_cift": 49,
+      "test_goruntusu_etkilenen": 36
+    }
+  },
+  "farkli_sinif_etiketli_yakin_cift_sayisi": 16,
+  "etiket_celiskisi_nedeniyle_cikarilan_goruntu_sayisi": 26,
+  "etiket_celiskisi_nedeniyle_cikarilanlar": [
+    "veri\\ham\\narenciye\\Black spot\\b (165).png",
+    "veri\\ham\\narenciye\\Black spot\\b (21).png",
+    "veri\\ham\\narenciye\\Black spot\\b (23).png",
+    "veri\\ham\\narenciye\\Black spot\\b (256).png",
+    "veri\\ham\\narenciye\\Black spot\\b (45).png",
+    "veri\\ham\\narenciye\\Black spot\\b (47).png",
+    "veri\\ham\\narenciye\\Black spot\\b (51).png",
+    "veri\\ham\\narenciye\\Black spot\\b (57).png",
+    "veri\\ham\\narenciye\\Black spot\\b (58).png",
+    "veri\\ham\\narenciye\\Black spot\\b (74).png",
+    "veri\\ham\\narenciye\\Black spot\\b (87).png",
+    "veri\\ham\\narenciye\\canker\\134.p.png",
+    "veri\\ham\\narenciye\\greening\\g (115).png",
+    "veri\\ham\\narenciye\\greening\\g (122).png",
+    "veri\\ham\\narenciye\\greening\\g (130).png",
+    "veri\\ham\\narenciye\\greening\\g (139).png",
+    "veri\\ham\\narenciye\\greening\\g (143).png",
+    "veri\\ham\\narenciye\\greening\\g (144).png",
+    "veri\\ham\\narenciye\\greening\\g (145).png",
+    "veri\\ham\\narenciye\\greening\\g (148).png",
+    "veri\\ham\\narenciye\\greening\\g (149).png",
+    "veri\\ham\\narenciye\\greening\\g (152).png",
+    "veri\\ham\\narenciye\\greening\\g (158).png",
+    "veri\\ham\\narenciye\\greening\\g (203).png",
+    "veri\\ham\\narenciye\\greening\\g (26).png",
+    "veri\\ham\\narenciye\\greening\\g (99).png"
+  ],
+  "bolunme_csv_yolu": "veri\\islenmis\\narenciye\\narenciye_grup_tabanli_bolumler_v3.csv",
+  "dry_run": false
+}

@@ -1,0 +1,20 @@
+{
+    "_aciklama": "Kopyalayın: veri/islenmis/<bitki>/<bitki>_sinif_bilgileri.json. Sınıf kimliği = ham klasör adından önek atılıp küçük harfe çevrilmiş hali (tomato__N_K -> n_k). _aciklama satırını silebilirsiniz.",
+    "sinif_listesi": [
+        "<sinif_kimligi_1>",
+        "<sinif_kimligi_2>"
+    ],
+    "sinif_indeksleri": {
+        "<sinif_kimligi_1>": 0,
+        "<sinif_kimligi_2>": 1
+    },
+    "turkce_sinif_adlari": {
+        "<sinif_kimligi_1>": "<Türkçe ad 1>",
+        "<sinif_kimligi_2>": "<Türkçe ad 2>"
+    },
+    "kategoriler": {
+        "_aciklama": "İSTEĞE BAĞLI. Yazarsanız HER sınıf için yazın; geçerli değerler: saglikli, zararli, besin_eksikligi, hastalik. Bu _aciklama satırını silin.",
+        "<sinif_kimligi_1>": "<saglikli | zararli | besin_eksikligi | hastalik>",
+        "<sinif_kimligi_2>": "<saglikli | zararli | besin_eksikligi | hastalik>"
+    }
+}

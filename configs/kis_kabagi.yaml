@@ -1,0 +1,105 @@
+# YENİ BİTKİ İÇİN YAML ŞABLONU — kopyalayın: configs/kis_kabagi.yaml
+# `<...>` ile işaretli yerleri doldurun. Bu dosya configs/sablon/ altında olduğu için train_all.py tarafından
+# OTOMATİK ÇALIŞTIRILMAZ. Ayrıntılı adımlar: YENI_VERI_RECETESI.md
+#
+# Not: Bu şablondaki değerlerin çoğu (eşikler, ön işleme) VERİ SETİNE BAĞLIDIR; örnek değerleri
+# configs/narenciye.yaml ve configs/domates.yaml dosyalarında görebilirsiniz.
+
+plant_id: kis_kabagi                      # küçük harf, rakam, alt çizgi (örn. domates)
+display_name: Kış Kabağı Yaprağı Hastalık, Besin Eksikliği             # örn. Domates Yaprağı Zararlı ve Besin Eksikliği
+
+# --- veri (prepare_dataset.py --step export-split ile üretildi) ---
+split_csv: veri/islenmis/kis_kabagi/kis_kabagi_grup_tabanli_bolumler_v1.csv
+class_info_json: veri/islenmis/kis_kabagi/kis_kabagi_sinif_bilgileri.json
+prepared_image_column: hazir_dosya_yolu
+raw_image_column: dosya_yolu
+label_column: sinif_indeksi
+group_column: benzerlik_grubu
+split_column: yeni_veri_bolumu
+train_split_name: egitim
+validation_split_name: dogrulama
+test_split_name: test
+prepared_image_directory: veri/islenmis/kis_kabagi/hazir_goruntuler
+
+# --- model ---
+model_architecture: resnet18
+pretrained: true
+image_size: 224                        # küçük belirtiler için 384 denenebilir
+batch_size: 32
+num_workers: 0                         # Windows/Jupyter için 0
+
+# --- eğitim ---
+stage1_epochs: 8
+fine_tune_epochs: 15
+early_stopping_patience: 5
+stage1_early_stopping_patience: 3
+stage1_learning_rate: 0.001
+backbone_learning_rate: 0.0001
+classifier_learning_rate: 0.0005
+weight_decay: 0.0001
+use_class_weights: true                # sınıflar dengesizse true
+grad_clip_norm: 5.0
+random_seed: 42
+retrain_stage1: false
+
+# --- güven eşiği ---
+confidence_threshold: 0.70             # doğrulamadan seçilemezse yedek değer
+confidence_threshold_mode: validation
+
+# --- dönüşümler ---
+preprocessing:
+  crop_leaf: false                     # yaprak ortada/kırpılmışsa false; geniş sahnelerde true
+  pad_to_square: true
+  pad_color: [0, 0, 0]                 # arka plan siyahsa [0,0,0], beyazsa [255,255,255]
+augmentation:
+  horizontal_flip: true
+  vertical_flip: false
+  rotation_degrees: 0
+  color_jitter: false                  # renk önemli: bilinçli karar olmadan açmayın
+
+# --- bağımsız yakın-komşu (sızıntı) kontrolü: bölmede kullandığınız eşiklerle AYNI olmalı ---
+near_duplicate_policy: error           # warn | error | off
+near_duplicate_dhash_threshold: 2
+near_duplicate_phash_threshold: 4
+near_duplicate_embedding_threshold: 0.98
+
+# --- az örnekli (güvenilmez) sınıflar: bu sınıflar tahmin edilirse karar hep "incelemeye yönlendirildi" ---
+low_reliability_classes: [k_mg, n, n_mg]
+
+# --- dış doğrulama (isteğe bağlı; model seçiminde kullanılmaz, yalnızca raporlanır) ---
+# external_validation_csv: veri/islenmis/kis_kabagi/kis_kabagi_dis_dogrulama.csv
+
+# --- veri hazırlama kararları (İSTEĞE BAĞLI) ---
+# Yazılırsa `prepare_dataset.py --config configs/kis_kabagi.yaml --step ...` uzun seçenekler olmadan çalışır; komuttaki
+# seçenekler YAML'ın üzerine geçer. Defter (defterler/10_*_veri_analizi.ipynb) bu bloğu src/hazirlik_yaz.py ile yazar; elle de yazılabilir.
+# hazirlik:
+#   source: veri/ham/<klasor>            # ham veri klasörü
+#   class_prefix: <onek>__               # klasörde birden fazla bitki varsa
+#   extensions: [.jpg]                   # (isteğe bağlı) yalnızca bu dosya türleri
+#   exact_size: 256x256                  # (isteğe bağlı) yalnızca tam bu boyut
+#   min_edge: 224                        # (isteğe bağlı) en kısa kenar en az bu kadar
+#   exclude_classes: []                  # bölmeden çıkarılacak ham sınıf klasörleri
+#   similarity: {dhash: 4, phash: 8, embedding: 0.0}   # kalibrasyonla seçilir (0 = gömme kapalı)
+#   exclude_label_conflicts: false
+#   split_suffix: _v1
+#   notlar: "neden bu ayarlar seçildi"
+
+# --- çıktılar ---
+output_model_directory: modeller/kis_kabagi
+report_directory: raporlar/kis_kabagi
+
+# >>> hazirlik (defter tarafından yönetilir; elle değiştirmek serbest) >>>
+hazirlik:
+  source: veri/ham/sebze_verisi
+  class_prefix: ash_gourd__
+  similarity:
+    dhash: 2
+    phash: 4
+    embedding: 0.98
+  exclude_label_conflicts: true
+  split_suffix: _v1
+  notlar: 'Kış kabağı: yapraklar çok benzer (gömme puanı ortancası 0.90); 0.96 eşiğinde
+    216 görüntülük dev grup oluştu. Gruplama 0.98, etiket çelişkisi 0.99 seçildi (0.98-0.985
+    çiftleri bant resimlerinde farklı yapraktı). Hash katı (2/4, siyah arka plan).
+    Kısayol riski orta (arka plan %30, şans %14).'
+# <<< hazirlik <<<

@@ -1,0 +1,11 @@
+﻿sinif_a,sinif_b,n_a,n_b,dengeli_dogruluk,dengeli_dogruluk_tum_goruntu,risk,not
+Potasyum eksikliği,Yaprak lekesi hastalığı,56,33,0.9161255411255411,0.9580627705627706,yüksek,
+Potasyum eksikliği,Sağlıklı yılan kabağı yaprağı,56,59,0.8687953995157385,0.8348970944309928,orta,
+Azot eksikliği,Potasyum eksikliği,102,56,0.8625700280112045,0.853641456582633,orta,
+Azot ve potasyum eksikliği,Potasyum eksikliği,206,56,0.8418862690707352,0.7810332871012483,orta,
+Sağlıklı yılan kabağı yaprağı,Yaprak lekesi hastalığı,59,33,0.8176682074987159,0.8091936312275295,orta,
+Azot eksikliği,Yaprak lekesi hastalığı,102,33,0.8048128342245989,0.9349376114081996,orta,
+Azot ve potasyum eksikliği,Yaprak lekesi hastalığı,206,33,0.7999411591644602,0.9272580170638423,düşük,
+Azot eksikliği,Sağlıklı yılan kabağı yaprağı,102,59,0.6825357261548688,0.5902293120638086,düşük,
+Azot ve potasyum eksikliği,Sağlıklı yılan kabağı yaprağı,206,59,0.6353875267401679,0.7153611979595196,düşük,
+Azot eksikliği,Azot ve potasyum eksikliği,102,206,0.6188844469826765,0.5970397867885018,düşük,

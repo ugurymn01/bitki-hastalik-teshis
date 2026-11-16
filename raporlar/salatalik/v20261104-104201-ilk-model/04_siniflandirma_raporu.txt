@@ -1,0 +1,10 @@
+                            precision    recall  f1-score   support
+
+Sağlıklı salatalık yaprağı     0.8000    0.8000    0.8000         5
+        Potasyum eksikliği     0.4615    0.8571    0.6000         7
+            Azot eksikliği     0.8889    0.6154    0.7273        13
+Azot ve potasyum eksikliği     0.7778    0.6364    0.7000        11
+
+                  accuracy                         0.6944        36
+                 macro avg     0.7321    0.7272    0.7068        36
+              weighted avg     0.7595    0.6944    0.7043        36

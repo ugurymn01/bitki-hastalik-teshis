@@ -1,0 +1,118 @@
+# YENİ BİTKİ İÇİN YAML ŞABLONU — kopyalayın: configs/papaya.yaml
+# `<...>` ile işaretli yerleri doldurun. Bu dosya configs/sablon/ altında olduğu için train_all.py tarafından
+# OTOMATİK ÇALIŞTIRILMAZ. Ayrıntılı adımlar: YENI_VERI_RECETESI.md
+#
+# Not: Bu şablondaki değerlerin çoğu (eşikler, ön işleme) VERİ SETİNE BAĞLIDIR; örnek değerleri
+# configs/narenciye.yaml ve configs/domates.yaml dosyalarında görebilirsiniz.
+
+plant_id: papaya                      # küçük harf, rakam, alt çizgi (örn. domates)
+display_name: Papaya Yaprağı Hastalık ve Zararlı (Bangladeş)             # örn. Domates Yaprağı Zararlı ve Besin Eksikliği
+
+# --- veri (prepare_dataset.py --step export-split ile üretildi) ---
+split_csv: veri/islenmis/papaya/papaya_grup_tabanli_bolumler_v1.csv
+class_info_json: veri/islenmis/papaya/papaya_sinif_bilgileri.json
+prepared_image_column: hazir_dosya_yolu
+raw_image_column: dosya_yolu
+label_column: sinif_indeksi
+group_column: benzerlik_grubu
+split_column: yeni_veri_bolumu
+train_split_name: egitim
+validation_split_name: dogrulama
+test_split_name: test
+prepared_image_directory: veri/islenmis/papaya/hazir_goruntuler
+
+# --- model ---
+model_architecture: resnet18
+pretrained: true
+image_size: 224                        # küçük belirtiler için 384 denenebilir
+batch_size: 32
+num_workers: 0                         # Windows/Jupyter için 0
+
+# --- eğitim ---
+stage1_epochs: 8
+fine_tune_epochs: 15
+early_stopping_patience: 5
+stage1_early_stopping_patience: 3
+stage1_learning_rate: 0.001
+backbone_learning_rate: 0.0001
+classifier_learning_rate: 0.0005
+weight_decay: 0.0001
+use_class_weights: true                # sınıflar dengesizse true
+grad_clip_norm: 5.0
+random_seed: 42
+retrain_stage1: false
+
+# --- güven eşiği ---
+confidence_threshold: 0.70             # doğrulamadan seçilemezse yedek değer
+confidence_threshold_mode: validation
+
+# --- dönüşümler ---
+preprocessing:
+  crop_leaf: false                     # yaprak ortada/kırpılmışsa false; geniş sahnelerde true
+  pad_to_square: true
+  pad_color: [0, 0, 0]                 # arka plan siyahsa [0,0,0], beyazsa [255,255,255]
+augmentation:
+  horizontal_flip: true
+  vertical_flip: false
+  rotation_degrees: 0
+  color_jitter: false                  # renk önemli: bilinçli karar olmadan açmayın
+
+# --- bağımsız yakın-komşu (sızıntı) kontrolü: bölmede kullandığınız eşiklerle AYNI olmalı ---
+near_duplicate_policy: error           # warn | error | off
+near_duplicate_dhash_threshold: 4
+near_duplicate_phash_threshold: 8
+near_duplicate_embedding_threshold: 0.97
+
+# --- az örnekli (güvenilmez) sınıflar: bu sınıflar tahmin edilirse karar hep "incelemeye yönlendirildi" ---
+low_reliability_classes: [anthracnose, mealybug]
+
+# --- dış doğrulama (isteğe bağlı; model seçiminde kullanılmaz, yalnızca raporlanır) ---
+# external_validation_csv: veri/islenmis/papaya/papaya_dis_dogrulama.csv
+
+# --- veri hazırlama kararları (İSTEĞE BAĞLI) ---
+# Yazılırsa `prepare_dataset.py --config configs/papaya.yaml --step ...` uzun seçenekler olmadan çalışır; komuttaki
+# seçenekler YAML'ın üzerine geçer. Defter (defterler/10_*_veri_analizi.ipynb) bu bloğu src/hazirlik_yaz.py ile yazar; elle de yazılabilir.
+# hazirlik:
+#   source: veri/ham/<klasor>            # ham veri klasörü
+#   class_prefix: <onek>__               # klasörde birden fazla bitki varsa
+#   extensions: [.jpg]                   # (isteğe bağlı) yalnızca bu dosya türleri
+#   exact_size: 256x256                  # (isteğe bağlı) yalnızca tam bu boyut
+#   min_edge: 224                        # (isteğe bağlı) en kısa kenar en az bu kadar
+#   exclude_classes: []                  # bölmeden çıkarılacak ham sınıf klasörleri
+#   similarity: {dhash: 4, phash: 8, embedding: 0.0}   # kalibrasyonla seçilir (0 = gömme kapalı)
+#   exclude_label_conflicts: false
+#   split_suffix: _v1
+#   notlar: "neden bu ayarlar seçildi"
+
+# --- çıktılar ---
+output_model_directory: modeller/papaya
+report_directory: raporlar/papaya
+
+# >>> hazirlik (defter tarafından yönetilir; elle değiştirmek serbest) >>>
+hazirlik:
+  source: veri/ham/papaya
+  class_prefix: ''
+  similarity:
+    dhash: 4
+    phash: 8
+    embedding: 0.97
+  exclude_label_conflicts: true
+  split_suffix: _v1
+  notlar: 'Papaya (Banna, Hossain ve Mojumdar, Mendeley Data, DOI 10.17632/3kwgxg4stb.1,
+    Aşulia-Bangladeş; lisans sayfada CC BY 4.0): sayfa ''3626 ham ve 18130 artırılmış''
+    diyor; indirilen ham paketteki 3626 dosyanın 2038''i adından artırma ürünü (_increased_
+    1836 ve _decreased_ 46 ve _rotated_), yalnız 1588''i adından türev değil; ''Anthracnose_increased_#''
+    adı her sınıf klasöründe geçiyor. SIFT ile doğrulandı: adından türev olan 2038
+    dosyanın %89,9''u orijinal bir dosyayla >=10 eşleşiyor. Birebir aynı dosya farklı
+    sınıf klasörlerinde 50 grupta duruyor (bacterialspot-curl 14, mite-mosaic 8, curl-mite
+    8, mosaic-ringspot 6, curl-mosaic 6, ...): 121 görüntü etiket çelişkisi olarak
+    bölmeden çıkarıldı. 8 sınıf, 640x480, EXIF yok, dosya biçimi sınıfa bağlı (anthracnose
+    tamamı png). Hash, gömme ve SIFT+RANSAC ile gruplandı; ZAMAN KURALI KAPALI: bu
+    veride art arda çekilen farklı yapraklar 10 sn kuralıyla zincirleme birleşiyor
+    (zaman kuralı gömme 0.86 ile healthy''de 164 görüntülük dev grup; rastgele healthy
+    çiftlerinin %36,5''i gömme >=0.86). SIFT_ESIGI=20 seçildi (eşik 20-40 arası dev
+    grup yok; düşük eşik güvenli taraf). Yaklaşık 980 bağımsız grup, en büyük grup
+    46. anthracnose (yalnız ~41 grup) ve mealybug (~46 grup) testte ~6-7 sahneye düşer:
+    deneysel sınıf. Arka plan kısayol testi (türev kopyalı veride) %30,3, şans %12,5,
+    risk orta; bölme sonrası --shortcut-check ile tekrar bakılmalı.'
+# <<< hazirlik <<<

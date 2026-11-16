@@ -1,0 +1,1808 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "plant_id": "asma",
+      "model_version": "legacy-v1",
+      "model_path": "modeller/asma/resnet18_ince_ayar_en_iyi.pt",
+      "architecture": "resnet18",
+      "class_count": 4,
+      "class_names": [
+        "asma_kullemesi",
+        "asma_mildiyosu",
+        "bakteriyel_yaprak_lekesi",
+        "saglikli_yaprak"
+      ],
+      "turkish_class_names": [
+        "Asma Küllemesi",
+        "Asma Mildiyösü",
+        "Bakteriyel Yaprak Lekesi",
+        "Sağlıklı Yaprak"
+      ],
+      "image_size": 224,
+      "confidence_threshold": 0.7,
+      "validation_accuracy": 0.9583333333333334,
+      "test_accuracy": 0.9775641025641025,
+      "weighted_f1": 0.9776,
+      "group_based_test_accuracy": 0.9770491803278688,
+      "created_at": "2026-10-19T17:21:33",
+      "config_path": "configs/asma.yaml",
+      "status": "aktif",
+      "config_hash": null,
+      "confidence_threshold_source": "notebook_04_sabit_deger",
+      "report_directory": "raporlar/asma/legacy-v1",
+      "notes": "Mevcut model (defterler/04). Metrikler resnet18_asma_nihai.pt ve ince ayar checkpoint'inden okundu; grup bazlı doğruluk kayıtlı değil.",
+      "data_info": {
+        "split_csv": "veri/islenmis/asma/asma_grup_tabanli_bolumler.csv",
+        "split_csv_sha256": "f96dbcc38263aeb635aba1c2ed57235af94df08eb3bff8834aa927ac3ba0ffe7",
+        "bolum_sayilari": {
+          "egitim": 1446,
+          "dogrulama": 312,
+          "test": 312
+        },
+        "yakin_komsu_kontrolu": null
+      },
+      "test_accuracy_ci95": [
+        0.9544203264428626,
+        0.9890905980205393
+      ],
+      "test_samples": 312
+    },
+    {
+      "plant_id": "kahve",
+      "model_version": "legacy-v1",
+      "model_path": "modeller/kahve/resnet18_kahve_ince_ayar_en_iyi.pt",
+      "architecture": "resnet18",
+      "class_count": 9,
+      "class_names": [
+        "boron-B",
+        "calcium-Ca",
+        "healthy",
+        "iron-Fe",
+        "magnesium-Mg",
+        "manganese-Mn",
+        "nitrogen-N",
+        "phosphorus-P",
+        "potasium-K"
+      ],
+      "turkish_class_names": [
+        "Bor Eksikliği (B)",
+        "Kalsiyum Eksikliği (Ca)",
+        "Sağlıklı Kahve Yaprağı",
+        "Demir Eksikliği (Fe)",
+        "Magnezyum Eksikliği (Mg)",
+        "Manganez Eksikliği (Mn)",
+        "Azot Eksikliği (N)",
+        "Fosfor Eksikliği (P)",
+        "Potasyum Eksikliği (K)"
+      ],
+      "image_size": 224,
+      "confidence_threshold": 0.7,
+      "validation_accuracy": 0.9176029962546817,
+      "test_accuracy": 0.8582089552238806,
+      "weighted_f1": 0.8571382273146391,
+      "group_based_test_accuracy": 0.852,
+      "created_at": "2026-10-20T15:43:07",
+      "config_path": "configs/kahve.yaml",
+      "status": "aktif",
+      "config_hash": null,
+      "confidence_threshold_source": "notebook_08_sabit_deger",
+      "report_directory": "raporlar/kahve/legacy-v1",
+      "notes": "Mevcut model (defterler/07-09). Metrikler raporlar/kahve/legacy-v1/03_model_performans_ozeti.json dosyasından okundu.",
+      "data_info": {
+        "split_csv": "veri/islenmis/kahve/kahve_grup_tabanli_bolumler.csv",
+        "split_csv_sha256": "3db3fb541a98e325355a05b0c7185eaf84e8a94cb756a7db39d1cf7601af74f6",
+        "bolum_sayilari": {
+          "egitim": 1250,
+          "dogrulama": 267,
+          "test": 268
+        },
+        "yakin_komsu_kontrolu": null
+      },
+      "test_accuracy_ci95": [
+        0.8113704374554322,
+        0.8949232276789696
+      ],
+      "test_samples": 268
+    },
+    {
+      "plant_id": "narenciye",
+      "model_version": "v20261021-115404",
+      "model_path": "modeller/narenciye/resnet18_narenciye_v20261021-115404_ince_ayar.pt",
+      "architecture": "resnet18",
+      "class_count": 4,
+      "class_names": [
+        "black_spot",
+        "canker",
+        "greening",
+        "healthy"
+      ],
+      "turkish_class_names": [
+        "Narenciye siyah lekesi",
+        "Narenciye kanseri",
+        "Narenciye yeşillenme hastalığı (HLB)",
+        "Sağlıklı narenciye yaprağı"
+      ],
+      "image_size": 224,
+      "confidence_threshold": 0.85,
+      "validation_accuracy": 0.9120879120879121,
+      "test_accuracy": 0.9431818181818182,
+      "weighted_f1": 0.9430677636181148,
+      "group_based_test_accuracy": 0.9431818181818182,
+      "created_at": "2026-10-21T11:54:04",
+      "config_path": "configs/narenciye.yaml",
+      "status": "arsiv",
+      "config_hash": "09049caad6b1f6ac",
+      "confidence_threshold_source": "dogrulama_kumesinden_secildi",
+      "stage1_source": "bu_egitimde_uretildi",
+      "stage1_model_path": "modeller/narenciye/resnet18_narenciye_v20261021-115404_asama1.pt",
+      "report_directory": "raporlar/narenciye/v20261021-115404",
+      "notes": "Test sonuçları henüz yok: python src/evaluate.py --plant narenciye --version v20261021-115404 | SIZINTI ŞÜPHESİ: v1 bölmesinde aynı yaprağın tekrar çekimleri eğitim/test arasına dağılmış (bağımsız kontrol: test görüntülerinin ~%41'i etkilenmiş). Test doğruluğu şişmiş olabilir; v2 bölmeyle yeniden eğitildi.",
+      "data_info": {
+        "split_csv": "veri/islenmis/narenciye/narenciye_grup_tabanli_bolumler.csv",
+        "split_csv_sha256": "b3b9fc98ba432cb9e4a0264d8eaa57ea6350eda59a51b977a6e641a7fbeed1b6",
+        "bolum_sayilari": {
+          "egitim": 415,
+          "dogrulama": 91,
+          "test": 88
+        },
+        "yakin_komsu_kontrolu": null
+      },
+      "validation_samples": 91,
+      "confidence_threshold_note": "Doğrulama kümesi küçük (N=91 < 300); güven eşiği tek bir küçük kümeden seçildiği için gürültülüdür."
+    },
+    {
+      "plant_id": "narenciye",
+      "model_version": "v20261021-140317-v3bolme",
+      "model_path": "modeller/narenciye/resnet18_narenciye_v20261021-140317-v3bolme_ince_ayar.pt",
+      "architecture": "resnet18",
+      "class_count": 4,
+      "class_names": [
+        "black_spot",
+        "canker",
+        "greening",
+        "healthy"
+      ],
+      "turkish_class_names": [
+        "Narenciye siyah lekesi",
+        "Narenciye kanseri",
+        "Narenciye yeşillenme hastalığı (HLB)",
+        "Sağlıklı narenciye yaprağı"
+      ],
+      "image_size": 224,
+      "confidence_threshold": 0.7,
+      "validation_accuracy": 0.7674418604651163,
+      "test_accuracy": 0.07058823529411765,
+      "weighted_f1": 0.08756478201036513,
+      "group_based_test_accuracy": 0.07058823529411765,
+      "created_at": "2026-10-21T14:03:17",
+      "config_path": "configs/narenciye.yaml",
+      "status": "arsiv",
+      "config_hash": "e77bc269cbf261c7",
+      "confidence_threshold_source": "dogrulamada_uygun_esik_yok_yaml_degeri",
+      "confidence_threshold_note": "Doğrulama kümesi küçük (N=86 < 300); güven eşiği tek bir küçük kümeden seçildiği için gürültülüdür, sonuçları kesin kabul etmeyin.",
+      "validation_samples": 86,
+      "data_info": {
+        "split_csv": "veri/islenmis/narenciye/narenciye_grup_tabanli_bolumler_v3.csv",
+        "split_csv_sha256": "f5796ac51387140a1667ee2b64545eb6e661c9ec68a675521879ff91d00efc1c",
+        "bolum_sayilari": {
+          "egitim": 397,
+          "dogrulama": 86,
+          "test": 85
+        },
+        "yakin_komsu_kontrolu": {
+          "yakin_cift_sayisi": 0,
+          "etkilenen_goruntu_sayisi": 0,
+          "bolum_ciftleri": {},
+          "test_goruntusu_etkilenen": 0,
+          "dhash_esigi": 8,
+          "phash_esigi": 12,
+          "embedding_esigi": 0.93,
+          "farkli_sinifli_yakin_cift": 0,
+          "test_goruntu_sayisi": 85,
+          "politika": "error"
+        }
+      },
+      "stage1_source": "bu_egitimde_uretildi",
+      "stage1_model_path": "modeller/narenciye/resnet18_narenciye_v20261021-140317-v3bolme_asama1.pt",
+      "report_directory": "raporlar/narenciye/v20261021-140317-v3bolme",
+      "notes": "Test sonuçları henüz yok: python src/evaluate.py --plant narenciye --version v20261021-140317-v3bolme | GEÇERSİZ: hazır görüntüler satır sırasına göre adlandırıldığı için v1 tablosundan kalan dosyalar v3 satırlarıyla yanlış eşleşti (test %7 çıktı). Hata düzeltildi; yeniden eğitildi. Bu sürümün hiçbir sonucuna güvenmeyin.",
+      "test_accuracy_ci95": [
+        0.03275051687715236,
+        0.14556234556566722
+      ],
+      "test_samples": 85,
+      "external_validation": {
+        "n": 428,
+        "accuracy": 0.780373831775701,
+        "accuracy_ci95": [
+          0.738753129688519,
+          0.8170062042894952
+        ],
+        "near_training_count": 0,
+        "classes": {
+          "Narenciye siyah lekesi": 2,
+          "Narenciye kanseri": 0,
+          "Narenciye yeşillenme hastalığı (HLB)": 0,
+          "Sağlıklı narenciye yaprağı": 426
+        },
+        "evaluated_at": "2026-10-21T14:04:32"
+      }
+    },
+    {
+      "plant_id": "narenciye",
+      "model_version": "v20261021-140557-v3-duzeltildi",
+      "model_path": "modeller/narenciye/resnet18_narenciye_v20261021-140557-v3-duzeltildi_ince_ayar.pt",
+      "architecture": "resnet18",
+      "class_count": 4,
+      "class_names": [
+        "black_spot",
+        "canker",
+        "greening",
+        "healthy"
+      ],
+      "turkish_class_names": [
+        "Narenciye siyah lekesi",
+        "Narenciye kanseri",
+        "Narenciye yeşillenme hastalığı (HLB)",
+        "Sağlıklı narenciye yaprağı"
+      ],
+      "image_size": 224,
+      "confidence_threshold": 0.75,
+      "validation_accuracy": 0.8953488372093024,
+      "test_accuracy": 0.9058823529411765,
+      "weighted_f1": 0.9053763440860214,
+      "group_based_test_accuracy": 0.9058823529411765,
+      "created_at": "2026-10-21T14:05:57",
+      "config_path": "configs/narenciye.yaml",
+      "status": "aday",
+      "config_hash": "e77bc269cbf261c7",
+      "confidence_threshold_source": "dogrulama_kumesinden_secildi",
+      "confidence_threshold_note": "Doğrulama kümesi küçük (N=86 < 300); güven eşiği tek bir küçük kümeden seçildiği için gürültülüdür, sonuçları kesin kabul etmeyin.",
+      "validation_samples": 86,
+      "data_info": {
+        "split_csv": "veri/islenmis/narenciye/narenciye_grup_tabanli_bolumler_v3.csv",
+        "split_csv_sha256": "f5796ac51387140a1667ee2b64545eb6e661c9ec68a675521879ff91d00efc1c",
+        "bolum_sayilari": {
+          "egitim": 397,
+          "dogrulama": 86,
+          "test": 85
+        },
+        "yakin_komsu_kontrolu": {
+          "yakin_cift_sayisi": 0,
+          "etkilenen_goruntu_sayisi": 0,
+          "bolum_ciftleri": {},
+          "test_goruntusu_etkilenen": 0,
+          "dhash_esigi": 8,
+          "phash_esigi": 12,
+          "embedding_esigi": 0.93,
+          "farkli_sinifli_yakin_cift": 0,
+          "test_goruntu_sayisi": 85,
+          "politika": "error"
+        }
+      },
+      "stage1_source": "bu_egitimde_uretildi",
+      "stage1_model_path": "modeller/narenciye/resnet18_narenciye_v20261021-140557-v3-duzeltildi_asama1.pt",
+      "report_directory": "raporlar/narenciye/v20261021-140557-v3-duzeltildi",
+      "notes": "Test sonuçları henüz yok: python src/evaluate.py --plant narenciye --version v20261021-140557-v3-duzeltildi | ÜRETİME ALMAYIN: temiz bölmede test %90,6 (aralık %82,5-%95,2), ama dış doğrulamada başka kaynaktan sağlıklı yaprakların ~%43'ü hastalık sanıldı (426 görüntü). Model fotoğraf stiline bağımlı; hastalık sınıfları için dış doğrulama verisi yok. Sağlıklı sınıf eğitimde yalnızca ~40, testte 9 görüntü.",
+      "test_accuracy_ci95": [
+        0.8251276663627338,
+        0.9515355184515875
+      ],
+      "test_samples": 85,
+      "external_validation": {
+        "n": 428,
+        "accuracy": 0.5677570093457944,
+        "accuracy_ci95": [
+          0.5204264673344162,
+          0.6138820383769373
+        ],
+        "near_training_count": 0,
+        "classes": {
+          "Narenciye siyah lekesi": 2,
+          "Narenciye kanseri": 0,
+          "Narenciye yeşillenme hastalığı (HLB)": 0,
+          "Sağlıklı narenciye yaprağı": 426
+        },
+        "evaluated_at": "2026-10-21T14:07:32"
+      }
+    },
+    {
+      "plant_id": "domates",
+      "model_version": "v20261021-172444-ilk-model",
+      "model_path": "modeller/domates/resnet18_domates_v20261021-172444-ilk-model_ince_ayar.pt",
+      "architecture": "resnet18",
+      "class_count": 7,
+      "class_names": [
+        "healthy",
+        "jas_mit",
+        "k",
+        "lm",
+        "mit",
+        "n",
+        "n_k"
+      ],
+      "turkish_class_names": [
+        "Sağlıklı domates yaprağı",
+        "Yaprak piresi ve akar zararı",
+        "Potasyum eksikliği",
+        "Yaprak galeri sineği zararı",
+        "Akar zararı",
+        "Azot eksikliği",
+        "Azot ve potasyum eksikliği"
+      ],
+      "image_size": 224,
+      "confidence_threshold": 0.7,
+      "validation_accuracy": 0.7719298245614035,
+      "test_accuracy": 0.7477477477477478,
+      "weighted_f1": 0.7326117376827316,
+      "group_based_test_accuracy": 0.7477477477477478,
+      "created_at": "2026-10-21T17:24:44",
+      "config_path": "configs/domates.yaml",
+      "status": "aday",
+      "config_hash": "74bb95799b04d978",
+      "confidence_threshold_source": "dogrulamada_uygun_esik_yok_yaml_degeri",
+      "confidence_threshold_note": "Doğrulama kümesi küçük (N=114 < 300); güven eşiği tek bir küçük kümeden seçildiği için gürültülüdür, sonuçları kesin kabul etmeyin.",
+      "validation_samples": 114,
+      "data_info": {
+        "split_csv": "veri/islenmis/domates/domates_grup_tabanli_bolumler_v1.csv",
+        "split_csv_sha256": "768c6dbcd43a4a4b2012f884c38695c5a2d10258f2976b402993ea287b121b65",
+        "bolum_sayilari": {
+          "egitim": 526,
+          "dogrulama": 114,
+          "test": 111
+        },
+        "yakin_komsu_kontrolu": {
+          "yakin_cift_sayisi": 0,
+          "etkilenen_goruntu_sayisi": 0,
+          "bolum_ciftleri": {},
+          "test_goruntusu_etkilenen": 0,
+          "dhash_esigi": 4,
+          "phash_esigi": 8,
+          "embedding_esigi": 0.96,
+          "farkli_sinifli_yakin_cift": 0,
+          "test_goruntu_sayisi": 111,
+          "politika": "error"
+        }
+      },
+      "stage1_source": "bu_egitimde_uretildi",
+      "stage1_model_path": "modeller/domates/resnet18_domates_v20261021-172444-ilk-model_asama1.pt",
+      "report_directory": "raporlar/domates/v20261021-172444-ilk-model",
+      "notes": "Test (111 foto): doğruluk %74.8. Zararlı/akar sınıflarında iyi (tam sınıf %87), sağlıklı %67 (22/33), besin eksikliği zayıf (tam sınıf %40; potasyum eksikliği 0/5). Test sınıfları k, n, n_k, jas_mit 4-5 foto, sonuç çok kaba; bunlar deneysel. Eşik %70'te 83 görüntü otomatik geçti (doğruluk %86.7), 11 yanlış otomatik geçti. Kısayol testi bu sürüm için çalıştırılmadı. Aday kalmalı; aktif yapılmamalı.",
+      "test_accuracy_ci95": [
+        0.6595960024532777,
+        0.8193245280861785
+      ],
+      "test_samples": 111,
+      "low_reliability_classes": [
+        "jas_mit",
+        "k",
+        "n",
+        "n_k"
+      ],
+      "class_categories": [
+        "saglikli",
+        "zararli",
+        "besin_eksikligi",
+        "zararli",
+        "zararli",
+        "besin_eksikligi",
+        "besin_eksikligi"
+      ]
+    },
+    {
+      "plant_id": "patlican",
+      "model_version": "v20261102-163733-ilk-model",
+      "model_path": "modeller/patlican/resnet18_patlican_v20261102-163733-ilk-model_ince_ayar.pt",
+      "architecture": "resnet18",
+      "class_count": 9,
+      "class_names": [
+        "healthy",
+        "eb",
+        "fb",
+        "jas",
+        "k",
+        "mit",
+        "mit_eb",
+        "n",
+        "n_k"
+      ],
+      "turkish_class_names": [
+        "Sağlıklı patlıcan yaprağı",
+        "Epilachna böceği zararı",
+        "Pire böceği zararı",
+        "Yaprak piresi zararı",
+        "Potasyum eksikliği",
+        "Akar zararı",
+        "Akar ve Epilachna böceği zararı",
+        "Azot eksikliği",
+        "Azot ve potasyum eksikliği"
+      ],
+      "image_size": 224,
+      "confidence_threshold": 0.7,
+      "validation_accuracy": 0.5048543689320388,
+      "test_accuracy": 0.6534653465346535,
+      "weighted_f1": 0.6497059109806318,
+      "group_based_test_accuracy": 0.6534653465346535,
+      "created_at": "2026-11-02T16:37:33",
+      "config_path": "configs/patlican.yaml",
+      "status": "aday",
+      "config_hash": "d747485615634a84",
+      "confidence_threshold_source": "dogrulamada_uygun_esik_yok_yaml_degeri",
+      "confidence_threshold_note": "Doğrulama kümesi küçük (N=103 < 300); güven eşiği tek bir küçük kümeden seçildiği için gürültülüdür, sonuçları kesin kabul etmeyin.",
+      "low_reliability_classes": [
+        "fb",
+        "jas"
+      ],
+      "class_categories": [
+        "saglikli",
+        "zararli",
+        "zararli",
+        "zararli",
+        "besin_eksikligi",
+        "zararli",
+        "zararli",
+        "besin_eksikligi",
+        "besin_eksikligi"
+      ],
+      "validation_samples": 103,
+      "data_info": {
+        "split_csv": "veri/islenmis/patlican/patlican_grup_tabanli_bolumler_v1.csv",
+        "split_csv_sha256": "9d84cf31c8ed2249be35eaebf2299fe7cbe9b9cbdd88139b114e8153762ef99f",
+        "bolum_sayilari": {
+          "egitim": 479,
+          "dogrulama": 103,
+          "test": 101
+        },
+        "yakin_komsu_kontrolu": {
+          "yakin_cift_sayisi": 0,
+          "etkilenen_goruntu_sayisi": 0,
+          "bolum_ciftleri": {},
+          "test_goruntusu_etkilenen": 0,
+          "dhash_esigi": 2,
+          "phash_esigi": 4,
+          "embedding_esigi": 0.97,
+          "farkli_sinifli_yakin_cift": 1,
+          "test_goruntu_sayisi": 101,
+          "politika": "error"
+        }
+      },
+      "stage1_source": "bu_egitimde_uretildi",
+      "stage1_model_path": "modeller/patlican/resnet18_patlican_v20261102-163733-ilk-model_asama1.pt",
+      "report_directory": "raporlar/patlican/v20261102-163733-ilk-model",
+      "notes": "Test doğruluğu %65,4 (%95 aralık %55,7-%73,9, 101 görüntü); hiçbir sınıfın testinde 20 görüntü yok, sınıf sonuçları zayıf. Tür düzeyi doğruluk: zararlı %93, besin eksikliği %81. Kısayol testi YÜKSEK risk (yalnızca arka planla %38, şans %11): sonuç kısmen çekim koşulundan gelebilir. En zayıf sınıf: azot ve potasyum eksikliği (%38). Üretime alınmadı; aday.",
+      "test_accuracy_ci95": [
+        0.5565780094377456,
+        0.7391061464698331
+      ],
+      "test_samples": 101
+    },
+    {
+      "plant_id": "kis_kabagi",
+      "model_version": "v20261103-095105-ilk-model",
+      "model_path": "modeller/kis_kabagi/resnet18_kis_kabagi_v20261103-095105-ilk-model_ince_ayar.pt",
+      "architecture": "resnet18",
+      "class_count": 7,
+      "class_names": [
+        "healthy",
+        "k",
+        "k_mg",
+        "n",
+        "n_k",
+        "n_mg",
+        "pm"
+      ],
+      "turkish_class_names": [
+        "Sağlıklı kış kabağı yaprağı",
+        "Potasyum eksikliği",
+        "Potasyum ve magnezyum eksikliği",
+        "Azot eksikliği",
+        "Azot ve potasyum eksikliği",
+        "Azot ve magnezyum eksikliği",
+        "Külleme hastalığı"
+      ],
+      "image_size": 224,
+      "confidence_threshold": 0.7,
+      "validation_accuracy": 0.5866666666666667,
+      "test_accuracy": 0.6174496644295302,
+      "weighted_f1": 0.6156086604131038,
+      "group_based_test_accuracy": 0.6174496644295302,
+      "created_at": "2026-11-03T09:51:05",
+      "config_path": "configs/kis_kabagi.yaml",
+      "status": "aday",
+      "config_hash": "2634a6da536ee81e",
+      "confidence_threshold_source": "dogrulamada_uygun_esik_yok_yaml_degeri",
+      "confidence_threshold_note": "Doğrulama kümesi küçük (N=150 < 300); güven eşiği tek bir küçük kümeden seçildiği için gürültülüdür, sonuçları kesin kabul etmeyin.",
+      "low_reliability_classes": [
+        "k_mg",
+        "n",
+        "n_mg"
+      ],
+      "class_categories": [
+        "saglikli",
+        "besin_eksikligi",
+        "besin_eksikligi",
+        "besin_eksikligi",
+        "besin_eksikligi",
+        "besin_eksikligi",
+        "hastalik"
+      ],
+      "validation_samples": 150,
+      "data_info": {
+        "split_csv": "veri/islenmis/kis_kabagi/kis_kabagi_grup_tabanli_bolumler_v1.csv",
+        "split_csv_sha256": "f2d36f7c03d713700a5eb2252b460927467703ed9990251e9c5669d3d2ad0ac3",
+        "bolum_sayilari": {
+          "egitim": 698,
+          "dogrulama": 150,
+          "test": 149
+        },
+        "yakin_komsu_kontrolu": {
+          "yakin_cift_sayisi": 0,
+          "etkilenen_goruntu_sayisi": 0,
+          "bolum_ciftleri": {},
+          "test_goruntusu_etkilenen": 0,
+          "dhash_esigi": 2,
+          "phash_esigi": 4,
+          "embedding_esigi": 0.98,
+          "farkli_sinifli_yakin_cift": 7,
+          "test_goruntu_sayisi": 149,
+          "politika": "error"
+        }
+      },
+      "stage1_source": "bu_egitimde_uretildi",
+      "stage1_model_path": "modeller/kis_kabagi/resnet18_kis_kabagi_v20261103-095105-ilk-model_asama1.pt",
+      "report_directory": "raporlar/kis_kabagi/v20261103-095105-ilk-model",
+      "notes": "Test doğruluğu %61,7 (%95 aralık %53,7-%69,2, 149 görüntü); test desteği 20'nin altında olan sınıfların sonucu zayıf. Tür düzeyi: besin eksikliği %88, külleme hastalığı %83 (12 görüntü), sağlıklı %42. Külleme iyi yakalanıyor (10/12). Azot eksikliği neredeyse hiç bulunamıyor (1/9; çoğu azot+potasyuma gidiyor); potasyum da sık azot+potasyuma karışıyor. Kısayol testi ORTA risk (yalnızca arka planla %31, şans %14). Üretime alınmadı; aday.",
+      "test_accuracy_ci95": [
+        0.5373897256618678,
+        0.6916055217053412
+      ],
+      "test_samples": 149
+    },
+    {
+      "plant_id": "kudret_nari",
+      "model_version": "v20261103-165856-ilk-model",
+      "model_path": "modeller/kudret_nari/resnet18_kudret_nari_v20261103-165856-ilk-model_ince_ayar.pt",
+      "architecture": "resnet18",
+      "class_count": 9,
+      "class_names": [
+        "healthy",
+        "dm",
+        "jas",
+        "k",
+        "k_mg",
+        "ls",
+        "n",
+        "n_k",
+        "n_mg"
+      ],
+      "turkish_class_names": [
+        "Sağlıklı kudret narı yaprağı",
+        "Mildiyö hastalığı",
+        "Yaprak piresi zararı",
+        "Potasyum eksikliği",
+        "Potasyum ve magnezyum eksikliği",
+        "Yaprak lekesi hastalığı",
+        "Azot eksikliği",
+        "Azot ve potasyum eksikliği",
+        "Azot ve magnezyum eksikliği"
+      ],
+      "image_size": 224,
+      "confidence_threshold": 0.7,
+      "validation_accuracy": 0.5726495726495726,
+      "test_accuracy": 0.5862068965517241,
+      "weighted_f1": 0.5815367243064685,
+      "group_based_test_accuracy": 0.5862068965517241,
+      "created_at": "2026-11-03T16:58:56",
+      "config_path": "configs/kudret_nari.yaml",
+      "status": "aday",
+      "config_hash": "65c13121976f0214",
+      "confidence_threshold_source": "dogrulamada_uygun_esik_yok_yaml_degeri",
+      "confidence_threshold_note": "Doğrulama kümesi küçük (N=117 < 300); güven eşiği tek bir küçük kümeden seçildiği için gürültülüdür, sonuçları kesin kabul etmeyin.",
+      "low_reliability_classes": [
+        "dm",
+        "jas",
+        "k",
+        "k_mg",
+        "ls"
+      ],
+      "class_categories": [
+        "saglikli",
+        "hastalik",
+        "zararli",
+        "besin_eksikligi",
+        "besin_eksikligi",
+        "hastalik",
+        "besin_eksikligi",
+        "besin_eksikligi",
+        "besin_eksikligi"
+      ],
+      "validation_samples": 117,
+      "data_info": {
+        "split_csv": "veri/islenmis/kudret_nari/kudret_nari_grup_tabanli_bolumler_v1.csv",
+        "split_csv_sha256": "5a1dfc946bf53f25041646591946bef61fcc7c002c5154713613f5c74c31dbd0",
+        "bolum_sayilari": {
+          "egitim": 550,
+          "dogrulama": 117,
+          "test": 116
+        },
+        "yakin_komsu_kontrolu": {
+          "yakin_cift_sayisi": 0,
+          "etkilenen_goruntu_sayisi": 0,
+          "bolum_ciftleri": {},
+          "test_goruntusu_etkilenen": 0,
+          "dhash_esigi": 2,
+          "phash_esigi": 4,
+          "embedding_esigi": 0.98,
+          "farkli_sinifli_yakin_cift": 0,
+          "test_goruntu_sayisi": 116,
+          "politika": "error"
+        }
+      },
+      "stage1_source": "bu_egitimde_uretildi",
+      "stage1_model_path": "modeller/kudret_nari/resnet18_kudret_nari_v20261103-165856-ilk-model_asama1.pt",
+      "report_directory": "raporlar/kudret_nari/v20261103-165856-ilk-model",
+      "notes": "Test doğruluğu %58,6 (%95 aralık %49,5-%67,2, 116 görüntü); test desteği 20'nin altında olan sınıfların sonucu zayıf. Tür düzeyi: besin eksikliği %81, sağlıklı %81, hastalık %50 (12 görüntü). Mildiyö (1/7) ve yaprak lekesi (0/5) AYIRT EDİLEMİYOR: hastalık tespiti için güvenilmez. Azot eksikliği sağlıklıya ve azot+magnezyuma karışıyor (8/22). Kısayol testi ORTA risk (yalnızca arka planla %35, şans %11); potasyum eksikliği başarısı kısmen çekim koşulundan olabilir. Üretime alınmadı; aday.",
+      "test_accuracy_ci95": [
+        0.4952203383358904,
+        0.6716666191146108
+      ],
+      "test_samples": 116
+    },
+    {
+      "plant_id": "lif_kabagi",
+      "model_version": "v20261103-172937-ilk-model",
+      "model_path": "modeller/lif_kabagi/resnet18_lif_kabagi_v20261103-172937-ilk-model_ince_ayar.pt",
+      "architecture": "resnet18",
+      "class_count": 7,
+      "class_names": [
+        "healthy",
+        "n",
+        "n_mg",
+        "pc",
+        "plei",
+        "plei_iem",
+        "plei_mit"
+      ],
+      "turkish_class_names": [
+        "Sağlıklı lif kabağı yaprağı",
+        "Azot eksikliği",
+        "Azot ve magnezyum eksikliği",
+        "Kabak tırtılı zararı",
+        "Kabak yaprak yiyen böcek zararı",
+        "Kabak yaprak yiyen böcek ve böcek yumurta kümesi zararı",
+        "Kabak yaprak yiyen böcek ve akar zararı"
+      ],
+      "image_size": 224,
+      "confidence_threshold": 0.7,
+      "validation_accuracy": 0.6818181818181818,
+      "test_accuracy": 0.609375,
+      "weighted_f1": 0.561167565073815,
+      "group_based_test_accuracy": 0.609375,
+      "created_at": "2026-11-03T17:29:37",
+      "config_path": "configs/lif_kabagi.yaml",
+      "status": "aday",
+      "config_hash": "dcb56c9a8627136e",
+      "confidence_threshold_source": "dogrulamada_uygun_esik_yok_yaml_degeri",
+      "confidence_threshold_note": "Doğrulama kümesi küçük (N=66 < 300); güven eşiği tek bir küçük kümeden seçildiği için gürültülüdür, sonuçları kesin kabul etmeyin.",
+      "low_reliability_classes": [
+        "n_mg",
+        "pc",
+        "plei_iem",
+        "plei_mit"
+      ],
+      "class_categories": [
+        "saglikli",
+        "besin_eksikligi",
+        "besin_eksikligi",
+        "zararli",
+        "zararli",
+        "zararli",
+        "zararli"
+      ],
+      "validation_samples": 66,
+      "data_info": {
+        "split_csv": "veri/islenmis/lif_kabagi/lif_kabagi_grup_tabanli_bolumler_v1.csv",
+        "split_csv_sha256": "845338a63c549bd186aab4f8c9ae81cfb9e4cd87643c3ec1656aaef6616c66ef",
+        "bolum_sayilari": {
+          "egitim": 300,
+          "dogrulama": 66,
+          "test": 64
+        },
+        "yakin_komsu_kontrolu": {
+          "yakin_cift_sayisi": 0,
+          "etkilenen_goruntu_sayisi": 0,
+          "bolum_ciftleri": {},
+          "test_goruntusu_etkilenen": 0,
+          "dhash_esigi": 2,
+          "phash_esigi": 4,
+          "embedding_esigi": 0.98,
+          "farkli_sinifli_yakin_cift": 0,
+          "test_goruntu_sayisi": 64,
+          "politika": "error"
+        }
+      },
+      "stage1_source": "bu_egitimde_uretildi",
+      "stage1_model_path": "modeller/lif_kabagi/resnet18_lif_kabagi_v20261103-172937-ilk-model_asama1.pt",
+      "report_directory": "raporlar/lif_kabagi/v20261103-172937-ilk-model",
+      "notes": "Test doğruluğu %60,9 (%95 aralık %48,7-%71,9, yalnızca 64 görüntü); test desteği 20'nin altında olan sınıfların sonucu zayıf. Tür düzeyi: besin eksikliği %93, zararlı %85, sağlıklı %10 (1/10; çoğu 'yaprak yiyen böcek zararı'na gidiyor): 'yaprak sağlıklı' kararı GÜVENİLİR DEĞİL. Azot eksikliği iyi (20/22). Böcek zararı türleri (PLEI, PLEI+yumurta, PLEI+akar, kabak tırtılı) birbirine karışıyor; kabak tırtılı 0/5. Kısayol testi ORTA risk (yalnızca arka planla %37, şans %14). Üretime alınmadı; aday.",
+      "test_accuracy_ci95": [
+        0.486916942944024,
+        0.7194461145310355
+      ],
+      "test_samples": 64
+    },
+    {
+      "plant_id": "yilan_kabagi",
+      "model_version": "v20261103-174351-ilk-model",
+      "model_path": "modeller/yilan_kabagi/resnet18_yilan_kabagi_v20261103-174351-ilk-model_ince_ayar.pt",
+      "architecture": "resnet18",
+      "class_count": 5,
+      "class_names": [
+        "healthy",
+        "k",
+        "ls",
+        "n",
+        "n_k"
+      ],
+      "turkish_class_names": [
+        "Sağlıklı yılan kabağı yaprağı",
+        "Potasyum eksikliği",
+        "Yaprak lekesi hastalığı",
+        "Azot eksikliği",
+        "Azot ve potasyum eksikliği"
+      ],
+      "image_size": 224,
+      "confidence_threshold": 0.7,
+      "validation_accuracy": 0.7101449275362319,
+      "test_accuracy": 0.6617647058823529,
+      "weighted_f1": 0.6464336413298352,
+      "group_based_test_accuracy": 0.6617647058823529,
+      "created_at": "2026-11-03T17:43:51",
+      "config_path": "configs/yilan_kabagi.yaml",
+      "status": "aday",
+      "config_hash": "ffa70f4796ed7dec",
+      "confidence_threshold_source": "dogrulamada_uygun_esik_yok_yaml_degeri",
+      "confidence_threshold_note": "Doğrulama kümesi küçük (N=69 < 300); güven eşiği tek bir küçük kümeden seçildiği için gürültülüdür, sonuçları kesin kabul etmeyin.",
+      "low_reliability_classes": [
+        "healthy",
+        "k",
+        "ls"
+      ],
+      "class_categories": [
+        "saglikli",
+        "besin_eksikligi",
+        "hastalik",
+        "besin_eksikligi",
+        "besin_eksikligi"
+      ],
+      "validation_samples": 69,
+      "data_info": {
+        "split_csv": "veri/islenmis/yilan_kabagi/yilan_kabagi_grup_tabanli_bolumler_v1.csv",
+        "split_csv_sha256": "39dbf320365712d61ac072029d8a16e92a0b5c47772b83f4192ab711eb54c239",
+        "bolum_sayilari": {
+          "egitim": 319,
+          "dogrulama": 69,
+          "test": 68
+        },
+        "yakin_komsu_kontrolu": {
+          "yakin_cift_sayisi": 0,
+          "etkilenen_goruntu_sayisi": 0,
+          "bolum_ciftleri": {},
+          "test_goruntusu_etkilenen": 0,
+          "dhash_esigi": 2,
+          "phash_esigi": 4,
+          "embedding_esigi": 0.97,
+          "farkli_sinifli_yakin_cift": 1,
+          "test_goruntu_sayisi": 68,
+          "politika": "error"
+        }
+      },
+      "stage1_source": "bu_egitimde_uretildi",
+      "stage1_model_path": "modeller/yilan_kabagi/resnet18_yilan_kabagi_v20261103-174351-ilk-model_asama1.pt",
+      "report_directory": "raporlar/yilan_kabagi/v20261103-174351-ilk-model",
+      "notes": "Test (68 foto): doğruluk %66.2 (GA %54-76). Sağlıklı yaprak neredeyse hiç tanınmıyor (1/9; çoğu 'Azot ve potasyum' sanılıyor). Kısayol riski YÜKSEK (arka plan %50, şans %20); yaprak lekesi %100'ü 5 fotoğrafa dayanıyor, güvenilmez. Test sınıfları küçük (<20). Besin eksikliği kategorisinde tam sınıf %72, tür %87. Aday kalmalı; aktif yapılmamalı.",
+      "test_accuracy_ci95": [
+        0.5433701723652863,
+        0.7628590875621094
+      ],
+      "test_samples": 68
+    },
+    {
+      "plant_id": "su_kabagi",
+      "model_version": "v20261104-102703-ilk-model",
+      "model_path": "modeller/su_kabagi/resnet18_su_kabagi_v20261104-102703-ilk-model_ince_ayar.pt",
+      "architecture": "resnet18",
+      "class_count": 9,
+      "class_names": [
+        "healthy",
+        "dm",
+        "jas",
+        "jas_mit",
+        "k",
+        "ls",
+        "n",
+        "n_k",
+        "n_mg"
+      ],
+      "turkish_class_names": [
+        "Sağlıklı su kabağı yaprağı",
+        "Mildiyö hastalığı",
+        "Yaprak piresi zararı",
+        "Yaprak piresi ve akar zararı",
+        "Potasyum eksikliği",
+        "Yaprak lekesi hastalığı",
+        "Azot eksikliği",
+        "Azot ve potasyum eksikliği",
+        "Azot ve magnezyum eksikliği"
+      ],
+      "image_size": 224,
+      "confidence_threshold": 0.7,
+      "validation_accuracy": 0.5576923076923077,
+      "test_accuracy": 0.5306122448979592,
+      "weighted_f1": 0.5329894595200717,
+      "group_based_test_accuracy": 0.5306122448979592,
+      "created_at": "2026-11-04T10:27:03",
+      "config_path": "configs/su_kabagi.yaml",
+      "status": "aday",
+      "config_hash": "3ae16a7aa5f58616",
+      "confidence_threshold_source": "dogrulamada_uygun_esik_yok_yaml_degeri",
+      "confidence_threshold_note": "Doğrulama kümesi küçük (N=52 < 300); güven eşiği tek bir küçük kümeden seçildiği için gürültülüdür, sonuçları kesin kabul etmeyin.",
+      "low_reliability_classes": [
+        "healthy",
+        "dm",
+        "jas",
+        "jas_mit",
+        "k",
+        "ls",
+        "n",
+        "n_mg"
+      ],
+      "class_categories": [
+        "saglikli",
+        "hastalik",
+        "zararli",
+        "zararli",
+        "besin_eksikligi",
+        "hastalik",
+        "besin_eksikligi",
+        "besin_eksikligi",
+        "besin_eksikligi"
+      ],
+      "validation_samples": 52,
+      "data_info": {
+        "split_csv": "veri/islenmis/su_kabagi/su_kabagi_grup_tabanli_bolumler_v1.csv",
+        "split_csv_sha256": "30ff3b5efba7ea54315eca0ad5c46c476c454bb784a59a400b2f46370c0808f1",
+        "bolum_sayilari": {
+          "egitim": 242,
+          "dogrulama": 52,
+          "test": 49
+        },
+        "yakin_komsu_kontrolu": {
+          "yakin_cift_sayisi": 0,
+          "etkilenen_goruntu_sayisi": 0,
+          "bolum_ciftleri": {},
+          "test_goruntusu_etkilenen": 0,
+          "dhash_esigi": 2,
+          "phash_esigi": 4,
+          "embedding_esigi": 0.96,
+          "farkli_sinifli_yakin_cift": 19,
+          "test_goruntu_sayisi": 49,
+          "politika": "error"
+        }
+      },
+      "stage1_source": "bu_egitimde_uretildi",
+      "stage1_model_path": "modeller/su_kabagi/resnet18_su_kabagi_v20261104-102703-ilk-model_asama1.pt",
+      "report_directory": "raporlar/su_kabagi/v20261104-102703-ilk-model",
+      "notes": "Test (49 foto): doğruluk %53.1. Sınıf başına 3-6 test fotoğrafı (yalnızca n_k 15), sonuç çok kaba; n_k dışındaki 8 sınıf deneysel. Azot / Azot+potasyum / Azot+magnezyum birbirine karışıyor (10'dan fazla hata). Mildiyö yarısı Yaprak lekesi sanılıyor. Eşik %70'te yalnızca 3 görüntü otomatik geçti (diğerleri incelemeye). Kısayol riski DÜŞÜK (arka plan %26, şans %11). Besin eksikliğinde tam sınıf %43, tür %87. Aday kalmalı; aktif yapılmamalı.",
+      "test_accuracy_ci95": [
+        0.39380627019919845,
+        0.6629671810210522
+      ],
+      "test_samples": 49
+    },
+    {
+      "plant_id": "salatalik",
+      "model_version": "v20261104-104201-ilk-model",
+      "model_path": "modeller/salatalik/resnet18_salatalik_v20261104-104201-ilk-model_ince_ayar.pt",
+      "architecture": "resnet18",
+      "class_count": 4,
+      "class_names": [
+        "healthy",
+        "k",
+        "n",
+        "n_k"
+      ],
+      "turkish_class_names": [
+        "Sağlıklı salatalık yaprağı",
+        "Potasyum eksikliği",
+        "Azot eksikliği",
+        "Azot ve potasyum eksikliği"
+      ],
+      "image_size": 224,
+      "confidence_threshold": 0.7,
+      "validation_accuracy": 0.48717948717948717,
+      "test_accuracy": 0.6944444444444444,
+      "weighted_f1": 0.7042929292929293,
+      "group_based_test_accuracy": 0.6944444444444444,
+      "created_at": "2026-11-04T10:42:01",
+      "config_path": "configs/salatalik.yaml",
+      "status": "aday",
+      "config_hash": "6a6052abdf58c45a",
+      "confidence_threshold_source": "dogrulamada_uygun_esik_yok_yaml_degeri",
+      "confidence_threshold_note": "Doğrulama kümesi küçük (N=39 < 300); güven eşiği tek bir küçük kümeden seçildiği için gürültülüdür, sonuçları kesin kabul etmeyin.",
+      "low_reliability_classes": [
+        "healthy",
+        "k"
+      ],
+      "class_categories": [
+        "saglikli",
+        "besin_eksikligi",
+        "besin_eksikligi",
+        "besin_eksikligi"
+      ],
+      "validation_samples": 39,
+      "data_info": {
+        "split_csv": "veri/islenmis/salatalik/salatalik_grup_tabanli_bolumler_v1.csv",
+        "split_csv_sha256": "1e66c5d53c9ff4442697ffd15bac6f2c9feb038a82049edc9a8bcc061fd4dc77",
+        "bolum_sayilari": {
+          "egitim": 174,
+          "dogrulama": 39,
+          "test": 36
+        },
+        "yakin_komsu_kontrolu": {
+          "yakin_cift_sayisi": 0,
+          "etkilenen_goruntu_sayisi": 0,
+          "bolum_ciftleri": {},
+          "test_goruntusu_etkilenen": 0,
+          "dhash_esigi": 2,
+          "phash_esigi": 4,
+          "embedding_esigi": 0.965,
+          "farkli_sinifli_yakin_cift": 2,
+          "test_goruntu_sayisi": 36,
+          "politika": "error"
+        }
+      },
+      "stage1_source": "bu_egitimde_uretildi",
+      "stage1_model_path": "modeller/salatalik/resnet18_salatalik_v20261104-104201-ilk-model_asama1.pt",
+      "report_directory": "raporlar/salatalik/v20261104-104201-ilk-model",
+      "notes": "Test (36 foto): doğruluk %69.4 (GA %53-82). Besin eksikliğinde tam sınıf %68, tür %97; sağlıklı 4/5. Potasyuma fazla tahmin: azot ve azot+potasyumdan 6 yaprak potasyum sanıldı (kesinlik %46). Test sınıfları 5-13 foto, sonuç kaba; healthy ve k deneysel. Kısayol riski YÜKSEK (arka plan %50, şans %25): iyi sonucun bir kısmı çekim koşulundan gelebilir. Seçilen epoch doğrulama kaybına göre (doğ. %49). Eşik %70'te 3 görüntü otomatik geçti (3'ü doğru). Aday kalmalı; aktif yapılmamalı.",
+      "test_accuracy_ci95": [
+        0.5314342132091627,
+        0.8199572971719464
+      ],
+      "test_samples": 36
+    },
+    {
+      "plant_id": "domates_hastalik",
+      "model_version": "v20261104-131719-ilk-model",
+      "model_path": "modeller/domates_hastalik/resnet18_domates_hastalik_v20261104-131719-ilk-model_ince_ayar.pt",
+      "architecture": "resnet18",
+      "class_count": 6,
+      "class_names": [
+        "health",
+        "bacterial_spot",
+        "black_mold",
+        "gray_spot",
+        "late_blight",
+        "powdery_mildew"
+      ],
+      "turkish_class_names": [
+        "Sağlıklı domates yaprağı",
+        "Bakteriyel leke",
+        "Siyah küf",
+        "Gri leke",
+        "Geç yanıklık",
+        "Külleme"
+      ],
+      "image_size": 224,
+      "confidence_threshold": 0.7,
+      "validation_accuracy": 0.7157894736842105,
+      "test_accuracy": 0.8043478260869565,
+      "weighted_f1": 0.8040645301718313,
+      "group_based_test_accuracy": 0.8043478260869565,
+      "created_at": "2026-11-04T13:17:19",
+      "config_path": "configs/domates_hastalik.yaml",
+      "status": "aday",
+      "config_hash": "31ae86097c512f06",
+      "confidence_threshold_source": "dogrulamada_uygun_esik_yok_yaml_degeri",
+      "confidence_threshold_note": "Doğrulama kümesi küçük (N=95 < 300); güven eşiği tek bir küçük kümeden seçildiği için gürültülüdür, sonuçları kesin kabul etmeyin.",
+      "low_reliability_classes": [],
+      "class_categories": [
+        "saglikli",
+        "hastalik",
+        "hastalik",
+        "hastalik",
+        "hastalik",
+        "hastalik"
+      ],
+      "validation_samples": 95,
+      "data_info": {
+        "split_csv": "veri/islenmis/domates_hastalik/domates_hastalik_grup_tabanli_bolumler_v1.csv",
+        "split_csv_sha256": "bcb3a8ca0a6b838b3c5a6e97ee715335bd8edc647d47a83a907194e903a63935",
+        "bolum_sayilari": {
+          "egitim": 435,
+          "dogrulama": 95,
+          "test": 92
+        },
+        "yakin_komsu_kontrolu": {
+          "yakin_cift_sayisi": 0,
+          "etkilenen_goruntu_sayisi": 0,
+          "bolum_ciftleri": {},
+          "test_goruntusu_etkilenen": 0,
+          "dhash_esigi": 4,
+          "phash_esigi": 8,
+          "embedding_esigi": 0.93,
+          "farkli_sinifli_yakin_cift": 0,
+          "test_goruntu_sayisi": 92,
+          "politika": "error"
+        }
+      },
+      "stage1_source": "bu_egitimde_uretildi",
+      "stage1_model_path": "modeller/domates_hastalik/resnet18_domates_hastalik_v20261104-131719-ilk-model_asama1.pt",
+      "report_directory": "raporlar/domates_hastalik/v20261104-131719-ilk-model",
+      "notes": "Test (92 foto): doğruluk %80.4 (GA %71-87). Sağlıklı/hastalık ayrımı %100 (hastalıklı 76 yaprağın hepsi hastalıklı bulundu), hastalık türü tam sınıf %76. Zayıf sınıflar: gri leke %50 (geç yanıklık ve külleme ile karışıyor), siyah küf %60. Test sınıfları 10-23 foto, sonuç kaba; deneysel sınıf yok (siyah küf sınırda, tam 10). Kısayol riski ORTA (arka plan %41, şans %17): bacterial_spot/health %93 ve black_mold/health %92 arka plandan ayrışıyor (kırmızı kumaş, siyah fon); sağlıklı %100 sonucunun bir kısmı çekim koşulundan gelebilir. Veri: Mendeley Taiwan (Huang & Chang, CC BY 4.0), yalnızca 622 orijinal foto (augmentation kopyaları ve PlantVillage kullanılmadı), 227x227. Eşik %70'te 73 görüntü otomatik geçti (%87.7 doğru), 19 incelemeye gitti. Seçilen epoch doğrulama kaybına göre (doğ. %71.6). Aday kalmalı; aktif yapılmamalı. Eğitim artırması: yalnızca yatay çevirme (dönme ve renk oynatma yok).",
+      "test_accuracy_ci95": [
+        0.7117948361760426,
+        0.872502587907028
+      ],
+      "test_samples": 92
+    },
+    {
+      "plant_id": "domates_hastalik",
+      "model_version": "v20261104-132505-augmentation",
+      "model_path": "modeller/domates_hastalik/resnet18_domates_hastalik_v20261104-132505-augmentation_ince_ayar.pt",
+      "architecture": "resnet18",
+      "class_count": 6,
+      "class_names": [
+        "health",
+        "bacterial_spot",
+        "black_mold",
+        "gray_spot",
+        "late_blight",
+        "powdery_mildew"
+      ],
+      "turkish_class_names": [
+        "Sağlıklı domates yaprağı",
+        "Bakteriyel leke",
+        "Siyah küf",
+        "Gri leke",
+        "Geç yanıklık",
+        "Külleme"
+      ],
+      "image_size": 224,
+      "confidence_threshold": 0.7,
+      "validation_accuracy": 0.7263157894736842,
+      "test_accuracy": 0.8043478260869565,
+      "weighted_f1": 0.793158874549127,
+      "group_based_test_accuracy": 0.8043478260869565,
+      "created_at": "2026-11-04T13:25:05",
+      "config_path": "configs/domates_hastalik.yaml",
+      "status": "aday",
+      "config_hash": "a7ead963e80277f5",
+      "confidence_threshold_source": "dogrulamada_uygun_esik_yok_yaml_degeri",
+      "confidence_threshold_note": "Doğrulama kümesi küçük (N=95 < 300); güven eşiği tek bir küçük kümeden seçildiği için gürültülüdür, sonuçları kesin kabul etmeyin.",
+      "low_reliability_classes": [],
+      "class_categories": [
+        "saglikli",
+        "hastalik",
+        "hastalik",
+        "hastalik",
+        "hastalik",
+        "hastalik"
+      ],
+      "validation_samples": 95,
+      "data_info": {
+        "split_csv": "veri/islenmis/domates_hastalik/domates_hastalik_grup_tabanli_bolumler_v1.csv",
+        "split_csv_sha256": "bcb3a8ca0a6b838b3c5a6e97ee715335bd8edc647d47a83a907194e903a63935",
+        "bolum_sayilari": {
+          "egitim": 435,
+          "dogrulama": 95,
+          "test": 92
+        },
+        "yakin_komsu_kontrolu": {
+          "yakin_cift_sayisi": 0,
+          "etkilenen_goruntu_sayisi": 0,
+          "bolum_ciftleri": {},
+          "test_goruntusu_etkilenen": 0,
+          "dhash_esigi": 4,
+          "phash_esigi": 8,
+          "embedding_esigi": 0.93,
+          "farkli_sinifli_yakin_cift": 0,
+          "test_goruntu_sayisi": 92,
+          "politika": "error"
+        }
+      },
+      "stage1_source": "bu_egitimde_uretildi",
+      "stage1_model_path": "modeller/domates_hastalik/resnet18_domates_hastalik_v20261104-132505-augmentation_asama1.pt",
+      "report_directory": "raporlar/domates_hastalik/v20261104-132505-augmentation",
+      "notes": "Test sonuçları henüz yok: python src/evaluate.py --plant domates_hastalik --version v20261104-132505-augmentation",
+      "test_accuracy_ci95": [
+        0.7117948361760426,
+        0.872502587907028
+      ],
+      "test_samples": 92
+    },
+    {
+      "plant_id": "mango",
+      "model_version": "v20261104-135724-ilk-model",
+      "model_path": "modeller/mango/resnet18_mango_v20261104-135724-ilk-model_ince_ayar.pt",
+      "architecture": "resnet18",
+      "class_count": 8,
+      "class_names": [
+        "healthy",
+        "anthracnose",
+        "bacterial_canker",
+        "cutting_weevil",
+        "die_back",
+        "gall_midge",
+        "powdery_mildew",
+        "sooty_mould"
+      ],
+      "turkish_class_names": [
+        "Sağlıklı mango yaprağı",
+        "Antraknoz",
+        "Bakteriyel kanser",
+        "Yaprak kesici böcek (cutting weevil)",
+        "Sürgün kuruması (die back)",
+        "Gal sineği (gall midge)",
+        "Külleme",
+        "Is küfü"
+      ],
+      "image_size": 224,
+      "confidence_threshold": 0.5,
+      "validation_accuracy": 1.0,
+      "test_accuracy": 0.993322203672788,
+      "weighted_f1": 0.9933427595717045,
+      "group_based_test_accuracy": 0.9941860465116279,
+      "created_at": "2026-11-04T13:57:24",
+      "config_path": "configs/mango.yaml",
+      "status": "aday",
+      "config_hash": "9e26017d98804e28",
+      "confidence_threshold_source": "dogrulama_kumesinden_secildi",
+      "confidence_threshold_note": null,
+      "low_reliability_classes": [],
+      "class_categories": [
+        "saglikli",
+        "hastalik",
+        "hastalik",
+        "zararli",
+        "hastalik",
+        "zararli",
+        "hastalik",
+        "hastalik"
+      ],
+      "validation_samples": 601,
+      "data_info": {
+        "split_csv": "veri/islenmis/mango/mango_grup_tabanli_bolumler_v1.csv",
+        "split_csv_sha256": "defd5502fda55e69631b6ea7aa0ffb5d3879678b6481ac5235727e6355e88d99",
+        "bolum_sayilari": {
+          "egitim": 2800,
+          "dogrulama": 601,
+          "test": 599
+        },
+        "yakin_komsu_kontrolu": {
+          "yakin_cift_sayisi": 0,
+          "etkilenen_goruntu_sayisi": 0,
+          "bolum_ciftleri": {},
+          "test_goruntusu_etkilenen": 0,
+          "dhash_esigi": 4,
+          "phash_esigi": 8,
+          "embedding_esigi": 0.97,
+          "farkli_sinifli_yakin_cift": 2,
+          "test_goruntu_sayisi": 599,
+          "politika": "error"
+        }
+      },
+      "stage1_source": "bu_egitimde_uretildi",
+      "stage1_model_path": "modeller/mango/resnet18_mango_v20261104-135724-ilk-model_asama1.pt",
+      "report_directory": "raporlar/mango/v20261104-135724-ilk-model",
+      "notes": "Test (599 foto): doğruluk %99.3 (GA %98.3-99.7); sağlıklı 75/75. Bu sayı GERÇEK HAYAT DOĞRULUĞU DEĞİL: her sınıf başka günlerde çekilmiş (sağlıklı yalnız 31 Aralık 2021) ve test fotoğraflarının %94'ü eğitimdeki aynı sınıf fotoğraflarıyla aynı saat içinde çekilmiş. GÜN BAZLI DOĞRULAMA (mango_gun_deneyi, modelin hiç görmediği günlerde): toplam %42.8; antraknoz %100 (46/46), die back %98 (110/112), külleme %43 (76/178), is küfü %0.5 (1/209). Yani model yeni bir oturumda iki sınıfta çöküyor. Kısayol riski YÜKSEK (arka plan %71, şans %12.5; kesici böcek diğer sınıflardan arka planla %99-100 ayrışıyor). Kopya yönetimi: aynı yaprak art arda farklı yönde çekilmiş; gruplama gömme >= 0.97 VEYA (dosya adındaki çekim zamanı <= 10 sn VE gömme >= 0.92), 4000 foto -> 2432 grup; kesici böcek yalnız 105 bağımsız grup. Eşik %50 (doğrulamadan). Veri: MangoLeafBD (Mendeley CC BY-NC 3.0, DOI 10.17632/hxsnvwty3r.1). Aday kalmalı; aktif yapılmamalı, üretime alınmaz.",
+      "test_accuracy_ci95": [
+        0.9829568263438409,
+        0.9974002027662936
+      ],
+      "test_samples": 599
+    },
+    {
+      "plant_id": "mango_gun_deneyi",
+      "model_version": "v20261104-142100-gun-deneyi",
+      "model_path": "modeller/mango_gun_deneyi/resnet18_mango_gun_deneyi_v20261104-142100-gun-deneyi_ince_ayar.pt",
+      "architecture": "resnet18",
+      "class_count": 8,
+      "class_names": [
+        "healthy",
+        "anthracnose",
+        "bacterial_canker",
+        "cutting_weevil",
+        "die_back",
+        "gall_midge",
+        "powdery_mildew",
+        "sooty_mould"
+      ],
+      "turkish_class_names": [
+        "Sağlıklı mango yaprağı",
+        "Antraknoz",
+        "Bakteriyel kanser",
+        "Yaprak kesici böcek (cutting weevil)",
+        "Sürgün kuruması (die back)",
+        "Gal sineği (gall midge)",
+        "Külleme",
+        "Is küfü"
+      ],
+      "image_size": 224,
+      "confidence_threshold": 0.5,
+      "validation_accuracy": 1.0,
+      "test_accuracy": 0.42752293577981654,
+      "weighted_f1": 0.3769487470128802,
+      "group_based_test_accuracy": 0.4619718309859155,
+      "created_at": "2026-11-04T14:21:00",
+      "config_path": "deneyler/mango_gun/mango_gun.yaml",
+      "status": "aday",
+      "config_hash": "e840e0e8c8334a3a",
+      "confidence_threshold_source": "dogrulama_kumesinden_secildi",
+      "confidence_threshold_note": null,
+      "low_reliability_classes": [],
+      "class_categories": [
+        "saglikli",
+        "hastalik",
+        "hastalik",
+        "zararli",
+        "hastalik",
+        "zararli",
+        "hastalik",
+        "hastalik"
+      ],
+      "validation_samples": 520,
+      "data_info": {
+        "split_csv": "veri/islenmis/mango_gun_deneyi/mango_gun_deneyi_bolumler.csv",
+        "split_csv_sha256": "ef76796022ef7b8d9b216f9023e5090015d1006813970158521e0c8d0f1d7a90",
+        "bolum_sayilari": {
+          "egitim": 2935,
+          "test": 545,
+          "dogrulama": 520
+        },
+        "yakin_komsu_kontrolu": {
+          "yakin_cift_sayisi": 0,
+          "etkilenen_goruntu_sayisi": 0,
+          "bolum_ciftleri": {},
+          "test_goruntusu_etkilenen": 0,
+          "dhash_esigi": 4,
+          "phash_esigi": 8,
+          "embedding_esigi": 0.97,
+          "farkli_sinifli_yakin_cift": 2,
+          "test_goruntu_sayisi": 545,
+          "politika": "error"
+        }
+      },
+      "stage1_source": "bu_egitimde_uretildi",
+      "stage1_model_path": "modeller/mango_gun_deneyi/resnet18_mango_gun_deneyi_v20261104-142100-gun-deneyi_asama1.pt",
+      "report_directory": "raporlar/mango_gun_deneyi/v20261104-142100-gun-deneyi",
+      "notes": "DENEY, KULLANILMAZ. Mango için gün bazlı doğrulama: çok günlü sınıfların azınlık günleri (antraknoz 8 Ekim, die back 27-28 Ekim, külleme 9 Kasım, is küfü 11-12 Aralık 2021) eğitime/doğrulamaya hiç girmedi, yalnızca teste ayrıldı (545 foto, 4 sınıf). Sonuç: %42.75 (GA %38.7-46.9); sınıf bazlı antraknoz 46/46, die back 110/112, külleme 76/178, is küfü 1/209. Tek günlük sınıflar (sağlıklı, bakteriyel kanser, gal sineği, kesici böcek) testte yok. Sınırlama: başarısızlık hem çekim koşulu kısayolundan hem de azınlık günlerindeki farklı görünümden (hastalık evresi/yaprak) gelebilir; ikisi ayrıştırılamadı. Config: deneyler/mango_gun/mango_gun.yaml.",
+      "test_accuracy_ci95": [
+        0.386637519728668,
+        0.46942295382144206
+      ],
+      "test_samples": 545
+    },
+    {
+      "plant_id": "zeytin",
+      "model_version": "v20261104-150804-ilk-model",
+      "model_path": "modeller/zeytin/resnet18_zeytin_v20261104-150804-ilk-model_ince_ayar.pt",
+      "architecture": "resnet18",
+      "class_count": 3,
+      "class_names": [
+        "healthy",
+        "aculus_olearius",
+        "olive_peacock_spot"
+      ],
+      "turkish_class_names": [
+        "Sağlıklı zeytin yaprağı",
+        "Zeytin akarı (aculus olearius)",
+        "Halkalı yaprak lekesi (peacock spot)"
+      ],
+      "image_size": 224,
+      "confidence_threshold": 0.65,
+      "validation_accuracy": 0.9295499021526419,
+      "test_accuracy": 0.9056974459724951,
+      "weighted_f1": 0.9057095449737325,
+      "group_based_test_accuracy": 0.9034907597535934,
+      "created_at": "2026-11-04T15:08:04",
+      "config_path": "configs/zeytin.yaml",
+      "status": "aday",
+      "config_hash": "258b8c8910462e38",
+      "confidence_threshold_source": "dogrulama_kumesinden_secildi",
+      "confidence_threshold_note": null,
+      "low_reliability_classes": [],
+      "class_categories": [
+        "saglikli",
+        "zararli",
+        "hastalik"
+      ],
+      "validation_samples": 511,
+      "data_info": {
+        "split_csv": "veri/islenmis/zeytin/zeytin_grup_tabanli_bolumler_v1.csv",
+        "split_csv_sha256": "0f626383f747bf4f50c806eee93881c37650146097ab589b097323c1e78d761a",
+        "bolum_sayilari": {
+          "egitim": 2378,
+          "dogrulama": 511,
+          "test": 509
+        },
+        "yakin_komsu_kontrolu": {
+          "yakin_cift_sayisi": 0,
+          "etkilenen_goruntu_sayisi": 0,
+          "bolum_ciftleri": {},
+          "test_goruntusu_etkilenen": 0,
+          "dhash_esigi": 4,
+          "phash_esigi": 8,
+          "embedding_esigi": 0.965,
+          "farkli_sinifli_yakin_cift": 70,
+          "test_goruntu_sayisi": 509,
+          "politika": "error"
+        }
+      },
+      "stage1_source": "bu_egitimde_uretildi",
+      "stage1_model_path": "modeller/zeytin/resnet18_zeytin_v20261104-150804-ilk-model_asama1.pt",
+      "report_directory": "raporlar/zeytin/v20261104-150804-ilk-model",
+      "notes": "Test (509 foto): doğruluk %90.6 (GA %87.7-92.8); sağlıklı %91, zeytin akarı %95, peacock spot %88 (27 yanlış: 15 sağlıklı, 12 akar sanıldı). Kalan sızıntı küçük: eğitimde çok yakın benzeri (>=0.95) olan 83 test fotoğrafında %98.8, diğer 426'sında %89.0 (~1.5 puan şişme). Kaynak/stil etkisi şüphesi: dosya adı kalıbına göre doğruluk sınıfın baskın kaynağında yüksek, azınlık kaynağında düşük (sağlıklı harf+sayı %97 ama IMG_ tarihli %81; peacock IMG_ %92 ama harf+sayı %70, DSC %43; küçük örnek). Gerçek hayat doğruluğu muhtemelen daha düşük. Kısayol riski YÜKSEK (arka plan %64.7, şans %33.3). Veri: Kaggle Olive Leaf Image Dataset (habibulbasher01644; lisans/kaynak doğrulanmadı), 3398 foto; hazır train/test bölmesi sızıntılı (24 birebir aynı dosya) olduğu için kullanılmadı. Eşik %65 (doğrulamadan, en iyi epoch 3). 70 farklı etiketli yakın çift var (etiket gürültüsü olabilir). Demo/prototip amaçlı; aday kalmalı, üretime alınmaz.",
+      "test_accuracy_ci95": [
+        0.8771825194762408,
+        0.9281343658934329
+      ],
+      "test_samples": 509
+    },
+    {
+      "plant_id": "cilek",
+      "model_version": "v20261104-154244-ilk-model",
+      "model_path": "modeller/cilek/resnet18_cilek_v20261104-154244-ilk-model_ince_ayar.pt",
+      "architecture": "resnet18",
+      "class_count": 7,
+      "class_names": [
+        "angular_leafspot",
+        "leaf_spot",
+        "powdery_mildew_leaf",
+        "gray_mold",
+        "anthracnose_fruit_rot",
+        "blossom_blight",
+        "powdery_mildew_fruit"
+      ],
+      "turkish_class_names": [
+        "Köşeli yaprak lekesi (angular leafspot)",
+        "Yaprak lekesi (leaf spot)",
+        "Külleme (yaprak)",
+        "Gri küf (gray mold)",
+        "Antraknoz meyve çürüklüğü",
+        "Çiçek yanıklığı (blossom blight)",
+        "Külleme (meyve)"
+      ],
+      "image_size": 224,
+      "confidence_threshold": 0.5,
+      "validation_accuracy": 0.9385026737967914,
+      "test_accuracy": 0.9596774193548387,
+      "weighted_f1": 0.9595996479552735,
+      "group_based_test_accuracy": 0.9578313253012049,
+      "created_at": "2026-11-04T15:42:44",
+      "config_path": "configs/cilek.yaml",
+      "status": "aday",
+      "config_hash": "fea8eca478982a00",
+      "confidence_threshold_source": "dogrulama_kumesinden_secildi",
+      "confidence_threshold_note": null,
+      "low_reliability_classes": [],
+      "class_categories": [
+        "hastalik",
+        "hastalik",
+        "hastalik",
+        "hastalik",
+        "hastalik",
+        "hastalik",
+        "hastalik"
+      ],
+      "validation_samples": 374,
+      "data_info": {
+        "split_csv": "veri/islenmis/cilek/cilek_grup_tabanli_bolumler_v1.csv",
+        "split_csv_sha256": "48c4bfafb4068379b717288561f3fa987c08e1f971ed5e7ab9cb7b1ed48d7b38",
+        "bolum_sayilari": {
+          "egitim": 1743,
+          "dogrulama": 374,
+          "test": 372
+        },
+        "yakin_komsu_kontrolu": {
+          "yakin_cift_sayisi": 0,
+          "etkilenen_goruntu_sayisi": 0,
+          "bolum_ciftleri": {},
+          "test_goruntusu_etkilenen": 0,
+          "dhash_esigi": 4,
+          "phash_esigi": 8,
+          "embedding_esigi": 0.97,
+          "farkli_sinifli_yakin_cift": 0,
+          "test_goruntu_sayisi": 372,
+          "politika": "error"
+        }
+      },
+      "stage1_source": "bu_egitimde_uretildi",
+      "stage1_model_path": "modeller/cilek/resnet18_cilek_v20261104-154244-ilk-model_asama1.pt",
+      "report_directory": "raporlar/cilek/v20261104-154244-ilk-model",
+      "notes": "Test (372 foto): doğruluk %96.0 (GA %93.5-97.5). Sınıf bazlı: çiçek yanıklığı 31/31, külleme (yaprak) 79/80, köşeli yaprak lekesi 64/65, yaprak lekesi 88/91, gri küf 67/71, külleme (meyve) 17/20, antraknoz meyve çürüklüğü 11/14 (testte 14 foto, sonuç kaba). SAĞLIKLI SINIF YOK: model hiçbir zaman sağlıklı diyemez; sağlıklı yaprak gösterilirse yine bir hastalık seçer. Sınıfların bir kısmı yaprak değil meyve/çiçek hastalığı. Sızıntı kalıntısı küçük: eğitimde yakın benzeri (>=0.92) olan 163 test fotoğrafında %98.7, diğer 209'unda %93.8 (~2 puan şişme). Kaynak etkisi şüphesi: EXIF'i olmayan test fotoğraflarında doğruluk %83 (60 foto), EXIF'li olanlarda %98 (312 foto); gri küf EXIF'siz %67 (9 foto) / EXIF'li %98, yaprak lekesi EXIF'siz %88 / EXIF'li %100. Antraknoz fotoğraflarının %97'sinde EXIF yok. Farklı kaynakların zorluğu ya da kısayol olabilir, ayrıştırılamadı. Kısayol riski YÜKSEK (arka plan %56, şans %14.3), kısmen meşru (çiçek/yaprak/meyve farklı sahne). Veri: Kaggle Strawberry Disease Detection Dataset (Afzaal ve ark., Sensors 2021; segmentasyon verisi, biz fotoğraf başına tek etiket kullandık; lisans doğrulanmadı). Yazarların hazır bölmesinde test fotoğraflarının %6'sının (>=0.97) train'de yakın benzeri var; kullanılmadı. 'Test Disease Severity Level' klasörü test'in kopyası, kullanılmadı. Eşik %50, en iyi epoch ince ayar 1. Demo/prototip amaçlı; aday kalmalı.",
+      "test_accuracy_ci95": [
+        0.9345434623400032,
+        0.97541434967442
+      ],
+      "test_samples": 372
+    },
+    {
+      "plant_id": "cay",
+      "model_version": "v20261104-164748-ilk-model",
+      "model_path": "modeller/cay/resnet18_cay_v20261104-164748-ilk-model_ince_ayar.pt",
+      "architecture": "resnet18",
+      "class_count": 7,
+      "class_names": [
+        "healthy_leaf",
+        "tea_algal_leaf_spot",
+        "brown_blight",
+        "gray_blight",
+        "helopeltis",
+        "red_spider",
+        "green_mirid_bug"
+      ],
+      "turkish_class_names": [
+        "Sağlıklı çay yaprağı",
+        "Alg yaprak lekesi (tea algal leaf spot)",
+        "Kahverengi yanıklık (brown blight)",
+        "Gri yanıklık (gray blight)",
+        "Helopeltis (çay sivrisinek böceği)",
+        "Kırmızı örümcek akarı (red spider)",
+        "Yeşil mirid böceği (green mirid bug)"
+      ],
+      "image_size": 224,
+      "confidence_threshold": 0.7,
+      "validation_accuracy": 0.7838179519595448,
+      "test_accuracy": 0.7876106194690266,
+      "weighted_f1": 0.7868846675543693,
+      "group_based_test_accuracy": 0.7841726618705036,
+      "created_at": "2026-11-04T16:47:48",
+      "config_path": "configs/cay.yaml",
+      "status": "aday",
+      "config_hash": "2bcccf2223b7f1a2",
+      "confidence_threshold_source": "dogrulamada_uygun_esik_yok_yaml_degeri",
+      "confidence_threshold_note": null,
+      "low_reliability_classes": [],
+      "class_categories": [
+        "saglikli",
+        "hastalik",
+        "hastalik",
+        "hastalik",
+        "zararli",
+        "zararli",
+        "zararli"
+      ],
+      "validation_samples": 791,
+      "data_info": {
+        "split_csv": "veri/islenmis/cay/cay_grup_tabanli_bolumler_v1.csv",
+        "split_csv_sha256": "5c0b478ff77d04693ed83c62ab81200a59e96e448beca3f69a9585de98f0597b",
+        "bolum_sayilari": {
+          "egitim": 3694,
+          "dogrulama": 791,
+          "test": 791
+        },
+        "yakin_komsu_kontrolu": {
+          "yakin_cift_sayisi": 0,
+          "etkilenen_goruntu_sayisi": 0,
+          "bolum_ciftleri": {},
+          "test_goruntusu_etkilenen": 0,
+          "dhash_esigi": 4,
+          "phash_esigi": 8,
+          "embedding_esigi": 0.97,
+          "farkli_sinifli_yakin_cift": 40,
+          "test_goruntu_sayisi": 791,
+          "politika": "error"
+        }
+      },
+      "stage1_source": "bu_egitimde_uretildi",
+      "stage1_model_path": "modeller/cay/resnet18_cay_v20261104-164748-ilk-model_asama1.pt",
+      "report_directory": "raporlar/cay/v20261104-164748-ilk-model",
+      "notes": "Test (791 foto): doğruluk %78,8 (GA %75,8-81,5), grup bazlı bölme. Kısayol riski düşük. CLIP + doğrusal sınıflandırıcı %82,7 verdi (ResNet18'den yaklaşık 4 puan iyi). Aynı veride rastgele bölme %86,0 verdi (cay_rastgele): yaklaşık 7 puanlık şişme, yani aynı yaprağın kopyaları testte olunca sonuç olduğundan iyi görünüyor. Veri: teaLeafBD (Data in Brief 2025); lisans CC BY 4.0 (Mendeley, DOI 10.17632/744vznw5k2.4; sayfadan teyit edildi). Beyaz arka planlı fotoğraflar: gerçek tarla görüntüsünde doğruluk bilinmiyor.",
+      "test_accuracy_ci95": [
+        0.7577525919207465,
+        0.8146885082934346
+      ],
+      "test_samples": 791
+    },
+    {
+      "plant_id": "cay_rastgele",
+      "model_version": "v20261104-170859-rastgele",
+      "model_path": "modeller/cay_rastgele/resnet18_cay_rastgele_v20261104-170859-rastgele_ince_ayar.pt",
+      "architecture": "resnet18",
+      "class_count": 7,
+      "class_names": [
+        "healthy_leaf",
+        "tea_algal_leaf_spot",
+        "brown_blight",
+        "gray_blight",
+        "helopeltis",
+        "red_spider",
+        "green_mirid_bug"
+      ],
+      "turkish_class_names": [
+        "Sağlıklı çay yaprağı",
+        "Alg yaprak lekesi (tea algal leaf spot)",
+        "Kahverengi yanıklık (brown blight)",
+        "Gri yanıklık (gray blight)",
+        "Helopeltis (çay sivrisinek böceği)",
+        "Kırmızı örümcek akarı (red spider)",
+        "Yeşil mirid böceği (green mirid bug)"
+      ],
+      "image_size": 224,
+      "confidence_threshold": 0.9,
+      "validation_accuracy": 0.8710493046776233,
+      "test_accuracy": 0.8596713021491783,
+      "weighted_f1": 0.8588946612338364,
+      "group_based_test_accuracy": 0.8596713021491783,
+      "created_at": "2026-11-04T17:08:59",
+      "config_path": "deneyler/cay_rastgele/cay_rastgele.yaml",
+      "status": "aday",
+      "config_hash": "981849fd79588e51",
+      "confidence_threshold_source": "dogrulama_kumesinden_secildi",
+      "confidence_threshold_note": null,
+      "low_reliability_classes": [],
+      "class_categories": [
+        "saglikli",
+        "hastalik",
+        "hastalik",
+        "hastalik",
+        "zararli",
+        "zararli",
+        "zararli"
+      ],
+      "validation_samples": 791,
+      "data_info": {
+        "split_csv": "veri/islenmis/cay_rastgele/cay_rastgele_bolumler.csv",
+        "split_csv_sha256": "3e821f1b5b8b79230b95887faeadabd2ba4172d33f0a54524a135a4ef0a49562",
+        "bolum_sayilari": {
+          "egitim": 3694,
+          "test": 791,
+          "dogrulama": 791
+        },
+        "yakin_komsu_kontrolu": null
+      },
+      "stage1_source": "bu_egitimde_uretildi",
+      "stage1_model_path": "modeller/cay_rastgele/resnet18_cay_rastgele_v20261104-170859-rastgele_asama1.pt",
+      "report_directory": "raporlar/cay_rastgele/v20261104-170859-rastgele",
+      "notes": "DENEY, KULLANILMAZ. Aynı çay verisinde rastgele (gruplamasız) bölme: test %86,0 (GA %83,4-88,2). Grup tabanlı gerçekçi sonuç %78,8; aradaki ~7 puan sızıntı şişmesidir. Yalnızca bu farkı göstermek için saklanıyor; demoda gösterilmez.",
+      "test_accuracy_ci95": [
+        0.8337239008120225,
+        0.8821420025327447
+      ],
+      "test_samples": 791
+    },
+    {
+      "plant_id": "patates",
+      "model_version": "v20261105-142107-ilk-model",
+      "model_path": "modeller/patates/resnet18_patates_v20261105-142107-ilk-model_ince_ayar.pt",
+      "architecture": "resnet18",
+      "class_count": 7,
+      "class_names": [
+        "healthy",
+        "bacteria",
+        "fungi",
+        "phytopthora",
+        "virus",
+        "pest",
+        "nematode"
+      ],
+      "turkish_class_names": [
+        "Sağlıklı patates yaprağı",
+        "Bakteriyel hastalık (bacteria)",
+        "Mantar hastalığı (fungi)",
+        "Phytophthora kaynaklı hastalık (phytophthora)",
+        "Virüs hastalığı (virus)",
+        "Zararlı böcek hasarı (pest)",
+        "Nematod (nematode)"
+      ],
+      "image_size": 224,
+      "confidence_threshold": 0.7,
+      "validation_accuracy": 0.6963123644251626,
+      "test_accuracy": 0.6943231441048034,
+      "weighted_f1": 0.6886642329733251,
+      "group_based_test_accuracy": 0.6894977168949772,
+      "created_at": "2026-11-05T14:21:07",
+      "config_path": "configs/patates.yaml",
+      "status": "aday",
+      "config_hash": "bd2765dab066b5c0",
+      "confidence_threshold_source": "dogrulamada_uygun_esik_yok_yaml_degeri",
+      "confidence_threshold_note": null,
+      "low_reliability_classes": [
+        "nematode"
+      ],
+      "class_categories": [
+        "saglikli",
+        "hastalik",
+        "hastalik",
+        "hastalik",
+        "hastalik",
+        "zararli",
+        "zararli"
+      ],
+      "validation_samples": 461,
+      "data_info": {
+        "split_csv": "veri/islenmis/patates/patates_grup_tabanli_bolumler_v1.csv",
+        "split_csv_sha256": "25f9ef44ba8b54ce22dcc6a0360a945ab5b1dfeaf7f5d5a9897de47395d0d98a",
+        "bolum_sayilari": {
+          "egitim": 2143,
+          "dogrulama": 461,
+          "test": 458
+        },
+        "yakin_komsu_kontrolu": {
+          "yakin_cift_sayisi": 0,
+          "etkilenen_goruntu_sayisi": 0,
+          "bolum_ciftleri": {},
+          "test_goruntusu_etkilenen": 0,
+          "dhash_esigi": 4,
+          "phash_esigi": 8,
+          "embedding_esigi": 0.97,
+          "farkli_sinifli_yakin_cift": 0,
+          "test_goruntu_sayisi": 458,
+          "politika": "error"
+        }
+      },
+      "stage1_source": "bu_egitimde_uretildi",
+      "stage1_model_path": "modeller/patates/resnet18_patates_v20261105-142107-ilk-model_asama1.pt",
+      "report_directory": "raporlar/patates/v20261105-142107-ilk-model",
+      "notes": "Test (458 foto): doğruluk %69,4 (GA %65,1-73,5); doğrulama %69,6, yani fark yok. CLIP ViT-B/32 + doğrusal sınıflandırıcı da aynı bölmelerde %69,4 verdi: model değiştirmek sonucu oynatmıyor, sınır büyük ihtimalle verideki (sınıflar neden kategorisi, tarla koşulları, çok telefon) belirsizlikte. Zayıf sınıflar: phytophthora %38 (18/52 mantar sanılıyor), zararlı %60 (26/91 mantar), virüs %61 (11/79 sağlıklı); bakteri %92. Hastalık sınıfları kendi aralarında karışsa da tür (hastalık/zararlı/sağlıklı) düzeyi doğruluğu: hastalık %88, sağlıklı %77 (yalnız 30 test fotoğrafı), zararlı %64. 428 sorunlu yapraktan 17'si sağlıklı sanıldı (ön eleme için yararlı, ama virüslü yaprakların %14'ü kaçıyor). %70 eşikte otomatik karar %77,9 doğru (68 yanlış otomatik karar): eşik güvenilir değil, test üzerinde ayarlanmadı. Dosya adından kaynak kırılımı: Android %74 (287), iPhone %64 (154), 13 haneli damga %35 (yalnız 17 foto); sınıf-kaynak karışımı olduğu için ayrıştırılamadı. Kısayol riski orta (arka plan %30, şans %14). Nematod yalnız 10 test fotoğrafı: deneysel. Veri: Shabrina ve ark., Mendeley Data, DOI 10.17632/ptz377bwb8.1, CC BY 4.0. Aday kalmalı; tam teşhis için değil, ön eleme için.",
+      "test_accuracy_ci95": [
+        0.6506590123247709,
+        0.7347545147373213
+      ],
+      "test_samples": 458
+    },
+    {
+      "plant_id": "elma",
+      "model_version": "v20261110-152638-ilk-model",
+      "model_path": "modeller/elma/resnet18_elma_v20261110-152638-ilk-model_ince_ayar.pt",
+      "architecture": "resnet18",
+      "class_count": 3,
+      "class_names": [
+        "alternaria",
+        "apple_mosaic",
+        "healthy"
+      ],
+      "turkish_class_names": [
+        "Alternarya yaprak lekesi (alternaria)",
+        "Elma mozaik hastalığı (apple mosaic)",
+        "Sağlıklı elma yaprağı"
+      ],
+      "image_size": 224,
+      "confidence_threshold": 0.5,
+      "validation_accuracy": 0.9692982456140351,
+      "test_accuracy": 0.925,
+      "weighted_f1": 0.9261986385283678,
+      "group_based_test_accuracy": 0.9661016949152542,
+      "created_at": "2026-11-10T15:26:38",
+      "config_path": "configs/elma.yaml",
+      "status": "aday",
+      "config_hash": "833d4ba78882511e",
+      "confidence_threshold_source": "dogrulama_kumesinden_secildi",
+      "confidence_threshold_note": null,
+      "low_reliability_classes": [],
+      "class_categories": [
+        "hastalik",
+        "hastalik",
+        "saglikli"
+      ],
+      "validation_samples": 912,
+      "data_info": {
+        "split_csv": "veri/islenmis/elma/elma_grup_tabanli_bolumler_v1.csv",
+        "split_csv_sha256": "0dbe91f0d540631c178a5e7bb37183ea7df12caa61e2ea7330bd09f03c6259d0",
+        "bolum_sayilari": {
+          "egitim": 4268,
+          "test": 920,
+          "dogrulama": 912
+        },
+        "yakin_komsu_kontrolu": {
+          "yakin_cift_sayisi": 0,
+          "etkilenen_goruntu_sayisi": 0,
+          "bolum_ciftleri": {},
+          "test_goruntusu_etkilenen": 0,
+          "dhash_esigi": 4,
+          "phash_esigi": 8,
+          "embedding_esigi": 0.97,
+          "farkli_sinifli_yakin_cift": 0,
+          "test_goruntu_sayisi": 920,
+          "politika": "error"
+        }
+      },
+      "stage1_source": "bu_egitimde_uretildi",
+      "stage1_model_path": "modeller/elma/resnet18_elma_v20261110-152638-ilk-model_asama1.pt",
+      "report_directory": "raporlar/elma/v20261110-152638-ilk-model",
+      "notes": "Test (920 foto, 59 sahne): doğruluk %92,5 (görüntü bazlı GA %90,6-94,0, ama görüntüler 59 sahneden türediği için fazla dar); sahne bazlı doğruluk %96,6 (57/59 sahne, gerçekçi GA yaklaşık %88,5-99,1). Doğrulama %96,9. Basit renk sayıları %70,8 verdiği için model bunun belirgin üstünde. Sınıflar: mozaik %100 (380/380, 15 sahne), healthy %99 (156/158, 24 sahne), alternaria %82 (315/382, 20 sahne). Hata tek yönlü: 56 alternaria görüntüsü sağlıklı, 11'i mozaik sanıldı; 69 yanlışın hepsi 7 sahnede toplanıyor (5'i alternaria; bir sahnenin 21 görüntüsünün hepsi yanlış). Birkaç yanlış sahneye bakıldı: siyah lekeli yaprak (eğitimde çoğunluk kahverengi/turuncu leke) ve çok küçük belirsiz lekeler sağlıklı sanılıyor; tüm yanlış sahneler incelenmedi. Yanlış tahminlerin ortanca güveni %96,6: güven eşiği (%50, doğrulamadan seçildi) hata yakalamıyor; %50'de otomatik karar %99,7 kapsıyor, doğruluğu %92,7, 67 yanlış otomatik karar. Veri: Yatoo ve Sharma, Mendeley Data, DOI 10.17632/9m2dcb5mmr.3 (Sürüm 3), lisans yazarların özetine göre CC BY 4.0 (teyit edilmeli). Sayfa 7569 görüntü diyor, yayınlanan dosyalarda 6100 var (Healthy eğitimde 423). Yazarlar az fotoğraftan kaydırma/döndürme/aynalama ile türev üretmiş; SIFT+RANSAC ile yaklaşık 320 bağımsız sahne bulundu. Yazarların hazır Train/Test bölmesi SIZDIRIYOR: hazır testin %98,4'ünün eğitimde eşleşen türevi var; kullanılmadı, sahne bazlı yeniden bölündü. Kısayol testi (sahne bazlı bölmede) arka plan %63,5, tüm görüntü %70,8; mozaik/healthy çifti arka planla %87 ayrışıyor (risk orta): mozaik ve healthy başarısının bir kısmı çekim koşulundan gelebilir. Kenar şeridi (artırma izi) sınıflar arası benzer. Başka elma hastalıkları verilmedi: model onları bu 3 sınıftan birine atar; gerçek telefon fotoğrafıyla dış test yapılmadı. Aday kalmalı; küçük ya da alışılmadık lekeli alternarya yaprağını sağlıklı sanabilir. CLIP karşılaştırması (aynı test seti, dondurulmuş CLIP ViT-B/32 + lojistik regresyon): %93,7 (GA %91,9-95,1) ile ResNet18 %92,5; fark küçük, ana model ResNet18 kalır. CLIP düzenlileştirme eşiği (C=100) arama sınırında.",
+      "test_accuracy_ci95": [
+        0.9061562954910022,
+        0.9403091591930043
+      ],
+      "test_samples": 920
+    },
+    {
+      "plant_id": "papaya",
+      "model_version": "v20261112-145933-ilk-model",
+      "model_path": "modeller/papaya/resnet18_papaya_v20261112-145933-ilk-model_ince_ayar.pt",
+      "architecture": "resnet18",
+      "class_count": 8,
+      "class_names": [
+        "anthracnose",
+        "bacterialspot",
+        "curl",
+        "healthy",
+        "mealybug",
+        "mite_disease",
+        "mosaic",
+        "ringspot"
+      ],
+      "turkish_class_names": [
+        "Antraknoz (anthracnose)",
+        "Bakteriyel yaprak lekesi (bacterial spot)",
+        "Yaprak kıvırcıklığı (curl)",
+        "Sağlıklı papaya yaprağı",
+        "Unlu bit zararı (mealybug)",
+        "Akar zararı (mite disease)",
+        "Mozaik hastalığı (mosaic)",
+        "Halkalı leke hastalığı (ringspot)"
+      ],
+      "image_size": 224,
+      "confidence_threshold": 0.7,
+      "validation_accuracy": 0.7542533081285444,
+      "test_accuracy": 0.76,
+      "weighted_f1": 0.7555246939122602,
+      "group_based_test_accuracy": 0.7654867256637168,
+      "created_at": "2026-11-12T14:59:33",
+      "config_path": "configs/papaya.yaml",
+      "status": "aday",
+      "config_hash": "d8aa7ade94b236b5",
+      "confidence_threshold_source": "dogrulamada_uygun_esik_yok_yaml_degeri",
+      "confidence_threshold_note": null,
+      "low_reliability_classes": [
+        "anthracnose",
+        "mealybug"
+      ],
+      "class_categories": [
+        "hastalik",
+        "hastalik",
+        "hastalik",
+        "saglikli",
+        "zararli",
+        "zararli",
+        "hastalik",
+        "hastalik"
+      ],
+      "validation_samples": 529,
+      "data_info": {
+        "split_csv": "veri/islenmis/papaya/papaya_grup_tabanli_bolumler_v1.csv",
+        "split_csv_sha256": "74539976315fde0288e3bc98a4607d728ac28aac5e8eed47adf573451c1e6a54",
+        "bolum_sayilari": {
+          "egitim": 2451,
+          "dogrulama": 529,
+          "test": 525
+        },
+        "yakin_komsu_kontrolu": {
+          "yakin_cift_sayisi": 0,
+          "etkilenen_goruntu_sayisi": 0,
+          "bolum_ciftleri": {},
+          "test_goruntusu_etkilenen": 0,
+          "dhash_esigi": 4,
+          "phash_esigi": 8,
+          "embedding_esigi": 0.97,
+          "farkli_sinifli_yakin_cift": 0,
+          "test_goruntu_sayisi": 525,
+          "politika": "error"
+        }
+      },
+      "stage1_source": "bu_egitimde_uretildi",
+      "stage1_model_path": "modeller/papaya/resnet18_papaya_v20261112-145933-ilk-model_asama1.pt",
+      "report_directory": "raporlar/papaya/v20261112-145933-ilk-model",
+      "notes": "Test (525 foto, 226 sahne): doğruluk %76,0 (görüntü bazlı GA %72,2-79,5, ama görüntüler 226 sahneden türediği için fazla dar); sahne bazlı doğruluk %76,6 (226 sahne, gerçekçi GA yaklaşık %70,6-81,6). Doğrulama %75,4 (en iyi epoch ince ayarın ilkinde), eğitim %99,9: güçlü ezberleme, bağımsız sahne az. Sekiz sınıfta şans %12,5; basit renk sayıları %49,2. Sınıf yakalama: antraknoz %100 (35 foto, yalnız 7 sahne; kesinlik %71, diğer sınıflar da buna atılıyor), bakteriyel leke %87 (16 sahne, kesinlik %58), mozaik %87 (kesinlik %73), curl %83, mite %76, ringspot %73, mealybug %65 (11 sahne), SAĞLIKLI YALNIZ %50 (88 foto, 32 sahne; 16 sahnenin hepsi yanlış): sağlıklı yapraklar mozaik (15), bakteriyel leke (12), curl (7), mite (6), mealybug (4) sanıldı = yanlış alarm. Ters yönde hata az: 437 hasta fotoğrafın 17'si (%3,9) sağlıklı sanıldı (mealybug 9, ringspot 6, mozaik 2). Kategori özeti: hastalık tam sınıf %84, tür %95; zararlı %73/%75; sağlıklı %50. 226 sahnenin 50'si (%22) tamamen yanlış; hata az sayıda sahnede toplanmıyor, geneli kapsıyor. Güven bu veride bilgi taşıyor: doğru tahminlerin ortanca güveni %98, yanlışların %67; %70 eşikte otomatik karar %66,5, doğruluğu %86,5 (47 yanlış otomatik karar). Doğrulamada hedef doğruluğa ulaşan eşik bulunamadığı için eşik yaml değerinde (%70) kaldı, test üzerinde ayarlanmadı. Veri: Banna, Hossain ve Mojumdar, Mendeley Data, DOI 10.17632/3kwgxg4stb.1 (Aşulia, Bangladeş), lisans sayfada CC BY 4.0. Sayfa '3626 ham ve 18130 artırılmış' diyor ama indirilen ham paketin 2038 dosyası adından artırma ürünü (_increased_, _decreased_, _rotated_), ve 'Anthracnose_increased_#' adı her sınıf klasöründe geçiyor; türevlerin %89,9'u SIFT ile bir orijinale bağlandı. Birebir aynı dosya farklı sınıf klasörlerinde 50 grupta duruyor (etiket gürültüsü): 121 görüntü çıkarıldı, 3505 kaldı. Hash+gömme+SIFT(eşik 20) ile 977 grup; zaman kuralı kapalı (art arda çekilen farklı yapraklar zincirleme birleşiyordu, healthy'de 164'lük dev grup). Bölümler arası SIFT eşik üstü çift 0, ama eşiğin %60'ı ile eşik arasında 319 çift kaldı: örneklenen çiftlerin çoğu farklı yapraklar, birkaçı aynı bitkinin farklı pozu olabilir; eşik 16 ve altında dev grup oluştuğu için düşürülmedi (kalıntı sızıntı riski küçük ama var). Fotoğraflar beyaz arka planlı izole yapraklar (arka plan kısayolu %20,2, şans %12,5, risk düşük); gerçek saha/telefon fotoğrafında doğruluk bilinmiyor. Dosya biçimi sınıfa bağlı (antraknoz tamamı png). Antraknoz ve mealybug deneysel sınıf (low_reliability). CLIP karşılaştırması (aynı test seti, dondurulmuş CLIP ViT-B/32 + lojistik regresyon): %74,9 ile ResNet18 %76,0; fark küçük, ana model ResNet18 kalır. CLIP düzenlileştirme eşiği (C=100) arama sınırında. Aday kalmalı; sağlıklı yaprakları hasta, bazı mealybug/ringspot'u sağlıklı sanabilir, hastalık türünü sık karıştırır; üretime alınmaz.",
+      "test_accuracy_ci95": [
+        0.7216619874139462,
+        0.7945606395503472
+      ],
+      "test_samples": 525
+    }
+  ]
+}

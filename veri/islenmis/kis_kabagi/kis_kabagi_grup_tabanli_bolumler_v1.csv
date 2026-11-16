@@ -1,0 +1,998 @@
+﻿dosya_yolu,sinif,turkce_sinif,sinif_indeksi,benzerlik_grubu,eski_veri_bolumu,yeni_veri_bolumu
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (1).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0000,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (13).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0004,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (15).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0006,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (21).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0013,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (22).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0014,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (34).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0026,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (35).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0027,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (39).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0031,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (44).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0037,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (48).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0041,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (59).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0052,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (64).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0058,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (82).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0076,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (102).JPG,k,Potasyum eksikliği,1,grup_0083,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (119).JPG,k,Potasyum eksikliği,1,grup_0100,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (122).JPG,k,Potasyum eksikliği,1,grup_0104,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (124).JPG,k,Potasyum eksikliği,1,grup_0106,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (135).JPG,k,Potasyum eksikliği,1,grup_0118,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (142).JPG,k,Potasyum eksikliği,1,grup_0126,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (147).JPG,k,Potasyum eksikliği,1,grup_0131,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (149).JPG,k,Potasyum eksikliği,1,grup_0133,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (163).JPG,k,Potasyum eksikliği,1,grup_0149,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (170).JPG,k,Potasyum eksikliği,1,grup_0157,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (185).JPG,k,Potasyum eksikliği,1,grup_0172,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (199).JPG,k,Potasyum eksikliği,1,grup_0187,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (206).JPG,k,Potasyum eksikliği,1,grup_0195,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (210).JPG,k,Potasyum eksikliği,1,grup_0200,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (222).JPG,k,Potasyum eksikliği,1,grup_0212,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (225).JPG,k,Potasyum eksikliği,1,grup_0215,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (234).JPG,k,Potasyum eksikliği,1,grup_0225,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (235).JPG,k,Potasyum eksikliği,1,grup_0226,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (239).JPG,k,Potasyum eksikliği,1,grup_0230,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (241).JPG,k,Potasyum eksikliği,1,grup_0233,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (251).JPG,k,Potasyum eksikliği,1,grup_0244,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (253).JPG,k,Potasyum eksikliği,1,grup_0246,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (264).JPG,k,Potasyum eksikliği,1,grup_0258,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (267).JPG,k,Potasyum eksikliği,1,grup_0261,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (268).JPG,k,Potasyum eksikliği,1,grup_0262,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (270).JPG,k,Potasyum eksikliği,1,grup_0265,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (271).JPG,k,Potasyum eksikliği,1,grup_0266,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (273).JPG,k,Potasyum eksikliği,1,grup_0268,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (281).JPG,k,Potasyum eksikliği,1,grup_0277,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (282).JPG,k,Potasyum eksikliği,1,grup_0278,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (284).JPG,k,Potasyum eksikliği,1,grup_0280,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (31).JPG,k,Potasyum eksikliği,1,grup_0293,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (37).JPG,k,Potasyum eksikliği,1,grup_0298,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (39).JPG,k,Potasyum eksikliği,1,grup_0300,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (43).JPG,k,Potasyum eksikliği,1,grup_0305,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (45).JPG,k,Potasyum eksikliği,1,grup_0307,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (58).JPG,k,Potasyum eksikliği,1,grup_0321,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (66).JPG,k,Potasyum eksikliği,1,grup_0329,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (70).JPG,k,Potasyum eksikliği,1,grup_0334,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (71).JPG,k,Potasyum eksikliği,1,grup_0335,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (77).JPG,k,Potasyum eksikliği,1,grup_0341,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (85).JPG,k,Potasyum eksikliği,1,grup_0350,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (91).JPG,k,Potasyum eksikliği,1,grup_0357,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (93).JPG,k,Potasyum eksikliği,1,grup_0359,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (1).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0366,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (11).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0368,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (16).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0373,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (22).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0380,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (32).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0391,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (39).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0398,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (4).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0399,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (50).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0411,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (13).JPG,n,Azot eksikliği,3,grup_0423,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (16).JPG,n,Azot eksikliği,3,grup_0426,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (27).JPG,n,Azot eksikliği,3,grup_0438,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (34).JPG,n,Azot eksikliği,3,grup_0446,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (38).JPG,n,Azot eksikliği,3,grup_0450,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (45).JPG,n,Azot eksikliği,3,grup_0458,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (49).JPG,n,Azot eksikliği,3,grup_0462,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (6).JPG,n,Azot eksikliği,3,grup_0474,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (9).JPG,n,Azot eksikliği,3,grup_0479,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (1).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0480,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (10).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0481,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (101).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0483,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (116).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0499,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (119).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0502,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (123).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0507,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (130).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0515,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (15).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0536,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (151).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0538,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (175).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0564,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (178).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0567,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (181).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0571,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (185).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0575,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (2).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0591,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (207).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0600,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (22).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0614,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (225).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0620,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (23).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0625,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (234).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0630,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (238).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0634,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (239).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0635,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (242).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0639,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (250).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0648,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (254).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0652,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (264).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0663,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (273).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0673,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (279).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0679,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (283).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0684,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (285).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0686,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (286).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0687,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (310).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0715,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (316).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0721,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (32).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0725,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (330).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0737,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (334).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0741,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (337).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0744,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (338).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0745,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (34).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0747,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (341).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0749,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (343).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0751,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (347).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0755,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (351).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0760,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (352).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0761,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (356).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0765,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (357).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0766,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (37).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0780,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (373).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0784,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (378).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0789,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (38).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0791,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (380).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0792,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (382).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0794,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (44).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0805,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (54).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0816,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (65).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0828,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (71).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0835,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (83).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0848,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (84).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0849,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (92).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0858,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_Mg/ash_gourd__N_Mg (1).JPG,n_mg,Azot ve magnezyum eksikliği,5,grup_0866,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_Mg/ash_gourd__N_Mg (17).JPG,n_mg,Azot ve magnezyum eksikliği,5,grup_0874,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_Mg/ash_gourd__N_Mg (29).JPG,n_mg,Azot ve magnezyum eksikliği,5,grup_0887,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_Mg/ash_gourd__N_Mg (31).JPG,n_mg,Azot ve magnezyum eksikliği,5,grup_0890,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_Mg/ash_gourd__N_Mg (34).JPG,n_mg,Azot ve magnezyum eksikliği,5,grup_0893,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__N_Mg/ash_gourd__N_Mg (38).JPG,n_mg,Azot ve magnezyum eksikliği,5,grup_0897,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (27).JPG,pm,Külleme hastalığı,6,grup_0926,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (31).JPG,pm,Külleme hastalığı,6,grup_0931,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (35).JPG,pm,Külleme hastalığı,6,grup_0935,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (38).JPG,pm,Külleme hastalığı,6,grup_0938,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (39).JPG,pm,Külleme hastalığı,6,grup_0939,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (46).JPG,pm,Külleme hastalığı,6,grup_0947,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (56).JPG,pm,Külleme hastalığı,6,grup_0957,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (65).JPG,pm,Külleme hastalığı,6,grup_0967,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (66).JPG,pm,Külleme hastalığı,6,grup_0968,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (7).JPG,pm,Külleme hastalığı,6,grup_0972,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (70).JPG,pm,Külleme hastalığı,6,grup_0973,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (72).JPG,pm,Külleme hastalığı,6,grup_0975,kaynakta_bolum_yok,dogrulama
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (10).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0001,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (11).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0002,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (12).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0003,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (14).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0005,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (16).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0007,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (17).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0008,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (18).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0009,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (20).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0012,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (23).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0015,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (24).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0016,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (26).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0018,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (27).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0019,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (28).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0020,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (3).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0022,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (30).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0023,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (31).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0023,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (32).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0024,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (33).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0025,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (36).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0028,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (37).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0029,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (38).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0030,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (4).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0032,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (40).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0033,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (43).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0036,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (45).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0038,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (46).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0039,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (47).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0040,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (49).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0042,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (5).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0043,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (50).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0044,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (52).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0046,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (53).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0047,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (54).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0048,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (55).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0049,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (56).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0049,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (57).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0050,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (6).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0053,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (60).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0054,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (61).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0055,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (62).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0056,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (63).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0057,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (65).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0059,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (66).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0054,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (68).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0061,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (69).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0062,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (7).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0063,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (70).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0064,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (71).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0065,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (72).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0066,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (74).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0068,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (75).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0009,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (76).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0069,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (78).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0071,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (79).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0072,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (8).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0073,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (81).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0075,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (83).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0077,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (9).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0078,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (10).JPG,k,Potasyum eksikliği,1,grup_0080,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (100).JPG,k,Potasyum eksikliği,1,grup_0081,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (101).JPG,k,Potasyum eksikliği,1,grup_0082,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (103).JPG,k,Potasyum eksikliği,1,grup_0084,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (104).JPG,k,Potasyum eksikliği,1,grup_0085,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (105).JPG,k,Potasyum eksikliği,1,grup_0086,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (106).JPG,k,Potasyum eksikliği,1,grup_0087,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (107).JPG,k,Potasyum eksikliği,1,grup_0088,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (109).JPG,k,Potasyum eksikliği,1,grup_0090,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (110).JPG,k,Potasyum eksikliği,1,grup_0092,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (111).JPG,k,Potasyum eksikliği,1,grup_0093,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (113).JPG,k,Potasyum eksikliği,1,grup_0095,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (114).JPG,k,Potasyum eksikliği,1,grup_0096,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (115).JPG,k,Potasyum eksikliği,1,grup_0097,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (116).JPG,k,Potasyum eksikliği,1,grup_0097,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (12).JPG,k,Potasyum eksikliği,1,grup_0101,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (121).JPG,k,Potasyum eksikliği,1,grup_0103,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (125).JPG,k,Potasyum eksikliği,1,grup_0107,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (128).JPG,k,Potasyum eksikliği,1,grup_0110,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (13).JPG,k,Potasyum eksikliği,1,grup_0112,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (130).JPG,k,Potasyum eksikliği,1,grup_0113,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (131).JPG,k,Potasyum eksikliği,1,grup_0114,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (132).JPG,k,Potasyum eksikliği,1,grup_0115,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (133).JPG,k,Potasyum eksikliği,1,grup_0116,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (134).JPG,k,Potasyum eksikliği,1,grup_0117,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (136).JPG,k,Potasyum eksikliği,1,grup_0119,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (137).JPG,k,Potasyum eksikliği,1,grup_0120,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (138).JPG,k,Potasyum eksikliği,1,grup_0121,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (139).JPG,k,Potasyum eksikliği,1,grup_0122,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (14).JPG,k,Potasyum eksikliği,1,grup_0123,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (140).JPG,k,Potasyum eksikliği,1,grup_0124,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (141).JPG,k,Potasyum eksikliği,1,grup_0125,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (143).JPG,k,Potasyum eksikliği,1,grup_0127,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (144).JPG,k,Potasyum eksikliği,1,grup_0128,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (145).JPG,k,Potasyum eksikliği,1,grup_0129,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (146).JPG,k,Potasyum eksikliği,1,grup_0130,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (148).JPG,k,Potasyum eksikliği,1,grup_0132,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (15).JPG,k,Potasyum eksikliği,1,grup_0134,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (150).JPG,k,Potasyum eksikliği,1,grup_0135,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (151).JPG,k,Potasyum eksikliği,1,grup_0136,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (152).JPG,k,Potasyum eksikliği,1,grup_0137,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (153).JPG,k,Potasyum eksikliği,1,grup_0138,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (154).JPG,k,Potasyum eksikliği,1,grup_0139,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (155).JPG,k,Potasyum eksikliği,1,grup_0140,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (156).JPG,k,Potasyum eksikliği,1,grup_0141,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (157).JPG,k,Potasyum eksikliği,1,grup_0142,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (158).JPG,k,Potasyum eksikliği,1,grup_0143,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (160).JPG,k,Potasyum eksikliği,1,grup_0146,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (161).JPG,k,Potasyum eksikliği,1,grup_0147,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (162).JPG,k,Potasyum eksikliği,1,grup_0148,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (164).JPG,k,Potasyum eksikliği,1,grup_0150,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (165).JPG,k,Potasyum eksikliği,1,grup_0151,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (166).JPG,k,Potasyum eksikliği,1,grup_0152,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (167).JPG,k,Potasyum eksikliği,1,grup_0153,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (169).JPG,k,Potasyum eksikliği,1,grup_0155,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (17).JPG,k,Potasyum eksikliği,1,grup_0156,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (171).JPG,k,Potasyum eksikliği,1,grup_0158,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (172).JPG,k,Potasyum eksikliği,1,grup_0159,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (173).JPG,k,Potasyum eksikliği,1,grup_0160,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (175).JPG,k,Potasyum eksikliği,1,grup_0159,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (176).JPG,k,Potasyum eksikliği,1,grup_0162,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (178).JPG,k,Potasyum eksikliği,1,grup_0164,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (179).JPG,k,Potasyum eksikliği,1,grup_0165,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (18).JPG,k,Potasyum eksikliği,1,grup_0166,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (180).JPG,k,Potasyum eksikliği,1,grup_0167,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (181).JPG,k,Potasyum eksikliği,1,grup_0168,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (182).JPG,k,Potasyum eksikliği,1,grup_0169,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (183).JPG,k,Potasyum eksikliği,1,grup_0170,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (187).JPG,k,Potasyum eksikliği,1,grup_0174,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (188).JPG,k,Potasyum eksikliği,1,grup_0175,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (189).JPG,k,Potasyum eksikliği,1,grup_0176,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (190).JPG,k,Potasyum eksikliği,1,grup_0178,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (191).JPG,k,Potasyum eksikliği,1,grup_0179,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (192).JPG,k,Potasyum eksikliği,1,grup_0180,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (193).JPG,k,Potasyum eksikliği,1,grup_0181,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (194).JPG,k,Potasyum eksikliği,1,grup_0182,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (195).JPG,k,Potasyum eksikliği,1,grup_0183,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (196).JPG,k,Potasyum eksikliği,1,grup_0184,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (197).JPG,k,Potasyum eksikliği,1,grup_0185,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (198).JPG,k,Potasyum eksikliği,1,grup_0186,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (2).JPG,k,Potasyum eksikliği,1,grup_0188,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (20).JPG,k,Potasyum eksikliği,1,grup_0189,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (200).JPG,k,Potasyum eksikliği,1,grup_0190,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (201).JPG,k,Potasyum eksikliği,1,grup_0191,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (202).JPG,k,Potasyum eksikliği,1,grup_0192,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (203).JPG,k,Potasyum eksikliği,1,grup_0097,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (204).JPG,k,Potasyum eksikliği,1,grup_0193,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (205).JPG,k,Potasyum eksikliği,1,grup_0194,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (207).JPG,k,Potasyum eksikliği,1,grup_0196,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (208).JPG,k,Potasyum eksikliği,1,grup_0197,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (209).JPG,k,Potasyum eksikliği,1,grup_0198,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (21).JPG,k,Potasyum eksikliği,1,grup_0199,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (211).JPG,k,Potasyum eksikliği,1,grup_0201,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (212).JPG,k,Potasyum eksikliği,1,grup_0202,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (213).JPG,k,Potasyum eksikliği,1,grup_0203,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (214).JPG,k,Potasyum eksikliği,1,grup_0204,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (216).JPG,k,Potasyum eksikliği,1,grup_0206,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (217).JPG,k,Potasyum eksikliği,1,grup_0207,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (218).JPG,k,Potasyum eksikliği,1,grup_0202,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (219).JPG,k,Potasyum eksikliği,1,grup_0208,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (22).JPG,k,Potasyum eksikliği,1,grup_0209,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (220).JPG,k,Potasyum eksikliği,1,grup_0210,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (221).JPG,k,Potasyum eksikliği,1,grup_0211,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (223).JPG,k,Potasyum eksikliği,1,grup_0213,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (224).JPG,k,Potasyum eksikliği,1,grup_0214,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (227).JPG,k,Potasyum eksikliği,1,grup_0217,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (229).JPG,k,Potasyum eksikliği,1,grup_0219,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (23).JPG,k,Potasyum eksikliği,1,grup_0220,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (230).JPG,k,Potasyum eksikliği,1,grup_0221,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (231).JPG,k,Potasyum eksikliği,1,grup_0222,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (232).JPG,k,Potasyum eksikliği,1,grup_0223,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (233).JPG,k,Potasyum eksikliği,1,grup_0224,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (236).JPG,k,Potasyum eksikliği,1,grup_0227,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (24).JPG,k,Potasyum eksikliği,1,grup_0231,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (240).JPG,k,Potasyum eksikliği,1,grup_0232,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (242).JPG,k,Potasyum eksikliği,1,grup_0234,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (243).JPG,k,Potasyum eksikliği,1,grup_0235,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (244).JPG,k,Potasyum eksikliği,1,grup_0236,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (245).JPG,k,Potasyum eksikliği,1,grup_0237,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (246).JPG,k,Potasyum eksikliği,1,grup_0238,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (247).JPG,k,Potasyum eksikliği,1,grup_0239,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (248).JPG,k,Potasyum eksikliği,1,grup_0240,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (249).JPG,k,Potasyum eksikliği,1,grup_0241,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (25).JPG,k,Potasyum eksikliği,1,grup_0242,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (250).JPG,k,Potasyum eksikliği,1,grup_0243,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (252).JPG,k,Potasyum eksikliği,1,grup_0245,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (254).JPG,k,Potasyum eksikliği,1,grup_0247,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (257).JPG,k,Potasyum eksikliği,1,grup_0250,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (26).JPG,k,Potasyum eksikliği,1,grup_0253,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (260).JPG,k,Potasyum eksikliği,1,grup_0254,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (261).JPG,k,Potasyum eksikliği,1,grup_0255,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (262).JPG,k,Potasyum eksikliği,1,grup_0256,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (263).JPG,k,Potasyum eksikliği,1,grup_0257,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (265).JPG,k,Potasyum eksikliği,1,grup_0259,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (266).JPG,k,Potasyum eksikliği,1,grup_0260,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (269).JPG,k,Potasyum eksikliği,1,grup_0263,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (27).JPG,k,Potasyum eksikliği,1,grup_0264,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (272).JPG,k,Potasyum eksikliği,1,grup_0267,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (274).JPG,k,Potasyum eksikliği,1,grup_0269,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (275).JPG,k,Potasyum eksikliği,1,grup_0270,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (277).JPG,k,Potasyum eksikliği,1,grup_0272,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (278).JPG,k,Potasyum eksikliği,1,grup_0273,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (279).JPG,k,Potasyum eksikliği,1,grup_0274,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (28).JPG,k,Potasyum eksikliği,1,grup_0275,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (280).JPG,k,Potasyum eksikliği,1,grup_0276,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (283).JPG,k,Potasyum eksikliği,1,grup_0279,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (285).JPG,k,Potasyum eksikliği,1,grup_0281,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (286).JPG,k,Potasyum eksikliği,1,grup_0282,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (287).JPG,k,Potasyum eksikliği,1,grup_0283,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (288).JPG,k,Potasyum eksikliği,1,grup_0284,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (289).JPG,k,Potasyum eksikliği,1,grup_0285,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (290).JPG,k,Potasyum eksikliği,1,grup_0287,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (291).JPG,k,Potasyum eksikliği,1,grup_0288,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (292).JPG,k,Potasyum eksikliği,1,grup_0289,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (293).JPG,k,Potasyum eksikliği,1,grup_0290,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (3).JPG,k,Potasyum eksikliği,1,grup_0291,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (30).JPG,k,Potasyum eksikliği,1,grup_0292,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (32).JPG,k,Potasyum eksikliği,1,grup_0294,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (34).JPG,k,Potasyum eksikliği,1,grup_0292,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (35).JPG,k,Potasyum eksikliği,1,grup_0296,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (36).JPG,k,Potasyum eksikliği,1,grup_0297,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (38).JPG,k,Potasyum eksikliği,1,grup_0299,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (41).JPG,k,Potasyum eksikliği,1,grup_0303,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (42).JPG,k,Potasyum eksikliği,1,grup_0304,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (44).JPG,k,Potasyum eksikliği,1,grup_0306,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (46).JPG,k,Potasyum eksikliği,1,grup_0308,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (47).JPG,k,Potasyum eksikliği,1,grup_0309,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (48).JPG,k,Potasyum eksikliği,1,grup_0310,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (5).JPG,k,Potasyum eksikliği,1,grup_0312,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (50).JPG,k,Potasyum eksikliği,1,grup_0313,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (51).JPG,k,Potasyum eksikliği,1,grup_0314,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (53).JPG,k,Potasyum eksikliği,1,grup_0316,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (54).JPG,k,Potasyum eksikliği,1,grup_0317,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (55).JPG,k,Potasyum eksikliği,1,grup_0318,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (57).JPG,k,Potasyum eksikliği,1,grup_0320,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (59).JPG,k,Potasyum eksikliği,1,grup_0322,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (6).JPG,k,Potasyum eksikliği,1,grup_0323,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (60).JPG,k,Potasyum eksikliği,1,grup_0324,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (61).JPG,k,Potasyum eksikliği,1,grup_0325,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (62).JPG,k,Potasyum eksikliği,1,grup_0318,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (63).JPG,k,Potasyum eksikliği,1,grup_0326,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (65).JPG,k,Potasyum eksikliği,1,grup_0328,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (67).JPG,k,Potasyum eksikliği,1,grup_0330,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (68).JPG,k,Potasyum eksikliği,1,grup_0331,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (69).JPG,k,Potasyum eksikliği,1,grup_0332,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (7).JPG,k,Potasyum eksikliği,1,grup_0333,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (72).JPG,k,Potasyum eksikliği,1,grup_0336,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (73).JPG,k,Potasyum eksikliği,1,grup_0337,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (74).JPG,k,Potasyum eksikliği,1,grup_0338,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (75).JPG,k,Potasyum eksikliği,1,grup_0339,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (76).JPG,k,Potasyum eksikliği,1,grup_0340,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (79).JPG,k,Potasyum eksikliği,1,grup_0343,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (8).JPG,k,Potasyum eksikliği,1,grup_0344,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (82).JPG,k,Potasyum eksikliği,1,grup_0347,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (83).JPG,k,Potasyum eksikliği,1,grup_0348,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (84).JPG,k,Potasyum eksikliği,1,grup_0349,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (86).JPG,k,Potasyum eksikliği,1,grup_0351,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (88).JPG,k,Potasyum eksikliği,1,grup_0353,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (89).JPG,k,Potasyum eksikliği,1,grup_0354,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (9).JPG,k,Potasyum eksikliği,1,grup_0355,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (92).JPG,k,Potasyum eksikliği,1,grup_0358,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (94).JPG,k,Potasyum eksikliği,1,grup_0360,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (96).JPG,k,Potasyum eksikliği,1,grup_0362,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (97).JPG,k,Potasyum eksikliği,1,grup_0363,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (98).JPG,k,Potasyum eksikliği,1,grup_0364,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (12).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0369,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (13).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0370,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (14).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0371,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (15).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0372,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (17).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0374,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (18).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0375,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (2).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0377,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (20).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0378,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (21).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0379,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (23).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0381,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (24).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0382,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (25).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0383,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (26).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0384,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (27).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0385,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (28).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0386,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (29).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0387,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (30).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0389,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (34).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0393,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (35).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0394,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (36).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0395,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (37).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0396,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (38).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0397,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (40).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0400,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (41).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0401,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (43).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0403,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (44).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0404,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (45).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0405,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (46).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0406,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (47).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0407,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (48).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0408,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (49).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0409,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (52).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0413,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (53).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0414,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (6).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0415,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (7).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0416,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (8).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0417,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (9).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0418,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (12).JPG,n,Azot eksikliği,3,grup_0422,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (15).JPG,n,Azot eksikliği,3,grup_0425,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (18).JPG,n,Azot eksikliği,3,grup_0428,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (19).JPG,n,Azot eksikliği,3,grup_0429,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (2).JPG,n,Azot eksikliği,3,grup_0430,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (20).JPG,n,Azot eksikliği,3,grup_0431,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (22).JPG,n,Azot eksikliği,3,grup_0433,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (23).JPG,n,Azot eksikliği,3,grup_0434,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (24).JPG,n,Azot eksikliği,3,grup_0435,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (25).JPG,n,Azot eksikliği,3,grup_0436,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (26).JPG,n,Azot eksikliği,3,grup_0437,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (28).JPG,n,Azot eksikliği,3,grup_0439,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (29).JPG,n,Azot eksikliği,3,grup_0440,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (3).JPG,n,Azot eksikliği,3,grup_0441,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (30).JPG,n,Azot eksikliği,3,grup_0442,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (31).JPG,n,Azot eksikliği,3,grup_0443,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (32).JPG,n,Azot eksikliği,3,grup_0444,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (35).JPG,n,Azot eksikliği,3,grup_0447,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (36).JPG,n,Azot eksikliği,3,grup_0448,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (37).JPG,n,Azot eksikliği,3,grup_0449,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (39).JPG,n,Azot eksikliği,3,grup_0451,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (4).JPG,n,Azot eksikliği,3,grup_0452,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (40).JPG,n,Azot eksikliği,3,grup_0453,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (41).JPG,n,Azot eksikliği,3,grup_0454,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (42).JPG,n,Azot eksikliği,3,grup_0455,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (43).JPG,n,Azot eksikliği,3,grup_0456,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (44).JPG,n,Azot eksikliği,3,grup_0457,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (46).JPG,n,Azot eksikliği,3,grup_0459,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (47).JPG,n,Azot eksikliği,3,grup_0460,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (48).JPG,n,Azot eksikliği,3,grup_0461,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (5).JPG,n,Azot eksikliği,3,grup_0463,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (50).JPG,n,Azot eksikliği,3,grup_0464,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (51).JPG,n,Azot eksikliği,3,grup_0465,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (52).JPG,n,Azot eksikliği,3,grup_0466,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (53).JPG,n,Azot eksikliği,3,grup_0467,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (55).JPG,n,Azot eksikliği,3,grup_0469,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (56).JPG,n,Azot eksikliği,3,grup_0470,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (57).JPG,n,Azot eksikliği,3,grup_0471,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (58).JPG,n,Azot eksikliği,3,grup_0472,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (59).JPG,n,Azot eksikliği,3,grup_0473,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (60).JPG,n,Azot eksikliği,3,grup_0475,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (61).JPG,n,Azot eksikliği,3,grup_0476,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (7).JPG,n,Azot eksikliği,3,grup_0477,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (100).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0482,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (103).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0485,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (104).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0486,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (105).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0487,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (106).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0488,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (107).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0489,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (108).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0490,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (11).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0492,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (110).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0493,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (113).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0496,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (114).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0497,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (115).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0498,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (117).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0500,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (118).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0501,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (12).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0503,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (120).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0504,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (121).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0505,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (122).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0506,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (124).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0508,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (126).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0510,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (127).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0511,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (128).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0512,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (13).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0514,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (131).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0516,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (132).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0517,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (135).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0520,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (136).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0521,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (137).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0522,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (139).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0524,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (14).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0525,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (140).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0526,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (141).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0527,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (142).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0528,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (143).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0529,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (144).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0530,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (146).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0532,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (147).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0533,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (150).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0537,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (152).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0539,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (153).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0540,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (155).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0542,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (156).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0543,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (157).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0544,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (158).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0545,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (159).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0546,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (160).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0548,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (162).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0550,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (163).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0551,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (164).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0552,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (165).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0553,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (166).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0554,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (167).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0555,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (168).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0556,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (169).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0557,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (17).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0558,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (171).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0560,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (172).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0561,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (173).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0562,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (174).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0563,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (176).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0565,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (177).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0566,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (179).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0568,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (18).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0569,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (180).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0570,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (182).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0572,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (183).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0573,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (184).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0574,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (186).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0576,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (188).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0578,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (189).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0579,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (19).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0580,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (191).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0582,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (192).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0583,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (194).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0585,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (195).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0586,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (196).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0587,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (197).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0588,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (198).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0589,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (199).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0590,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (20).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0592,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (200).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0593,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (201).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0594,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (203).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0596,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (204).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0597,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (205).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0598,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (206).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0599,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (208).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0601,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (209).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0602,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (210).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0604,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (211).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0605,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (212).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0606,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (214).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0608,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (215).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0609,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (216).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0610,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (217).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0611,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (218).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0612,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (219).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0613,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (220).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0615,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (221).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0616,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (222).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0617,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (223).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0618,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (227).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0622,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (228).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0623,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (229).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0624,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (230).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0626,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (231).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0627,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (232).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0628,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (233).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0629,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (235).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0631,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (236).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0632,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (240).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0637,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (241).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0638,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (243).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0640,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (244).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0641,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (245).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0642,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (246).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0643,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (247).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0644,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (248).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0645,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (249).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0646,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (251).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0649,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (252).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0650,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (253).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0651,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (255).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0653,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (256).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0654,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (257).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0655,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (258).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0656,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (259).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0657,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (26).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0658,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (260).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0659,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (261).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0660,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (262).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0661,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (263).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0662,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (265).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0664,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (266).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0665,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (267).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0666,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (27).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0669,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (270).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0670,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (271).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0671,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (272).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0672,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (274).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0674,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (277).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0677,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (278).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0678,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (28).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0680,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (280).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0681,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (281).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0682,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (284).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0685,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (287).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0688,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (289).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0690,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (29).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0691,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (290).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0692,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (291).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0693,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (292).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0694,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (293).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0695,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (294).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0696,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (295).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0697,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (296).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0698,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (297).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0699,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (298).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0700,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (299).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0701,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (3).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0702,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (30).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0703,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (300).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0704,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (304).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0708,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (305).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0709,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (306).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0710,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (307).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0711,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (308).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0712,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (309).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0713,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (312).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0717,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (313).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0718,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (315).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0720,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (317).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0722,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (318).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0723,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (319).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0724,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (320).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0726,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (321).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0727,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (322).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0728,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (323).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0729,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (324).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0730,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (325).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0731,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (326).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0732,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (327).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0733,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (328).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0734,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (329).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0735,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (33).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0736,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (331).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0738,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (332).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0739,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (333).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0740,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (335).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0742,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (336).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0743,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (339).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0746,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (340).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0748,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (345).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0753,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (346).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0754,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (348).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0756,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (349).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0757,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (35).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0758,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (353).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0762,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (354).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0763,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (355).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0764,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (358).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0767,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (359).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0768,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (36).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0769,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (360).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0770,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (361).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0771,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (364).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0774,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (366).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0776,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (367).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0777,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (369).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0779,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (371).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0782,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (372).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0783,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (374).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0785,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (375).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0786,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (376).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0787,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (377).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0788,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (379).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0790,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (381).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0793,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (383).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0795,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (384).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0796,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (386).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0798,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (39).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0799,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (4).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0800,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (40).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0801,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (45).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0806,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (46).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0807,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (47).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0808,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (49).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0810,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (5).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0811,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (50).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0812,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (53).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0815,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (55).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0817,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (56).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0818,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (57).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0819,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (58).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0820,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (59).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0821,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (6).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0822,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (60).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0823,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (61).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0824,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (62).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0825,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (63).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0826,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (64).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0827,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (66).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0829,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (67).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0830,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (68).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0831,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (69).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0832,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (7).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0833,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (72).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0836,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (74).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0838,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (75).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0839,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (76).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0840,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (77).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0841,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (78).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0842,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (79).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0843,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (8).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0844,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (80).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0845,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (81).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0846,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (82).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0847,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (85).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0850,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (86).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0851,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (88).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0853,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (89).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0854,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (90).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0856,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (91).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0857,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (93).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0859,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (94).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0860,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (95).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0861,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (96).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0862,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (97).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0863,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (98).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0864,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (99).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0865,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_Mg/ash_gourd__N_Mg (11).JPG,n_mg,Azot ve magnezyum eksikliği,5,grup_0868,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_Mg/ash_gourd__N_Mg (12).JPG,n_mg,Azot ve magnezyum eksikliği,5,grup_0869,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_Mg/ash_gourd__N_Mg (14).JPG,n_mg,Azot ve magnezyum eksikliği,5,grup_0871,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_Mg/ash_gourd__N_Mg (15).JPG,n_mg,Azot ve magnezyum eksikliği,5,grup_0872,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_Mg/ash_gourd__N_Mg (16).JPG,n_mg,Azot ve magnezyum eksikliği,5,grup_0873,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_Mg/ash_gourd__N_Mg (18).JPG,n_mg,Azot ve magnezyum eksikliği,5,grup_0875,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_Mg/ash_gourd__N_Mg (19).JPG,n_mg,Azot ve magnezyum eksikliği,5,grup_0876,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_Mg/ash_gourd__N_Mg (2).JPG,n_mg,Azot ve magnezyum eksikliği,5,grup_0877,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_Mg/ash_gourd__N_Mg (20).JPG,n_mg,Azot ve magnezyum eksikliği,5,grup_0878,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_Mg/ash_gourd__N_Mg (21).JPG,n_mg,Azot ve magnezyum eksikliği,5,grup_0879,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_Mg/ash_gourd__N_Mg (22).JPG,n_mg,Azot ve magnezyum eksikliği,5,grup_0880,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_Mg/ash_gourd__N_Mg (23).JPG,n_mg,Azot ve magnezyum eksikliği,5,grup_0881,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_Mg/ash_gourd__N_Mg (24).JPG,n_mg,Azot ve magnezyum eksikliği,5,grup_0882,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_Mg/ash_gourd__N_Mg (25).JPG,n_mg,Azot ve magnezyum eksikliği,5,grup_0883,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_Mg/ash_gourd__N_Mg (26).JPG,n_mg,Azot ve magnezyum eksikliği,5,grup_0884,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_Mg/ash_gourd__N_Mg (27).JPG,n_mg,Azot ve magnezyum eksikliği,5,grup_0885,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_Mg/ash_gourd__N_Mg (28).JPG,n_mg,Azot ve magnezyum eksikliği,5,grup_0886,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_Mg/ash_gourd__N_Mg (3).JPG,n_mg,Azot ve magnezyum eksikliği,5,grup_0888,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_Mg/ash_gourd__N_Mg (30).JPG,n_mg,Azot ve magnezyum eksikliği,5,grup_0889,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_Mg/ash_gourd__N_Mg (32).JPG,n_mg,Azot ve magnezyum eksikliği,5,grup_0891,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_Mg/ash_gourd__N_Mg (33).JPG,n_mg,Azot ve magnezyum eksikliği,5,grup_0892,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_Mg/ash_gourd__N_Mg (37).JPG,n_mg,Azot ve magnezyum eksikliği,5,grup_0896,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_Mg/ash_gourd__N_Mg (4).JPG,n_mg,Azot ve magnezyum eksikliği,5,grup_0899,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_Mg/ash_gourd__N_Mg (40).JPG,n_mg,Azot ve magnezyum eksikliği,5,grup_0900,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_Mg/ash_gourd__N_Mg (41).JPG,n_mg,Azot ve magnezyum eksikliği,5,grup_0901,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_Mg/ash_gourd__N_Mg (42).JPG,n_mg,Azot ve magnezyum eksikliği,5,grup_0902,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_Mg/ash_gourd__N_Mg (6).JPG,n_mg,Azot ve magnezyum eksikliği,5,grup_0904,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_Mg/ash_gourd__N_Mg (7).JPG,n_mg,Azot ve magnezyum eksikliği,5,grup_0885,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_Mg/ash_gourd__N_Mg (8).JPG,n_mg,Azot ve magnezyum eksikliği,5,grup_0905,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__N_Mg/ash_gourd__N_Mg (9).JPG,n_mg,Azot ve magnezyum eksikliği,5,grup_0906,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (1).JPG,pm,Külleme hastalığı,6,grup_0907,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (10).JPG,pm,Külleme hastalığı,6,grup_0908,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (11).JPG,pm,Külleme hastalığı,6,grup_0909,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (12).JPG,pm,Külleme hastalığı,6,grup_0910,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (14).JPG,pm,Külleme hastalığı,6,grup_0912,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (15).JPG,pm,Külleme hastalığı,6,grup_0913,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (16).JPG,pm,Külleme hastalığı,6,grup_0914,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (18).JPG,pm,Külleme hastalığı,6,grup_0916,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (2).JPG,pm,Külleme hastalığı,6,grup_0918,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (20).JPG,pm,Külleme hastalığı,6,grup_0919,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (21).JPG,pm,Külleme hastalığı,6,grup_0920,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (22).JPG,pm,Külleme hastalığı,6,grup_0921,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (23).JPG,pm,Külleme hastalığı,6,grup_0922,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (24).JPG,pm,Külleme hastalığı,6,grup_0923,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (25).JPG,pm,Külleme hastalığı,6,grup_0924,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (26).JPG,pm,Külleme hastalığı,6,grup_0925,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (28).JPG,pm,Külleme hastalığı,6,grup_0927,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (3).JPG,pm,Külleme hastalığı,6,grup_0929,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (30).JPG,pm,Külleme hastalığı,6,grup_0930,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (32).JPG,pm,Külleme hastalığı,6,grup_0932,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (33).JPG,pm,Külleme hastalığı,6,grup_0933,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (34).JPG,pm,Külleme hastalığı,6,grup_0934,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (36).JPG,pm,Külleme hastalığı,6,grup_0936,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (4).JPG,pm,Külleme hastalığı,6,grup_0940,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (40).JPG,pm,Külleme hastalığı,6,grup_0941,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (41).JPG,pm,Külleme hastalığı,6,grup_0942,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (42).JPG,pm,Külleme hastalığı,6,grup_0943,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (43).JPG,pm,Külleme hastalığı,6,grup_0944,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (44).JPG,pm,Külleme hastalığı,6,grup_0945,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (45).JPG,pm,Külleme hastalığı,6,grup_0946,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (47).JPG,pm,Külleme hastalığı,6,grup_0948,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (48).JPG,pm,Külleme hastalığı,6,grup_0949,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (49).JPG,pm,Külleme hastalığı,6,grup_0950,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (50).JPG,pm,Külleme hastalığı,6,grup_0952,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (51).JPG,pm,Külleme hastalığı,6,grup_0953,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (52).JPG,pm,Külleme hastalığı,6,grup_0954,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (53).JPG,pm,Külleme hastalığı,6,grup_0930,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (55).JPG,pm,Külleme hastalığı,6,grup_0956,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (57).JPG,pm,Külleme hastalığı,6,grup_0958,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (58).JPG,pm,Külleme hastalığı,6,grup_0959,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (59).JPG,pm,Külleme hastalığı,6,grup_0960,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (60).JPG,pm,Külleme hastalığı,6,grup_0962,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (61).JPG,pm,Külleme hastalığı,6,grup_0963,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (62).JPG,pm,Külleme hastalığı,6,grup_0964,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (63).JPG,pm,Külleme hastalığı,6,grup_0965,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (64).JPG,pm,Külleme hastalığı,6,grup_0966,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (67).JPG,pm,Külleme hastalığı,6,grup_0969,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (71).JPG,pm,Külleme hastalığı,6,grup_0974,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (73).JPG,pm,Külleme hastalığı,6,grup_0976,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (76).JPG,pm,Külleme hastalığı,6,grup_0979,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (77).JPG,pm,Külleme hastalığı,6,grup_0980,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (78).JPG,pm,Külleme hastalığı,6,grup_0981,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (79).JPG,pm,Külleme hastalığı,6,grup_0982,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (8).JPG,pm,Külleme hastalığı,6,grup_0983,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (9).JPG,pm,Külleme hastalığı,6,grup_0984,kaynakta_bolum_yok,egitim
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (19).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0010,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (2).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0011,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (25).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0017,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (29).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0021,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (41).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0034,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (42).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0035,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (51).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0045,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (58).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0051,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (67).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0060,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (73).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0067,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (77).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0070,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__healthy/ash_gourd__healthy (80).JPG,healthy,Sağlıklı kış kabağı yaprağı,0,grup_0074,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (1).JPG,k,Potasyum eksikliği,1,grup_0079,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (108).JPG,k,Potasyum eksikliği,1,grup_0089,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (11).JPG,k,Potasyum eksikliği,1,grup_0091,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (112).JPG,k,Potasyum eksikliği,1,grup_0094,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (117).JPG,k,Potasyum eksikliği,1,grup_0098,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (118).JPG,k,Potasyum eksikliği,1,grup_0099,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (120).JPG,k,Potasyum eksikliği,1,grup_0102,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (123).JPG,k,Potasyum eksikliği,1,grup_0105,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (126).JPG,k,Potasyum eksikliği,1,grup_0108,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (127).JPG,k,Potasyum eksikliği,1,grup_0109,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (129).JPG,k,Potasyum eksikliği,1,grup_0111,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (159).JPG,k,Potasyum eksikliği,1,grup_0144,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (16).JPG,k,Potasyum eksikliği,1,grup_0145,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (168).JPG,k,Potasyum eksikliği,1,grup_0154,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (174).JPG,k,Potasyum eksikliği,1,grup_0161,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (177).JPG,k,Potasyum eksikliği,1,grup_0163,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (184).JPG,k,Potasyum eksikliği,1,grup_0171,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (186).JPG,k,Potasyum eksikliği,1,grup_0173,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (19).JPG,k,Potasyum eksikliği,1,grup_0177,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (215).JPG,k,Potasyum eksikliği,1,grup_0205,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (226).JPG,k,Potasyum eksikliği,1,grup_0216,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (228).JPG,k,Potasyum eksikliği,1,grup_0218,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (237).JPG,k,Potasyum eksikliği,1,grup_0228,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (238).JPG,k,Potasyum eksikliği,1,grup_0229,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (255).JPG,k,Potasyum eksikliği,1,grup_0248,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (256).JPG,k,Potasyum eksikliği,1,grup_0249,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (258).JPG,k,Potasyum eksikliği,1,grup_0251,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (259).JPG,k,Potasyum eksikliği,1,grup_0252,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (276).JPG,k,Potasyum eksikliği,1,grup_0271,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (29).JPG,k,Potasyum eksikliği,1,grup_0286,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (33).JPG,k,Potasyum eksikliği,1,grup_0295,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (4).JPG,k,Potasyum eksikliği,1,grup_0301,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (40).JPG,k,Potasyum eksikliği,1,grup_0302,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (49).JPG,k,Potasyum eksikliği,1,grup_0311,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (52).JPG,k,Potasyum eksikliği,1,grup_0315,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (56).JPG,k,Potasyum eksikliği,1,grup_0319,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (64).JPG,k,Potasyum eksikliği,1,grup_0327,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (78).JPG,k,Potasyum eksikliği,1,grup_0342,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (80).JPG,k,Potasyum eksikliği,1,grup_0345,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (81).JPG,k,Potasyum eksikliği,1,grup_0346,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (87).JPG,k,Potasyum eksikliği,1,grup_0352,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (90).JPG,k,Potasyum eksikliği,1,grup_0356,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (95).JPG,k,Potasyum eksikliği,1,grup_0361,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K/ash_gourd__K (99).JPG,k,Potasyum eksikliği,1,grup_0365,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (10).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0367,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (19).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0376,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (3).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0388,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (31).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0390,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (33).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0392,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (42).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0402,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (5).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0410,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__K_Mg/ash_gourd__K_Mg (51).JPG,k_mg,Potasyum ve magnezyum eksikliği,2,grup_0412,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (1).JPG,n,Azot eksikliği,3,grup_0419,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (10).JPG,n,Azot eksikliği,3,grup_0420,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (11).JPG,n,Azot eksikliği,3,grup_0421,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (14).JPG,n,Azot eksikliği,3,grup_0424,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (17).JPG,n,Azot eksikliği,3,grup_0427,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (21).JPG,n,Azot eksikliği,3,grup_0432,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (33).JPG,n,Azot eksikliği,3,grup_0445,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (54).JPG,n,Azot eksikliği,3,grup_0468,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N/ash_gourd__N (8).JPG,n,Azot eksikliği,3,grup_0478,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (102).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0484,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (109).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0491,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (111).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0494,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (112).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0495,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (125).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0509,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (129).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0513,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (133).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0518,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (134).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0519,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (138).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0523,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (145).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0531,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (148).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0534,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (149).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0535,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (154).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0541,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (16).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0547,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (161).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0549,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (170).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0559,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (187).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0577,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (190).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0581,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (193).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0584,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (202).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0595,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (21).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0603,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (213).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0607,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (224).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0619,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (226).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0621,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (237).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0633,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (24).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0636,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (25).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0647,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (268).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0667,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (269).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0668,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (275).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0675,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (276).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0676,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (282).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0683,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (288).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0689,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (301).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0705,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (302).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0706,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (303).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0707,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (31).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0714,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (311).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0716,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (314).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0719,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (342).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0750,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (344).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0752,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (350).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0759,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (362).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0772,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (363).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0773,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (365).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0775,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (368).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0778,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (370).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0781,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (385).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0797,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (41).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0802,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (42).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0803,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (43).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0804,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (48).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0809,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (51).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0813,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (52).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0814,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (70).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0834,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (73).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0837,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (87).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0852,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_K/ash_gourd__N_K (9).JPG,n_k,Azot ve potasyum eksikliği,4,grup_0855,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_Mg/ash_gourd__N_Mg (10).JPG,n_mg,Azot ve magnezyum eksikliği,5,grup_0867,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_Mg/ash_gourd__N_Mg (13).JPG,n_mg,Azot ve magnezyum eksikliği,5,grup_0870,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_Mg/ash_gourd__N_Mg (35).JPG,n_mg,Azot ve magnezyum eksikliği,5,grup_0894,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_Mg/ash_gourd__N_Mg (36).JPG,n_mg,Azot ve magnezyum eksikliği,5,grup_0895,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_Mg/ash_gourd__N_Mg (39).JPG,n_mg,Azot ve magnezyum eksikliği,5,grup_0898,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__N_Mg/ash_gourd__N_Mg (5).JPG,n_mg,Azot ve magnezyum eksikliği,5,grup_0903,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (13).JPG,pm,Külleme hastalığı,6,grup_0911,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (17).JPG,pm,Külleme hastalığı,6,grup_0915,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (19).JPG,pm,Külleme hastalığı,6,grup_0917,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (29).JPG,pm,Külleme hastalığı,6,grup_0928,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (37).JPG,pm,Külleme hastalığı,6,grup_0937,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (5).JPG,pm,Külleme hastalığı,6,grup_0951,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (54).JPG,pm,Külleme hastalığı,6,grup_0955,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (6).JPG,pm,Külleme hastalığı,6,grup_0961,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (68).JPG,pm,Külleme hastalığı,6,grup_0970,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (69).JPG,pm,Külleme hastalığı,6,grup_0971,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (74).JPG,pm,Külleme hastalığı,6,grup_0977,kaynakta_bolum_yok,test
+veri/ham/sebze_verisi/ash_gourd__PM/ash_gourd__PM (75).JPG,pm,Külleme hastalığı,6,grup_0978,kaynakta_bolum_yok,test

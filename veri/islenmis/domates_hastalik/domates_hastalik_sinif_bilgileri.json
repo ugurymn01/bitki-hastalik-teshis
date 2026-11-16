@@ -1,0 +1,34 @@
+{
+    "sinif_listesi": [
+        "health",
+        "bacterial_spot",
+        "black_mold",
+        "gray_spot",
+        "late_blight",
+        "powdery_mildew"
+    ],
+    "sinif_indeksleri": {
+        "health": 0,
+        "bacterial_spot": 1,
+        "black_mold": 2,
+        "gray_spot": 3,
+        "late_blight": 4,
+        "powdery_mildew": 5
+    },
+    "turkce_sinif_adlari": {
+        "health": "Sağlıklı domates yaprağı",
+        "bacterial_spot": "Bakteriyel leke",
+        "black_mold": "Siyah küf",
+        "gray_spot": "Gri leke",
+        "late_blight": "Geç yanıklık",
+        "powdery_mildew": "Külleme"
+    },
+    "kategoriler": {
+        "health": "saglikli",
+        "bacterial_spot": "hastalik",
+        "black_mold": "hastalik",
+        "gray_spot": "hastalik",
+        "late_blight": "hastalik",
+        "powdery_mildew": "hastalik"
+    }
+}

@@ -1,0 +1,29 @@
+{
+    "test_goruntu_sayisi": 85,
+    "test_dogrulugu_guven_araligi95": [
+        0.03275051687715236,
+        0.14556234556566722
+    ],
+    "otomatik_sonuc_dogrulugu_guven_araligi95": [
+        0.02151214924893479,
+        0.1325918777364481
+    ],
+    "test_dogrulugu": 0.07058823529411765,
+    "weighted_f1": 0.08756478201036513,
+    "guven_esigi": 0.7,
+    "otomatik_sonuc_sayisi": 73,
+    "otomatik_sonuc_orani": 0.8588235294117647,
+    "otomatik_sonuc_dogrulugu": 0.0547945205479452,
+    "incelemeye_giden": 12,
+    "otomatikten_gecen_yanlis": 69,
+    "yuksek_guvenli_yanlis_sayisi": 69,
+    "model": "resnet18",
+    "plant_id": "narenciye",
+    "model_surumu": "v20261021-140317-v3bolme",
+    "grup_bazli_test_dogrulugu": 0.07058823529411765,
+    "test_grup_sayisi": 85,
+    "zayif_destekli_siniflar": [
+        "Sağlıklı narenciye yaprağı"
+    ],
+    "degerlendirme_zamani": "2026-10-21T14:04:07"
+}

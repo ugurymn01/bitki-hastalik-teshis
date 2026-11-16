@@ -1,0 +1,13 @@
+                                         precision    recall  f1-score   support
+
+                   Sağlıklı çay yaprağı     0.8940    0.9643    0.9278       140
+Alg yaprak lekesi (tea algal leaf spot)     0.7258    0.7143    0.7200        63
+     Kahverengi yanıklık (brown blight)     0.7500    0.7500    0.7500        76
+             Gri yanıklık (gray blight)     0.8828    0.8421    0.8620       152
+     Helopeltis (çay sivrisinek böceği)     0.8875    0.7802    0.8304        91
+     Kırmızı örümcek akarı (red spider)     0.8049    0.8571    0.8302        77
+   Yeşil mirid böceği (green mirid bug)     0.9128    0.9271    0.9199       192
+
+                               accuracy                         0.8597       791
+                              macro avg     0.8368    0.8336    0.8343       791
+                           weighted avg     0.8598    0.8597    0.8589       791

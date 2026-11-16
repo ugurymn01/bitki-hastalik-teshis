@@ -1,0 +1,4 @@
+﻿kategori,kategori_adi,sinif_sayisi,destek,tam_sinif_dogru,tam_sinif_dogruluk,tam_sinif_alt_sinir95,tam_sinif_ust_sinir95,tur_dogru,tur_dogruluk,tur_alt_sinir95,tur_ust_sinir95,uyari
+saglikli,Sağlıklı,1,75,75,1.0,0.9512744540953,1.0,75,1.0,0.9512744540953,1.0,
+zararli,Zararlı (böcek/akar),2,149,147,0.9865771812080537,0.9523832914798118,0.9963113047557681,147,0.9865771812080537,0.9523832914798118,0.9963113047557681,
+hastalik,Hastalık,5,375,373,0.9946666666666667,0.9807648938402583,0.9985362177588902,375,1.0,0.9898596141500828,1.0,

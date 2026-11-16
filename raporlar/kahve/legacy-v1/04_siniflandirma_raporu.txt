@@ -1,0 +1,15 @@
+                          precision    recall  f1-score   support
+
+       Bor Eksikliği (B)     0.9655    0.9333    0.9492        30
+ Kalsiyum Eksikliği (Ca)     0.9000    0.9310    0.9153        29
+  Sağlıklı Kahve Yaprağı     0.9677    1.0000    0.9836        30
+    Demir Eksikliği (Fe)     0.8438    0.9310    0.8852        29
+Magnezyum Eksikliği (Mg)     0.5714    0.5926    0.5818        27
+ Manganez Eksikliği (Mn)     0.7941    0.9000    0.8438        30
+      Azot Eksikliği (N)     0.8000    0.9333    0.8615        30
+    Fosfor Eksikliği (P)     1.0000    0.8485    0.9180        33
+  Potasyum Eksikliği (K)     0.9048    0.6333    0.7451        30
+
+                accuracy                         0.8582       268
+               macro avg     0.8608    0.8559    0.8537       268
+            weighted avg     0.8655    0.8582    0.8571       268

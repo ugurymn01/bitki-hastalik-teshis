@@ -1,0 +1,61 @@
+# Bitki türü yönlendiricisi (router) — HENÜZ KULLANIMA HAZIR DEĞİL.
+# Hedef: fotoğraftan bitkiyi belirleyip yalnızca ilgili uzman modeli çalıştırmak.
+#
+# Güvenilir 'diger_bilinmiyor' verisi yok. Bu yüzden:
+#   - sahte veri üretilmez, internetten otomatik veri indirilmez,
+#   - mevcut hastalık etiketleri 'bilinmiyor'a dönüştürülmez,
+#   - veri hazır değilken eğitim BAŞLAMAZ (açık hata verir).
+# Veri hazırlama kuralları: veri/router/README_ROUTER_VERISI.md
+# train_all.py bu dosyayı varsayılan olarak çalıştırmaz.
+
+role: router
+plant_id: bitki_turu
+display_name: Bitki Türü Yönlendiricisi
+
+classes: [asma, kahve, diger_bilinmiyor]
+turkish_class_names:
+  asma: Asma
+  kahve: Kahve
+  diger_bilinmiyor: Diğer / Bilinmiyor
+
+# --- veri manifesti (kullanıcı hazırlar; şablon: veri/router/router_manifest_sablonu.csv) ---
+split_csv: veri/router/router_manifest.csv
+raw_image_column: dosya_yolu
+label_column: bitki_sinifi
+group_column: benzerlik_grubu
+split_column: bolum
+train_split_name: egitim
+validation_split_name: dogrulama
+test_split_name: test
+prepared_image_directory: veri/islenmis/bitki_turu/hazir_goruntuler
+
+router:
+  min_images_per_class: 100
+  unknown_class_name: diger_bilinmiyor
+  router_confidence_threshold: 0.90   # altında bitki belirlenmez, kullanıcıdan --plant istenir
+
+# --- eğitim (veri hazır olduğunda geçerli olur) ---
+model_architecture: resnet18
+image_size: 224
+batch_size: 32
+num_workers: 0
+stage1_epochs: 8
+fine_tune_epochs: 15
+early_stopping_patience: 5
+stage1_learning_rate: 0.001
+backbone_learning_rate: 0.0001
+classifier_learning_rate: 0.0005
+weight_decay: 0.0001
+use_class_weights: true
+confidence_threshold: 0.90
+confidence_threshold_mode: validation
+threshold_target_accuracy: 0.98
+random_seed: 42
+
+# Router görüntüleri yaprak olmayabilir; kırpma kapalı, yalnızca kareye tamamlama.
+preprocessing:
+  crop_leaf: false
+  pad_to_square: true
+
+output_model_directory: modeller/bitki_turu
+report_directory: raporlar/bitki_turu

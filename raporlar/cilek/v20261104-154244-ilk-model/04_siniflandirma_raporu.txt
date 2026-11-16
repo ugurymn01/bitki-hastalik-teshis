@@ -1,0 +1,13 @@
+                                         precision    recall  f1-score   support
+
+Köşeli yaprak lekesi (angular leafspot)     0.9552    0.9846    0.9697        65
+              Yaprak lekesi (leaf spot)     0.9888    0.9670    0.9778        91
+                       Külleme (yaprak)     0.9875    0.9875    0.9875        80
+                    Gri küf (gray mold)     0.9306    0.9437    0.9371        71
+              Antraknoz meyve çürüklüğü     0.9167    0.7857    0.8462        14
+       Çiçek yanıklığı (blossom blight)     1.0000    1.0000    1.0000        31
+                        Külleme (meyve)     0.8095    0.8500    0.8293        20
+
+                               accuracy                         0.9597       372
+                              macro avg     0.9412    0.9312    0.9354       372
+                           weighted avg     0.9601    0.9597    0.9596       372

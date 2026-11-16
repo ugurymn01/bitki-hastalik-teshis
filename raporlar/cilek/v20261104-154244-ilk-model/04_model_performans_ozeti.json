@@ -1,0 +1,47 @@
+{
+    "test_goruntu_sayisi": 372,
+    "test_dogrulugu_guven_araligi95": [
+        0.9345434623400032,
+        0.97541434967442
+    ],
+    "otomatik_sonuc_dogrulugu_guven_araligi95": [
+        0.9371623541425778,
+        0.9772054842057942
+    ],
+    "test_dogrulugu": 0.9596774193548387,
+    "weighted_f1": 0.9595996479552735,
+    "guven_esigi": 0.5,
+    "deneysel_sinif_tahmini_sayisi": 0,
+    "otomatik_sonuc_sayisi": 368,
+    "otomatik_sonuc_orani": 0.989247311827957,
+    "otomatik_sonuc_dogrulugu": 0.9619565217391305,
+    "incelemeye_giden": 4,
+    "otomatikten_gecen_yanlis": 14,
+    "yuksek_guvenli_yanlis_sayisi": 14,
+    "kategori_bazli": [
+        {
+            "kategori": "hastalik",
+            "kategori_adi": "Hastalık",
+            "sinif_sayisi": 7,
+            "destek": 372,
+            "tam_sinif_dogru": 357,
+            "tam_sinif_dogruluk": 0.9596774193548387,
+            "tam_sinif_alt_sinir95": 0.9345434623400032,
+            "tam_sinif_ust_sinir95": 0.97541434967442,
+            "tur_dogru": 372,
+            "tur_dogruluk": 1.0,
+            "tur_alt_sinir95": 0.9897786727174427,
+            "tur_ust_sinir95": 1.0,
+            "uyari": ""
+        }
+    ],
+    "model": "resnet18",
+    "plant_id": "cilek",
+    "model_surumu": "v20261104-154244-ilk-model",
+    "grup_bazli_test_dogrulugu": 0.9578313253012049,
+    "test_grup_sayisi": 332,
+    "zayif_destekli_siniflar": [
+        "Antraknoz meyve çürüklüğü"
+    ],
+    "degerlendirme_zamani": "2026-11-04T15:54:32"
+}

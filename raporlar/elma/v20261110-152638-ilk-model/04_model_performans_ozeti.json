@@ -1,0 +1,60 @@
+{
+    "test_goruntu_sayisi": 920,
+    "test_dogrulugu_guven_araligi95": [
+        0.9061562954910022,
+        0.9403091591930043
+    ],
+    "otomatik_sonuc_dogrulugu_guven_araligi95": [
+        0.9082514820204698,
+        0.9420576265167641
+    ],
+    "test_dogrulugu": 0.925,
+    "weighted_f1": 0.9261986385283678,
+    "guven_esigi": 0.5,
+    "deneysel_sinif_tahmini_sayisi": 0,
+    "otomatik_sonuc_sayisi": 917,
+    "otomatik_sonuc_orani": 0.9967391304347826,
+    "otomatik_sonuc_dogrulugu": 0.9269356597600873,
+    "incelemeye_giden": 3,
+    "otomatikten_gecen_yanlis": 67,
+    "yuksek_guvenli_yanlis_sayisi": 67,
+    "kategori_bazli": [
+        {
+            "kategori": "saglikli",
+            "kategori_adi": "Sağlıklı",
+            "sinif_sayisi": 1,
+            "destek": 158,
+            "tam_sinif_dogru": 156,
+            "tam_sinif_dogruluk": 0.9873417721518988,
+            "tam_sinif_alt_sinir95": 0.955025847724761,
+            "tam_sinif_ust_sinir95": 0.9965218384078528,
+            "tur_dogru": 156,
+            "tur_dogruluk": 0.9873417721518988,
+            "tur_alt_sinir95": 0.955025847724761,
+            "tur_ust_sinir95": 0.9965218384078528,
+            "uyari": ""
+        },
+        {
+            "kategori": "hastalik",
+            "kategori_adi": "Hastalık",
+            "sinif_sayisi": 2,
+            "destek": 762,
+            "tam_sinif_dogru": 695,
+            "tam_sinif_dogruluk": 0.9120734908136483,
+            "tam_sinif_alt_sinir95": 0.8898434335743992,
+            "tam_sinif_ust_sinir95": 0.9301694777116944,
+            "tur_dogru": 706,
+            "tur_dogruluk": 0.926509186351706,
+            "tur_alt_sinir95": 0.9057652084962812,
+            "tur_ust_sinir95": 0.9429742697456945,
+            "uyari": ""
+        }
+    ],
+    "model": "resnet18",
+    "plant_id": "elma",
+    "model_surumu": "v20261110-152638-ilk-model",
+    "grup_bazli_test_dogrulugu": 0.9661016949152542,
+    "test_grup_sayisi": 59,
+    "zayif_destekli_siniflar": [],
+    "degerlendirme_zamani": "2026-11-10T15:37:01"
+}

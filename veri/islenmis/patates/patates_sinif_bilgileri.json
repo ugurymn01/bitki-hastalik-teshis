@@ -1,0 +1,38 @@
+{
+    "sinif_listesi": [
+        "healthy",
+        "bacteria",
+        "fungi",
+        "phytopthora",
+        "virus",
+        "pest",
+        "nematode"
+    ],
+    "sinif_indeksleri": {
+        "healthy": 0,
+        "bacteria": 1,
+        "fungi": 2,
+        "phytopthora": 3,
+        "virus": 4,
+        "pest": 5,
+        "nematode": 6
+    },
+    "turkce_sinif_adlari": {
+        "healthy": "Sağlıklı patates yaprağı",
+        "bacteria": "Bakteriyel hastalık (bacteria)",
+        "fungi": "Mantar hastalığı (fungi)",
+        "phytopthora": "Phytophthora kaynaklı hastalık (phytophthora)",
+        "virus": "Virüs hastalığı (virus)",
+        "pest": "Zararlı böcek hasarı (pest)",
+        "nematode": "Nematod (nematode)"
+    },
+    "kategoriler": {
+        "healthy": "saglikli",
+        "bacteria": "hastalik",
+        "fungi": "hastalik",
+        "phytopthora": "hastalik",
+        "virus": "hastalik",
+        "pest": "zararli",
+        "nematode": "zararli"
+    }
+}

@@ -1,0 +1,8 @@
+﻿sinif_indeksi,sinif,turkce_sinif,egitim_goruntu_sayisi,sinif_agirligi,egitimde_kullanildi
+0,healthy,Sağlıklı lif kabağı yaprağı,48,0.8928571428571429,True
+1,n,Azot eksikliği,105,0.40816326530612246,True
+2,n_mg,Azot ve magnezyum eksikliği,24,1.7857142857142858,True
+3,pc,Kabak tırtılı zararı,23,1.8633540372670807,True
+4,plei,Kabak yaprak yiyen böcek zararı,56,0.7653061224489796,True
+5,plei_iem,Kabak yaprak yiyen böcek ve böcek yumurta kümesi zararı,27,1.5873015873015872,True
+6,plei_mit,Kabak yaprak yiyen böcek ve akar zararı,17,2.5210084033613445,True

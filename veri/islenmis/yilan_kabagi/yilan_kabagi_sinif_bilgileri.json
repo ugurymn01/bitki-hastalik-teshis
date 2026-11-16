@@ -1,0 +1,30 @@
+{
+    "sinif_listesi": [
+        "healthy",
+        "k",
+        "ls",
+        "n",
+        "n_k"
+    ],
+    "sinif_indeksleri": {
+        "healthy": 0,
+        "k": 1,
+        "ls": 2,
+        "n": 3,
+        "n_k": 4
+    },
+    "turkce_sinif_adlari": {
+        "healthy": "Sağlıklı yılan kabağı yaprağı",
+        "k": "Potasyum eksikliği",
+        "ls": "Yaprak lekesi hastalığı",
+        "n": "Azot eksikliği",
+        "n_k": "Azot ve potasyum eksikliği"
+    },
+    "kategoriler": {
+        "healthy": "saglikli",
+        "k": "besin_eksikligi",
+        "ls": "hastalik",
+        "n": "besin_eksikligi",
+        "n_k": "besin_eksikligi"
+    }
+}

@@ -1,0 +1,47 @@
+{
+    "bitki": "Papaya Yaprağı Hastalık ve Zararlı (Bangladeş)",
+    "plant_id": "papaya",
+    "toplam_goruntu": 3505,
+    "toplam_sinif": 8,
+    "toplam_benzerlik_grubu": 977,
+    "birden_fazla_goruntulu_grup": 950,
+    "en_buyuk_grup": 46,
+    "bolum_sayilari": {
+        "egitim": 2451,
+        "dogrulama": 529,
+        "test": 525
+    },
+    "goruntu_boyutu": 224,
+    "on_isleme": {
+        "crop_leaf": false,
+        "pad_to_square": true,
+        "pad_color": [
+            0,
+            0,
+            0
+        ],
+        "leaf_saturation_threshold": 30,
+        "leaf_margin_ratio": 0.08,
+        "leaf_max_side": 600
+    },
+    "artirma": {
+        "horizontal_flip": true,
+        "vertical_flip": false,
+        "rotation_degrees": 0,
+        "color_jitter": false
+    },
+    "uyarilar": [],
+    "yakin_komsu_kontrolu": {
+        "yakin_cift_sayisi": 0,
+        "etkilenen_goruntu_sayisi": 0,
+        "bolum_ciftleri": {},
+        "test_goruntusu_etkilenen": 0,
+        "dhash_esigi": 4,
+        "phash_esigi": 8,
+        "embedding_esigi": 0.97,
+        "farkli_sinifli_yakin_cift": 0,
+        "test_goruntu_sayisi": 525,
+        "politika": "error"
+    },
+    "olusturma": "2026-11-12T14:53:22"
+}

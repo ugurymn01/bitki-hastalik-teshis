@@ -1,0 +1,36 @@
+{
+    "bitki": "Çay RASTGELE bölme DENEYİ (kullanılmaz)",
+    "plant_id": "cay_rastgele",
+    "toplam_goruntu": 5276,
+    "toplam_sinif": 7,
+    "toplam_benzerlik_grubu": 5276,
+    "birden_fazla_goruntulu_grup": 0,
+    "en_buyuk_grup": 1,
+    "bolum_sayilari": {
+        "egitim": 3694,
+        "test": 791,
+        "dogrulama": 791
+    },
+    "goruntu_boyutu": 224,
+    "on_isleme": {
+        "crop_leaf": false,
+        "pad_to_square": true,
+        "pad_color": [
+            255,
+            255,
+            255
+        ],
+        "leaf_saturation_threshold": 30,
+        "leaf_margin_ratio": 0.08,
+        "leaf_max_side": 600
+    },
+    "artirma": {
+        "horizontal_flip": true,
+        "vertical_flip": false,
+        "rotation_degrees": 0,
+        "color_jitter": false
+    },
+    "uyarilar": [],
+    "yakin_komsu_kontrolu": {},
+    "olusturma": "2026-11-04T17:08:59"
+}

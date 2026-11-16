@@ -1,0 +1,12 @@
+                          precision    recall  f1-score   support
+
+Sağlıklı domates yaprağı     1.0000    1.0000    1.0000        16
+         Bakteriyel leke     0.7143    0.9375    0.8108        16
+               Siyah küf     1.0000    0.4000    0.5714        10
+                Gri leke     0.6000    0.5000    0.5455        12
+            Geç yanıklık     0.7500    0.8000    0.7742        15
+                 Külleme     0.8400    0.9130    0.8750        23
+
+                accuracy                         0.8043        92
+               macro avg     0.8174    0.7584    0.7628        92
+            weighted avg     0.8174    0.8043    0.7932        92

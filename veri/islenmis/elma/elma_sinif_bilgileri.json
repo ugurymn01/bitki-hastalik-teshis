@@ -1,0 +1,22 @@
+{
+    "sinif_listesi": [
+        "alternaria",
+        "apple_mosaic",
+        "healthy"
+    ],
+    "sinif_indeksleri": {
+        "alternaria": 0,
+        "apple_mosaic": 1,
+        "healthy": 2
+    },
+    "turkce_sinif_adlari": {
+        "alternaria": "Alternarya yaprak lekesi (alternaria)",
+        "apple_mosaic": "Elma mozaik hastalığı (apple mosaic)",
+        "healthy": "Sağlıklı elma yaprağı"
+    },
+    "kategoriler": {
+        "alternaria": "hastalik",
+        "apple_mosaic": "hastalik",
+        "healthy": "saglikli"
+    }
+}

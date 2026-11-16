@@ -1,0 +1,16 @@
+﻿tur,n,dogruluk,en_cok_karistirilan
+kis_kabagi,149,0.98,"yilan_kabagi(2), lif_kabagi(1)"
+su_kabagi,49,0.98,kis_kabagi(1)
+lif_kabagi,64,0.984,yilan_kabagi(1)
+cilek,372,0.995,domates(2)
+asma,312,0.997,cilek(1)
+narenciye,85,1.0,
+domates,203,1.0,
+kahve,268,1.0,
+kudret_nari,116,1.0,
+patlican,101,1.0,
+salatalik,36,1.0,
+yilan_kabagi,68,1.0,
+mango,599,1.0,
+zeytin,509,1.0,
+cay,791,1.0,

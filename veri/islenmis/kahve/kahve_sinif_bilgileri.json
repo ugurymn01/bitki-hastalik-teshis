@@ -1,0 +1,35 @@
+{
+    "sinif_listesi": [
+        "boron-B",
+        "calcium-Ca",
+        "healthy",
+        "iron-Fe",
+        "magnesium-Mg",
+        "manganese-Mn",
+        "nitrogen-N",
+        "phosphorus-P",
+        "potasium-K"
+    ],
+    "sinif_indeksleri": {
+        "boron-B": 0,
+        "calcium-Ca": 1,
+        "healthy": 2,
+        "iron-Fe": 3,
+        "magnesium-Mg": 4,
+        "manganese-Mn": 5,
+        "nitrogen-N": 6,
+        "phosphorus-P": 7,
+        "potasium-K": 8
+    },
+    "turkce_sinif_adlari": {
+        "boron-B": "Bor Eksikliği (B)",
+        "calcium-Ca": "Kalsiyum Eksikliği (Ca)",
+        "healthy": "Sağlıklı Kahve Yaprağı",
+        "iron-Fe": "Demir Eksikliği (Fe)",
+        "magnesium-Mg": "Magnezyum Eksikliği (Mg)",
+        "manganese-Mn": "Manganez Eksikliği (Mn)",
+        "nitrogen-N": "Azot Eksikliği (N)",
+        "phosphorus-P": "Fosfor Eksikliği (P)",
+        "potasium-K": "Potasyum Eksikliği (K)"
+    }
+}

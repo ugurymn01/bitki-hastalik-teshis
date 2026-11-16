@@ -1,0 +1,38 @@
+{
+    "sinif_listesi": [
+        "healthy",
+        "n",
+        "n_mg",
+        "pc",
+        "plei",
+        "plei_iem",
+        "plei_mit"
+    ],
+    "sinif_indeksleri": {
+        "healthy": 0,
+        "n": 1,
+        "n_mg": 2,
+        "pc": 3,
+        "plei": 4,
+        "plei_iem": 5,
+        "plei_mit": 6
+    },
+    "turkce_sinif_adlari": {
+        "healthy": "Sağlıklı lif kabağı yaprağı",
+        "n": "Azot eksikliği",
+        "n_mg": "Azot ve magnezyum eksikliği",
+        "pc": "Kabak tırtılı zararı",
+        "plei": "Kabak yaprak yiyen böcek zararı",
+        "plei_iem": "Kabak yaprak yiyen böcek ve böcek yumurta kümesi zararı",
+        "plei_mit": "Kabak yaprak yiyen böcek ve akar zararı"
+    },
+    "kategoriler": {
+        "healthy": "saglikli",
+        "n": "besin_eksikligi",
+        "n_mg": "besin_eksikligi",
+        "pc": "zararli",
+        "plei": "zararli",
+        "plei_iem": "zararli",
+        "plei_mit": "zararli"
+    }
+}

@@ -1,0 +1,59 @@
+{
+    "bitki": "Kahve Yaprağı Besin Eksikliği",
+    "plant_id": "kahve",
+    "toplam_goruntu": 1785,
+    "toplam_sinif": 9,
+    "toplam_benzerlik_grubu": 1649,
+    "birden_fazla_goruntulu_grup": 105,
+    "en_buyuk_grup": 6,
+    "bolum_sayilari": {
+        "egitim": 1250,
+        "test": 268,
+        "dogrulama": 267
+    },
+    "goruntu_boyutu": 224,
+    "on_isleme": {
+        "crop_leaf": true,
+        "pad_to_square": true,
+        "pad_color": [
+            255,
+            255,
+            255
+        ],
+        "leaf_saturation_threshold": 30,
+        "leaf_margin_ratio": 0.08,
+        "leaf_max_side": 600
+    },
+    "artirma": {
+        "horizontal_flip": true,
+        "vertical_flip": false,
+        "rotation_degrees": 0,
+        "color_jitter": false
+    },
+    "uyarilar": [
+        "Bölümler arasında 180 yakın komşu çifti bulundu (dHash<=8 ve pHash<=12, veya gömme kosinüsü>=0.0); 239 görüntü etkileniyor, test görüntülerinin 66/268'i. Aynı nesnenin tekrar çekimleri sızıntı yaratıp test doğruluğunu şişirebilir; çiftler yakın komşu raporunda.",
+        "365 yakın görüntü çiftinin etiketleri farklı (olası etiket çelişkisi)."
+    ],
+    "yakin_komsu_kontrolu": {
+        "yakin_cift_sayisi": 180,
+        "etkilenen_goruntu_sayisi": 239,
+        "etkilenen_oran": 0.13389355742296918,
+        "bolum_ciftleri": {
+            "test - egitim": 47,
+            "egitim - dogrulama": 42,
+            "egitim - test": 34,
+            "dogrulama - egitim": 31,
+            "test - dogrulama": 16,
+            "dogrulama - test": 10
+        },
+        "farkli_grupta_olan_cift": 180,
+        "test_goruntusu_etkilenen": 66,
+        "dhash_esigi": 8,
+        "phash_esigi": 12,
+        "embedding_esigi": 0.0,
+        "farkli_sinifli_yakin_cift": 365,
+        "test_goruntu_sayisi": 268,
+        "politika": "warn"
+    },
+    "olusturma": "2026-10-21T14:13:23"
+}

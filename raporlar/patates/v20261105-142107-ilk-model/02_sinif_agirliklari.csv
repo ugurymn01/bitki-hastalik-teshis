@@ -1,0 +1,8 @@
+﻿sinif_indeksi,sinif,turkce_sinif,egitim_goruntu_sayisi,sinif_agirligi,egitimde_kullanildi
+0,healthy,Sağlıklı patates yaprağı,140,2.186734693877551,True
+1,bacteria,Bakteriyel hastalık (bacteria),398,0.7692031586503948,True
+2,fungi,Mantar hastalığı (fungi),521,0.5876062517137374,True
+3,phytopthora,Phytophthora kaynaklı hastalık (phytophthora),242,1.2650531286894924,True
+4,virus,Virüs hastalığı (virus),372,0.8229646697388633,True
+5,pest,Zararlı böcek hasarı (pest),423,0.723741979061128,True
+6,nematode,Nematod (nematode),47,6.513677811550152,True

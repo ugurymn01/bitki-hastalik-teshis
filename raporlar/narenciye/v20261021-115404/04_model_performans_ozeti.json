@@ -1,0 +1,18 @@
+{
+    "test_goruntu_sayisi": 88,
+    "test_dogrulugu": 0.9431818181818182,
+    "weighted_f1": 0.9430677636181148,
+    "guven_esigi": 0.85,
+    "otomatik_sonuc_sayisi": 81,
+    "otomatik_sonuc_orani": 0.9204545454545454,
+    "otomatik_sonuc_dogrulugu": 0.9629629629629629,
+    "incelemeye_giden": 7,
+    "otomatikten_gecen_yanlis": 3,
+    "yuksek_guvenli_yanlis_sayisi": 3,
+    "model": "resnet18",
+    "plant_id": "narenciye",
+    "model_surumu": "v20261021-115404",
+    "grup_bazli_test_dogrulugu": 0.9431818181818182,
+    "test_grup_sayisi": 88,
+    "degerlendirme_zamani": "2026-10-21T11:56:18"
+}

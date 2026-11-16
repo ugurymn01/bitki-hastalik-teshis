@@ -1,0 +1,85 @@
+{
+    "test_goruntu_sayisi": 101,
+    "test_dogrulugu_guven_araligi95": [
+        0.5565780094377456,
+        0.7391061464698331
+    ],
+    "otomatik_sonuc_dogrulugu_guven_araligi95": [
+        0.644082084514089,
+        0.9212161417056989
+    ],
+    "test_dogrulugu": 0.6534653465346535,
+    "weighted_f1": 0.6497059109806318,
+    "guven_esigi": 0.7,
+    "deneysel_sinif_tahmini_sayisi": 11,
+    "otomatik_sonuc_sayisi": 28,
+    "otomatik_sonuc_orani": 0.27722772277227725,
+    "otomatik_sonuc_dogrulugu": 0.8214285714285714,
+    "incelemeye_giden": 73,
+    "otomatikten_gecen_yanlis": 5,
+    "yuksek_guvenli_yanlis_sayisi": 5,
+    "kategori_bazli": [
+        {
+            "kategori": "saglikli",
+            "kategori_adi": "Sağlıklı",
+            "sinif_sayisi": 1,
+            "destek": 13,
+            "tam_sinif_dogru": 7,
+            "tam_sinif_dogruluk": 0.5384615384615384,
+            "tam_sinif_alt_sinir95": 0.2914343243183205,
+            "tam_sinif_ust_sinir95": 0.7679424569851186,
+            "tur_dogru": 7,
+            "tur_dogruluk": 0.5384615384615384,
+            "tur_alt_sinir95": 0.2914343243183205,
+            "tur_ust_sinir95": 0.7679424569851186,
+            "uyari": "destek < 20: sonuç zayıf"
+        },
+        {
+            "kategori": "zararli",
+            "kategori_adi": "Zararlı (böcek/akar)",
+            "sinif_sayisi": 5,
+            "destek": 46,
+            "tam_sinif_dogru": 34,
+            "tam_sinif_dogruluk": 0.7391304347826086,
+            "tam_sinif_alt_sinir95": 0.5974057019172069,
+            "tam_sinif_ust_sinir95": 0.8439926480555066,
+            "tur_dogru": 43,
+            "tur_dogruluk": 0.9347826086956522,
+            "tur_alt_sinir95": 0.8249699089621865,
+            "tur_ust_sinir95": 0.9775725455336564,
+            "uyari": ""
+        },
+        {
+            "kategori": "besin_eksikligi",
+            "kategori_adi": "Besin eksikliği",
+            "sinif_sayisi": 3,
+            "destek": 42,
+            "tam_sinif_dogru": 25,
+            "tam_sinif_dogruluk": 0.5952380952380952,
+            "tam_sinif_alt_sinir95": 0.44494045528177417,
+            "tam_sinif_ust_sinir95": 0.7295735232879093,
+            "tur_dogru": 34,
+            "tur_dogruluk": 0.8095238095238095,
+            "tur_alt_sinir95": 0.6669893264500356,
+            "tur_ust_sinir95": 0.9001811039014357,
+            "uyari": ""
+        }
+    ],
+    "model": "resnet18",
+    "plant_id": "patlican",
+    "model_surumu": "v20261102-163733-ilk-model",
+    "grup_bazli_test_dogrulugu": 0.6534653465346535,
+    "test_grup_sayisi": 101,
+    "zayif_destekli_siniflar": [
+        "Sağlıklı patlıcan yaprağı",
+        "Epilachna böceği zararı",
+        "Pire böceği zararı",
+        "Yaprak piresi zararı",
+        "Potasyum eksikliği",
+        "Akar zararı",
+        "Akar ve Epilachna böceği zararı",
+        "Azot eksikliği",
+        "Azot ve potasyum eksikliği"
+    ],
+    "degerlendirme_zamani": "2026-11-02T16:43:20"
+}

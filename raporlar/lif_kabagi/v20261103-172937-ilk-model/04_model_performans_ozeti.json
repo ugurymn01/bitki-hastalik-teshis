@@ -1,0 +1,82 @@
+{
+    "test_goruntu_sayisi": 64,
+    "test_dogrulugu_guven_araligi95": [
+        0.486916942944024,
+        0.7194461145310355
+    ],
+    "otomatik_sonuc_dogrulugu_guven_araligi95": [
+        0.686054495051583,
+        0.9706420586049034
+    ],
+    "test_dogrulugu": 0.609375,
+    "weighted_f1": 0.561167565073815,
+    "guven_esigi": 0.7,
+    "deneysel_sinif_tahmini_sayisi": 15,
+    "otomatik_sonuc_sayisi": 19,
+    "otomatik_sonuc_orani": 0.296875,
+    "otomatik_sonuc_dogrulugu": 0.8947368421052632,
+    "incelemeye_giden": 45,
+    "otomatikten_gecen_yanlis": 2,
+    "yuksek_guvenli_yanlis_sayisi": 2,
+    "kategori_bazli": [
+        {
+            "kategori": "saglikli",
+            "kategori_adi": "Sağlıklı",
+            "sinif_sayisi": 1,
+            "destek": 10,
+            "tam_sinif_dogru": 1,
+            "tam_sinif_dogruluk": 0.1,
+            "tam_sinif_alt_sinir95": 0.01787574951572113,
+            "tam_sinif_ust_sinir95": 0.4041563854975721,
+            "tur_dogru": 1,
+            "tur_dogruluk": 0.1,
+            "tur_alt_sinir95": 0.01787574951572113,
+            "tur_ust_sinir95": 0.4041563854975721,
+            "uyari": "destek < 20: sonuç zayıf"
+        },
+        {
+            "kategori": "zararli",
+            "kategori_adi": "Zararlı (böcek/akar)",
+            "sinif_sayisi": 4,
+            "destek": 27,
+            "tam_sinif_dogru": 14,
+            "tam_sinif_dogruluk": 0.5185185185185185,
+            "tam_sinif_alt_sinir95": 0.3398532458621043,
+            "tam_sinif_ust_sinir95": 0.6925704935029092,
+            "tur_dogru": 23,
+            "tur_dogruluk": 0.8518518518518519,
+            "tur_alt_sinir95": 0.6752093665317052,
+            "tur_ust_sinir95": 0.9408416814035512,
+            "uyari": ""
+        },
+        {
+            "kategori": "besin_eksikligi",
+            "kategori_adi": "Besin eksikliği",
+            "sinif_sayisi": 2,
+            "destek": 27,
+            "tam_sinif_dogru": 24,
+            "tam_sinif_dogruluk": 0.8888888888888888,
+            "tam_sinif_alt_sinir95": 0.7194181745602705,
+            "tam_sinif_ust_sinir95": 0.9614803521050127,
+            "tur_dogru": 25,
+            "tur_dogruluk": 0.9259259259259259,
+            "tur_alt_sinir95": 0.7663002270926937,
+            "tur_ust_sinir95": 0.9794457783026165,
+            "uyari": ""
+        }
+    ],
+    "model": "resnet18",
+    "plant_id": "lif_kabagi",
+    "model_surumu": "v20261103-172937-ilk-model",
+    "grup_bazli_test_dogrulugu": 0.609375,
+    "test_grup_sayisi": 64,
+    "zayif_destekli_siniflar": [
+        "Sağlıklı lif kabağı yaprağı",
+        "Azot ve magnezyum eksikliği",
+        "Kabak tırtılı zararı",
+        "Kabak yaprak yiyen böcek zararı",
+        "Kabak yaprak yiyen böcek ve böcek yumurta kümesi zararı",
+        "Kabak yaprak yiyen böcek ve akar zararı"
+    ],
+    "degerlendirme_zamani": "2026-11-03T17:31:52"
+}

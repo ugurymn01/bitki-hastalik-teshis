@@ -1,0 +1,213 @@
+{
+  "genel": {
+    "ornek_sayisi": 5276,
+    "sinif_sayisi": 7,
+    "sans_duzeyi": 0.14285714285714285,
+    "cogunluk_sinifi_orani": 0.24298711144806673,
+    "kenar": {
+      "dogruluk": 0.30344958301743746,
+      "dengeli_dogruluk": 0.2782318003957842,
+      "fark": 0.13537465753864136,
+      "risk": "düşük"
+    },
+    "tum_goruntu": {
+      "dogruluk": 0.41565579984837,
+      "dengeli_dogruluk": 0.38918598824975764,
+      "fark": 0.2463288453926148,
+      "risk": "orta"
+    },
+    "dengeli_dogruluk": 0.2782318003957842,
+    "fark": 0.13537465753864136,
+    "risk": "düşük",
+    "grup_duyarli": true
+  },
+  "sinif_bazli": [
+    {
+      "sinif": "Alg yaprak lekesi (tea algal leaf spot)",
+      "destek": 418,
+      "recall_yalniz_kenar_sayilariyla": 0.19617224880382775
+    },
+    {
+      "sinif": "Gri yanıklık (gray blight)",
+      "destek": 1013,
+      "recall_yalniz_kenar_sayilariyla": 0.2704837117472853
+    },
+    {
+      "sinif": "Helopeltis (çay sivrisinek böceği)",
+      "destek": 607,
+      "recall_yalniz_kenar_sayilariyla": 0.35584843492586493
+    },
+    {
+      "sinif": "Kahverengi yanıklık (brown blight)",
+      "destek": 506,
+      "recall_yalniz_kenar_sayilariyla": 0.2490118577075099
+    },
+    {
+      "sinif": "Kırmızı örümcek akarı (red spider)",
+      "destek": 515,
+      "recall_yalniz_kenar_sayilariyla": 0.18640776699029127
+    },
+    {
+      "sinif": "Sağlıklı çay yaprağı",
+      "destek": 935,
+      "recall_yalniz_kenar_sayilariyla": 0.22245989304812835
+    },
+    {
+      "sinif": "Yeşil mirid böceği (green mirid bug)",
+      "destek": 1282,
+      "recall_yalniz_kenar_sayilariyla": 0.4672386895475819
+    }
+  ],
+  "yuksek_riskli_cift_sayisi": 0,
+  "en_ayrisan_ciftler": [
+    {
+      "sinif_a": "Alg yaprak lekesi (tea algal leaf spot)",
+      "sinif_b": "Helopeltis (çay sivrisinek böceği)",
+      "n_a": 418,
+      "n_b": 607,
+      "dengeli_dogruluk": 0.8050869835964781,
+      "dengeli_dogruluk_tum_goruntu": 0.901984818268526,
+      "risk": "orta",
+      "not": ""
+    },
+    {
+      "sinif_a": "Alg yaprak lekesi (tea algal leaf spot)",
+      "sinif_b": "Yeşil mirid böceği (green mirid bug)",
+      "n_a": 418,
+      "n_b": 1282,
+      "dengeli_dogruluk": 0.7922112578283036,
+      "dengeli_dogruluk_tum_goruntu": 0.7967608178011332,
+      "risk": "düşük",
+      "not": ""
+    },
+    {
+      "sinif_a": "Kahverengi yanıklık (brown blight)",
+      "sinif_b": "Yeşil mirid böceği (green mirid bug)",
+      "n_a": 506,
+      "n_b": 1282,
+      "dengeli_dogruluk": 0.7752061070585116,
+      "dengeli_dogruluk_tum_goruntu": 0.7753864700042548,
+      "risk": "düşük",
+      "not": ""
+    },
+    {
+      "sinif_a": "Gri yanıklık (gray blight)",
+      "sinif_b": "Helopeltis (çay sivrisinek böceği)",
+      "n_a": 1013,
+      "n_b": 607,
+      "dengeli_dogruluk": 0.7671831267655569,
+      "dengeli_dogruluk_tum_goruntu": 0.842426543891519,
+      "risk": "düşük",
+      "not": ""
+    },
+    {
+      "sinif_a": "Helopeltis (çay sivrisinek böceği)",
+      "sinif_b": "Kırmızı örümcek akarı (red spider)",
+      "n_a": 607,
+      "n_b": 515,
+      "dengeli_dogruluk": 0.7534636362182308,
+      "dengeli_dogruluk_tum_goruntu": 0.8565202092097055,
+      "risk": "düşük",
+      "not": ""
+    },
+    {
+      "sinif_a": "Gri yanıklık (gray blight)",
+      "sinif_b": "Yeşil mirid böceği (green mirid bug)",
+      "n_a": 1013,
+      "n_b": 1282,
+      "dengeli_dogruluk": 0.7436527174808611,
+      "dengeli_dogruluk_tum_goruntu": 0.7507942765884377,
+      "risk": "düşük",
+      "not": ""
+    },
+    {
+      "sinif_a": "Helopeltis (çay sivrisinek böceği)",
+      "sinif_b": "Kahverengi yanıklık (brown blight)",
+      "n_a": 607,
+      "n_b": 506,
+      "dengeli_dogruluk": 0.7417220699220556,
+      "dengeli_dogruluk_tum_goruntu": 0.8921134198514042,
+      "risk": "düşük",
+      "not": ""
+    },
+    {
+      "sinif_a": "Kırmızı örümcek akarı (red spider)",
+      "sinif_b": "Yeşil mirid böceği (green mirid bug)",
+      "n_a": 515,
+      "n_b": 1282,
+      "dengeli_dogruluk": 0.7306847613710374,
+      "dengeli_dogruluk_tum_goruntu": 0.7301622161973857,
+      "risk": "düşük",
+      "not": ""
+    }
+  ],
+  "ozellikler": [
+    "tum_gri_ortalama",
+    "tum_gri_std",
+    "tum_koyu_disi_oran",
+    "tum_acik_oran",
+    "tum_kirmizi",
+    "tum_yesil",
+    "tum_mavi",
+    "tum_doygunluk",
+    "kenar_gri_ortalama",
+    "kenar_gri_std",
+    "kenar_koyu_disi_oran",
+    "kenar_acik_oran",
+    "kenar_kirmizi",
+    "kenar_yesil",
+    "kenar_mavi",
+    "kenar_doygunluk"
+  ],
+  "uyarilar": [],
+  "yorum": [
+    "Yalnızca görüntünün DÖRT KÖŞESİNİN (arka plan) genel parlaklık/renk sayılarıyla çalışan basit bir program dengeli doğrulukta %27.8 elde etti (şans düzeyi %14.3). Kısayol riski: düşük.",
+    "Tüm görüntünün sayılarıyla (yaprak dahil) %38.9: bu kısmen meşru olabilir (hastalıklı yaprak gerçekten daha sarı/kahverengidir), yalnızca bilgi içindir.",
+    "Arka plan sayılarıyla belirgin bir kısayol görünmüyor (bu, kısayol olmadığını KANITLAMAZ)."
+  ],
+  "oturum_analizi": {
+    "tarihi_olan_goruntu": 5276,
+    "toplam": 5276,
+    "aylar_sinif_bazli": {
+      "Alg yaprak lekesi (tea algal leaf spot)": {
+        "2024-04": 108,
+        "2024-06": 310
+      },
+      "Gri yanıklık (gray blight)": {
+        "2024-04": 250,
+        "2024-06": 763
+      },
+      "Helopeltis (çay sivrisinek böceği)": {
+        "2024-04": 200,
+        "2024-06": 407
+      },
+      "Kahverengi yanıklık (brown blight)": {
+        "2024-04": 252,
+        "2024-06": 254
+      },
+      "Kırmızı örümcek akarı (red spider)": {
+        "2024-04": 155,
+        "2024-06": 360
+      },
+      "Sağlıklı çay yaprağı": {
+        "2024-04": 87,
+        "2024-06": 848
+      },
+      "Yeşil mirid böceği (green mirid bug)": {
+        "2024-04": 187,
+        "2024-06": 1095
+      }
+    },
+    "metadata_eksik_oran_sinif_bazli": {
+      "Alg yaprak lekesi (tea algal leaf spot)": 0.0,
+      "Gri yanıklık (gray blight)": 0.0,
+      "Helopeltis (çay sivrisinek böceği)": 0.0,
+      "Kahverengi yanıklık (brown blight)": 0.0,
+      "Kırmızı örümcek akarı (red spider)": 0.0,
+      "Sağlıklı çay yaprağı": 0.0,
+      "Yeşil mirid böceği (green mirid bug)": 0.0
+    },
+    "ayrik_donemli_ciftler": [],
+    "metadata_eksikligi_sinifa_bagli": false
+  }
+}

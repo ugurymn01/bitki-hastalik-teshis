@@ -1,0 +1,205 @@
+{
+  "genel": {
+    "ornek_sayisi": 997,
+    "sinif_sayisi": 7,
+    "sans_duzeyi": 0.14285714285714285,
+    "cogunluk_sinifi_orani": 0.38716148445336007,
+    "kenar": {
+      "dogruluk": 0.41323971915747243,
+      "dengeli_dogruluk": 0.3121511903791701,
+      "fark": 0.16929404752202726,
+      "risk": "orta"
+    },
+    "tum_goruntu": {
+      "dogruluk": 0.4684052156469408,
+      "dengeli_dogruluk": 0.38653607225870157,
+      "fark": 0.24367892940155872,
+      "risk": "orta"
+    },
+    "dengeli_dogruluk": 0.3121511903791701,
+    "fark": 0.16929404752202726,
+    "risk": "orta",
+    "grup_duyarli": true
+  },
+  "sinif_bazli": [
+    {
+      "sinif": "Azot eksikliği",
+      "destek": 61,
+      "recall_yalniz_kenar_sayilariyla": 0.19672131147540983
+    },
+    {
+      "sinif": "Azot ve magnezyum eksikliği",
+      "destek": 42,
+      "recall_yalniz_kenar_sayilariyla": 0.14285714285714285
+    },
+    {
+      "sinif": "Azot ve potasyum eksikliği",
+      "destek": 386,
+      "recall_yalniz_kenar_sayilariyla": 0.5466321243523317
+    },
+    {
+      "sinif": "Külleme hastalığı",
+      "destek": 79,
+      "recall_yalniz_kenar_sayilariyla": 0.31645569620253167
+    },
+    {
+      "sinif": "Potasyum eksikliği",
+      "destek": 293,
+      "recall_yalniz_kenar_sayilariyla": 0.3856655290102389
+    },
+    {
+      "sinif": "Potasyum ve magnezyum eksikliği",
+      "destek": 53,
+      "recall_yalniz_kenar_sayilariyla": 0.1509433962264151
+    },
+    {
+      "sinif": "Sağlıklı kış kabağı yaprağı",
+      "destek": 83,
+      "recall_yalniz_kenar_sayilariyla": 0.4457831325301205
+    }
+  ],
+  "yuksek_riskli_cift_sayisi": 0,
+  "en_ayrisan_ciftler": [
+    {
+      "sinif_a": "Azot ve potasyum eksikliği",
+      "sinif_b": "Sağlıklı kış kabağı yaprağı",
+      "n_a": 386,
+      "n_b": 83,
+      "dengeli_dogruluk": 0.7892970847119045,
+      "dengeli_dogruluk_tum_goruntu": 0.8716211998252076,
+      "risk": "düşük",
+      "not": ""
+    },
+    {
+      "sinif_a": "Potasyum ve magnezyum eksikliği",
+      "sinif_b": "Sağlıklı kış kabağı yaprağı",
+      "n_a": 53,
+      "n_b": 83,
+      "dengeli_dogruluk": 0.7647192543759945,
+      "dengeli_dogruluk_tum_goruntu": 0.8823596271879972,
+      "risk": "düşük",
+      "not": ""
+    },
+    {
+      "sinif_a": "Azot eksikliği",
+      "sinif_b": "Sağlıklı kış kabağı yaprağı",
+      "n_a": 61,
+      "n_b": 83,
+      "dengeli_dogruluk": 0.7336559352162749,
+      "dengeli_dogruluk_tum_goruntu": 0.8758641121864508,
+      "risk": "düşük",
+      "not": ""
+    },
+    {
+      "sinif_a": "Azot eksikliği",
+      "sinif_b": "Külleme hastalığı",
+      "n_a": 61,
+      "n_b": 79,
+      "dengeli_dogruluk": 0.7251504461506537,
+      "dengeli_dogruluk_tum_goruntu": 0.8256899771736874,
+      "risk": "düşük",
+      "not": ""
+    },
+    {
+      "sinif_a": "Azot ve potasyum eksikliği",
+      "sinif_b": "Külleme hastalığı",
+      "n_a": 386,
+      "n_b": 79,
+      "dengeli_dogruluk": 0.7203384272315865,
+      "dengeli_dogruluk_tum_goruntu": 0.759608447563455,
+      "risk": "düşük",
+      "not": ""
+    },
+    {
+      "sinif_a": "Azot ve magnezyum eksikliği",
+      "sinif_b": "Sağlıklı kış kabağı yaprağı",
+      "n_a": 42,
+      "n_b": 83,
+      "dengeli_dogruluk": 0.719162363740677,
+      "dengeli_dogruluk_tum_goruntu": 0.8508318990246702,
+      "risk": "düşük",
+      "not": ""
+    },
+    {
+      "sinif_a": "Azot ve potasyum eksikliği",
+      "sinif_b": "Potasyum eksikliği",
+      "n_a": 386,
+      "n_b": 293,
+      "dengeli_dogruluk": 0.7130585863587331,
+      "dengeli_dogruluk_tum_goruntu": 0.7806415674901412,
+      "risk": "düşük",
+      "not": ""
+    },
+    {
+      "sinif_a": "Külleme hastalığı",
+      "sinif_b": "Sağlıklı kış kabağı yaprağı",
+      "n_a": 79,
+      "n_b": 83,
+      "dengeli_dogruluk": 0.708937013878298,
+      "dengeli_dogruluk_tum_goruntu": 0.8641146865944792,
+      "risk": "düşük",
+      "not": ""
+    }
+  ],
+  "ozellikler": [
+    "tum_gri_ortalama",
+    "tum_gri_std",
+    "tum_koyu_disi_oran",
+    "tum_acik_oran",
+    "tum_kirmizi",
+    "tum_yesil",
+    "tum_mavi",
+    "tum_doygunluk",
+    "kenar_gri_ortalama",
+    "kenar_gri_std",
+    "kenar_koyu_disi_oran",
+    "kenar_acik_oran",
+    "kenar_kirmizi",
+    "kenar_yesil",
+    "kenar_mavi",
+    "kenar_doygunluk"
+  ],
+  "uyarilar": [],
+  "yorum": [
+    "Yalnızca görüntünün DÖRT KÖŞESİNİN (arka plan) genel parlaklık/renk sayılarıyla çalışan basit bir program dengeli doğrulukta %31.2 elde etti (şans düzeyi %14.3). Kısayol riski: orta.",
+    "Tüm görüntünün sayılarıyla (yaprak dahil) %38.7: bu kısmen meşru olabilir (hastalıklı yaprak gerçekten daha sarı/kahverengidir), yalnızca bilgi içindir."
+  ],
+  "oturum_analizi": {
+    "tarihi_olan_goruntu": 927,
+    "toplam": 997,
+    "aylar_sinif_bazli": {
+      "Azot eksikliği": {
+        "2022-08": 53
+      },
+      "Azot ve magnezyum eksikliği": {
+        "2022-08": 24
+      },
+      "Azot ve potasyum eksikliği": {
+        "2022-08": 386
+      },
+      "Külleme hastalığı": {
+        "2022-08": 50
+      },
+      "Potasyum eksikliği": {
+        "2022-08": 293
+      },
+      "Potasyum ve magnezyum eksikliği": {
+        "2022-08": 38
+      },
+      "Sağlıklı kış kabağı yaprağı": {
+        "2022-08": 83
+      }
+    },
+    "metadata_eksik_oran_sinif_bazli": {
+      "Azot eksikliği": 0.13114754098360656,
+      "Azot ve magnezyum eksikliği": 0.42857142857142855,
+      "Azot ve potasyum eksikliği": 0.0,
+      "Külleme hastalığı": 0.3670886075949367,
+      "Potasyum eksikliği": 0.0,
+      "Potasyum ve magnezyum eksikliği": 0.2830188679245283,
+      "Sağlıklı kış kabağı yaprağı": 0.0
+    },
+    "ayrik_donemli_ciftler": [],
+    "metadata_eksikligi_sinifa_bagli": true
+  }
+}

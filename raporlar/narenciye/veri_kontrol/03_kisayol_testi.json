@@ -1,0 +1,138 @@
+{
+  "genel": {
+    "ornek_sayisi": 568,
+    "sinif_sayisi": 4,
+    "sans_duzeyi": 0.25,
+    "cogunluk_sinifi_orani": 0.3345070422535211,
+    "kenar": {
+      "dogruluk": 0.7588028169014085,
+      "dengeli_dogruluk": 0.7853793582765456,
+      "fark": 0.5353793582765456,
+      "risk": "yüksek"
+    },
+    "tum_goruntu": {
+      "dogruluk": 0.778169014084507,
+      "dengeli_dogruluk": 0.7973755257244426,
+      "fark": 0.5473755257244426,
+      "risk": "yüksek"
+    },
+    "dengeli_dogruluk": 0.7853793582765456,
+    "fark": 0.5353793582765456,
+    "risk": "yüksek",
+    "grup_duyarli": true
+  },
+  "sinif_bazli": [
+    {
+      "sinif": "Narenciye kanseri",
+      "destek": 162,
+      "recall_yalniz_kenar_sayilariyla": 0.9691358024691358
+    },
+    {
+      "sinif": "Narenciye siyah lekesi",
+      "destek": 158,
+      "recall_yalniz_kenar_sayilariyla": 0.7088607594936709
+    },
+    {
+      "sinif": "Narenciye yeşillenme hastalığı (HLB)",
+      "destek": 190,
+      "recall_yalniz_kenar_sayilariyla": 0.5842105263157895
+    },
+    {
+      "sinif": "Sağlıklı narenciye yaprağı",
+      "destek": 58,
+      "recall_yalniz_kenar_sayilariyla": 0.8793103448275862
+    }
+  ],
+  "yuksek_riskli_cift_sayisi": 5,
+  "en_ayrisan_ciftler": [
+    {
+      "sinif_a": "Narenciye siyah lekesi",
+      "sinif_b": "Sağlıklı narenciye yaprağı",
+      "n_a": 158,
+      "n_b": 58,
+      "dengeli_dogruluk": 0.9827586206896552,
+      "dengeli_dogruluk_tum_goruntu": 0.8962243561763421,
+      "risk": "yüksek",
+      "not": ""
+    },
+    {
+      "sinif_a": "Narenciye kanseri",
+      "sinif_b": "Narenciye siyah lekesi",
+      "n_a": 162,
+      "n_b": 158,
+      "dengeli_dogruluk": 0.9718315361775278,
+      "dengeli_dogruluk_tum_goruntu": 0.8900218784185029,
+      "risk": "yüksek",
+      "not": ""
+    },
+    {
+      "sinif_a": "Narenciye kanseri",
+      "sinif_b": "Narenciye yeşillenme hastalığı (HLB)",
+      "n_a": 162,
+      "n_b": 190,
+      "dengeli_dogruluk": 0.9613385315139701,
+      "dengeli_dogruluk_tum_goruntu": 0.9055230669265757,
+      "risk": "yüksek",
+      "not": ""
+    },
+    {
+      "sinif_a": "Narenciye kanseri",
+      "sinif_b": "Sağlıklı narenciye yaprağı",
+      "n_a": 162,
+      "n_b": 58,
+      "dengeli_dogruluk": 0.9476372924648787,
+      "dengeli_dogruluk_tum_goruntu": 0.9562579821200511,
+      "risk": "yüksek",
+      "not": ""
+    },
+    {
+      "sinif_a": "Narenciye yeşillenme hastalığı (HLB)",
+      "sinif_b": "Sağlıklı narenciye yaprağı",
+      "n_a": 190,
+      "n_b": 58,
+      "dengeli_dogruluk": 0.9200544464609801,
+      "dengeli_dogruluk_tum_goruntu": 0.9205081669691471,
+      "risk": "yüksek",
+      "not": ""
+    },
+    {
+      "sinif_a": "Narenciye siyah lekesi",
+      "sinif_b": "Narenciye yeşillenme hastalığı (HLB)",
+      "n_a": 158,
+      "n_b": 190,
+      "dengeli_dogruluk": 0.6433710859427049,
+      "dengeli_dogruluk_tum_goruntu": 0.7818454363757494,
+      "risk": "düşük",
+      "not": ""
+    }
+  ],
+  "ozellikler": [
+    "tum_gri_ortalama",
+    "tum_gri_std",
+    "tum_koyu_disi_oran",
+    "tum_acik_oran",
+    "tum_kirmizi",
+    "tum_yesil",
+    "tum_mavi",
+    "tum_doygunluk",
+    "kenar_gri_ortalama",
+    "kenar_gri_std",
+    "kenar_koyu_disi_oran",
+    "kenar_acik_oran",
+    "kenar_kirmizi",
+    "kenar_yesil",
+    "kenar_mavi",
+    "kenar_doygunluk"
+  ],
+  "uyarilar": [],
+  "yorum": [
+    "Yalnızca görüntünün DÖRT KÖŞESİNİN (arka plan) genel parlaklık/renk sayılarıyla çalışan basit bir program dengeli doğrulukta %78.5 elde etti (şans düzeyi %25.0). Kısayol riski: yüksek.",
+    "Tüm görüntünün sayılarıyla (yaprak dahil) %79.7: bu kısmen meşru olabilir (hastalıklı yaprak gerçekten daha sarı/kahverengidir), yalnızca bilgi içindir.",
+    "Yalnızca arka plan sayılarıyla %90 ve üzeri ayrışan sınıf çiftleri var: Narenciye siyah lekesi/Sağlıklı narenciye yaprağı (%98), Narenciye kanseri/Narenciye siyah lekesi (%97), Narenciye kanseri/Narenciye yeşillenme hastalığı (HLB) (%96). Bu çiftlerde yüksek model doğruluğu hastalık/zararlı bilgisinden değil çekim koşulundan gelebilir."
+  ],
+  "oturum_analizi": {
+    "tarihi_olan_goruntu": 0,
+    "toplam": 568,
+    "not": "EXIF çekim tarihi yok; oturum analizi yapılamadı."
+  }
+}

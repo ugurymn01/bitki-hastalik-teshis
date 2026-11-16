@@ -1,0 +1,32 @@
+{
+    "test_goruntu_sayisi": 111,
+    "test_dogrulugu_guven_araligi95": [
+        0.6595960024532777,
+        0.8193245280861785
+    ],
+    "otomatik_sonuc_dogrulugu_guven_araligi95": [
+        0.7780706171586962,
+        0.9243577121212803
+    ],
+    "test_dogrulugu": 0.7477477477477478,
+    "weighted_f1": 0.7326117376827316,
+    "guven_esigi": 0.7,
+    "otomatik_sonuc_sayisi": 83,
+    "otomatik_sonuc_orani": 0.7477477477477478,
+    "otomatik_sonuc_dogrulugu": 0.8674698795180723,
+    "incelemeye_giden": 28,
+    "otomatikten_gecen_yanlis": 11,
+    "yuksek_guvenli_yanlis_sayisi": 11,
+    "model": "resnet18",
+    "plant_id": "domates",
+    "model_surumu": "v20261021-172444-ilk-model",
+    "grup_bazli_test_dogrulugu": 0.7477477477477478,
+    "test_grup_sayisi": 111,
+    "zayif_destekli_siniflar": [
+        "Yaprak piresi ve akar zararı",
+        "Potasyum eksikliği",
+        "Azot eksikliği",
+        "Azot ve potasyum eksikliği"
+    ],
+    "degerlendirme_zamani": "2026-10-21T17:30:47"
+}

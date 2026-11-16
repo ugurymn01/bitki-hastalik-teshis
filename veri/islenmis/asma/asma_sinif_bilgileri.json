@@ -1,0 +1,20 @@
+{
+    "sinif_listesi": [
+        "asma_kullemesi",
+        "asma_mildiyosu",
+        "bakteriyel_yaprak_lekesi",
+        "saglikli_yaprak"
+    ],
+    "sinif_indeksleri": {
+        "asma_kullemesi": 0,
+        "asma_mildiyosu": 1,
+        "bakteriyel_yaprak_lekesi": 2,
+        "saglikli_yaprak": 3
+    },
+    "turkce_sinif_adlari": {
+        "asma_kullemesi": "Asma Küllemesi",
+        "asma_mildiyosu": "Asma Mildiyösü",
+        "bakteriyel_yaprak_lekesi": "Bakteriyel Yaprak Lekesi",
+        "saglikli_yaprak": "Sağlıklı Yaprak"
+    }
+}

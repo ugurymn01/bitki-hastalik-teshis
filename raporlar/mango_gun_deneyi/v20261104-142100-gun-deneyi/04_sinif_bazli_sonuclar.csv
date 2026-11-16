@@ -1,0 +1,9 @@
+﻿sinif_indeksi,turkce_sinif,destek,dogru,duyarlilik_recall,recall_alt_sinir95,recall_ust_sinir95,kesinlik_precision,uyari
+0,Sağlıklı mango yaprağı,0,0,,,,0.0,
+1,Antraknoz,46,46,1.0,0.9229238226702192,1.0,0.8214285714285714,
+2,Bakteriyel kanser,0,0,,,,0.0,
+3,Yaprak kesici böcek (cutting weevil),0,0,,,,,
+4,Sürgün kuruması (die back),112,110,0.9821428571428571,0.9372182734379789,0.9950892913746617,0.7142857142857143,
+5,Gal sineği (gall midge),0,0,,,,0.0,
+6,Külleme,178,76,0.42696629213483145,0.35659804433209136,0.5004203716959242,0.3619047619047619,
+7,Is küfü,209,1,0.004784688995215311,0.0008450932561194467,0.02660066922640277,0.01818181818181818,

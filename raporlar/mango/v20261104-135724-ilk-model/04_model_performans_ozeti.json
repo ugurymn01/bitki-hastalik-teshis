@@ -1,0 +1,75 @@
+{
+    "test_goruntu_sayisi": 599,
+    "test_dogrulugu_guven_araligi95": [
+        0.9829568263438409,
+        0.9974002027662936
+    ],
+    "otomatik_sonuc_dogrulugu_guven_araligi95": [
+        0.9829568263438409,
+        0.9974002027662936
+    ],
+    "test_dogrulugu": 0.993322203672788,
+    "weighted_f1": 0.9933427595717045,
+    "guven_esigi": 0.5,
+    "deneysel_sinif_tahmini_sayisi": 0,
+    "otomatik_sonuc_sayisi": 599,
+    "otomatik_sonuc_orani": 1.0,
+    "otomatik_sonuc_dogrulugu": 0.993322203672788,
+    "incelemeye_giden": 0,
+    "otomatikten_gecen_yanlis": 4,
+    "yuksek_guvenli_yanlis_sayisi": 4,
+    "kategori_bazli": [
+        {
+            "kategori": "saglikli",
+            "kategori_adi": "Sağlıklı",
+            "sinif_sayisi": 1,
+            "destek": 75,
+            "tam_sinif_dogru": 75,
+            "tam_sinif_dogruluk": 1.0,
+            "tam_sinif_alt_sinir95": 0.9512744540953,
+            "tam_sinif_ust_sinir95": 1.0,
+            "tur_dogru": 75,
+            "tur_dogruluk": 1.0,
+            "tur_alt_sinir95": 0.9512744540953,
+            "tur_ust_sinir95": 1.0,
+            "uyari": ""
+        },
+        {
+            "kategori": "zararli",
+            "kategori_adi": "Zararlı (böcek/akar)",
+            "sinif_sayisi": 2,
+            "destek": 149,
+            "tam_sinif_dogru": 147,
+            "tam_sinif_dogruluk": 0.9865771812080537,
+            "tam_sinif_alt_sinir95": 0.9523832914798118,
+            "tam_sinif_ust_sinir95": 0.9963113047557681,
+            "tur_dogru": 147,
+            "tur_dogruluk": 0.9865771812080537,
+            "tur_alt_sinir95": 0.9523832914798118,
+            "tur_ust_sinir95": 0.9963113047557681,
+            "uyari": ""
+        },
+        {
+            "kategori": "hastalik",
+            "kategori_adi": "Hastalık",
+            "sinif_sayisi": 5,
+            "destek": 375,
+            "tam_sinif_dogru": 373,
+            "tam_sinif_dogruluk": 0.9946666666666667,
+            "tam_sinif_alt_sinir95": 0.9807648938402583,
+            "tam_sinif_ust_sinir95": 0.9985362177588902,
+            "tur_dogru": 375,
+            "tur_dogruluk": 1.0,
+            "tur_alt_sinir95": 0.9898596141500828,
+            "tur_ust_sinir95": 1.0,
+            "uyari": ""
+        }
+    ],
+    "model": "resnet18",
+    "plant_id": "mango",
+    "model_surumu": "v20261104-135724-ilk-model",
+    "grup_bazli_test_dogrulugu": 0.9941860465116279,
+    "test_grup_sayisi": 516,
+    "zayif_destekli_siniflar": [],
+    "degerlendirme_zamani": "2026-11-04T14:10:31"
+}

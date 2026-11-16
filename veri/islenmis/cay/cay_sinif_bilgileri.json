@@ -1,0 +1,38 @@
+{
+    "sinif_listesi": [
+        "healthy_leaf",
+        "tea_algal_leaf_spot",
+        "brown_blight",
+        "gray_blight",
+        "helopeltis",
+        "red_spider",
+        "green_mirid_bug"
+    ],
+    "sinif_indeksleri": {
+        "healthy_leaf": 0,
+        "tea_algal_leaf_spot": 1,
+        "brown_blight": 2,
+        "gray_blight": 3,
+        "helopeltis": 4,
+        "red_spider": 5,
+        "green_mirid_bug": 6
+    },
+    "turkce_sinif_adlari": {
+        "healthy_leaf": "Sağlıklı çay yaprağı",
+        "tea_algal_leaf_spot": "Alg yaprak lekesi (tea algal leaf spot)",
+        "brown_blight": "Kahverengi yanıklık (brown blight)",
+        "gray_blight": "Gri yanıklık (gray blight)",
+        "helopeltis": "Helopeltis (çay sivrisinek böceği)",
+        "red_spider": "Kırmızı örümcek akarı (red spider)",
+        "green_mirid_bug": "Yeşil mirid böceği (green mirid bug)"
+    },
+    "kategoriler": {
+        "healthy_leaf": "saglikli",
+        "tea_algal_leaf_spot": "hastalik",
+        "brown_blight": "hastalik",
+        "gray_blight": "hastalik",
+        "helopeltis": "zararli",
+        "red_spider": "zararli",
+        "green_mirid_bug": "zararli"
+    }
+}

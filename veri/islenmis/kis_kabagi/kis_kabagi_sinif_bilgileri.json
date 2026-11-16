@@ -1,0 +1,38 @@
+{
+    "sinif_listesi": [
+        "healthy",
+        "k",
+        "k_mg",
+        "n",
+        "n_k",
+        "n_mg",
+        "pm"
+    ],
+    "sinif_indeksleri": {
+        "healthy": 0,
+        "k": 1,
+        "k_mg": 2,
+        "n": 3,
+        "n_k": 4,
+        "n_mg": 5,
+        "pm": 6
+    },
+    "turkce_sinif_adlari": {
+        "healthy": "Sağlıklı kış kabağı yaprağı",
+        "k": "Potasyum eksikliği",
+        "k_mg": "Potasyum ve magnezyum eksikliği",
+        "n": "Azot eksikliği",
+        "n_k": "Azot ve potasyum eksikliği",
+        "n_mg": "Azot ve magnezyum eksikliği",
+        "pm": "Külleme hastalığı"
+    },
+    "kategoriler": {
+        "healthy": "saglikli",
+        "k": "besin_eksikligi",
+        "k_mg": "besin_eksikligi",
+        "n": "besin_eksikligi",
+        "n_k": "besin_eksikligi",
+        "n_mg": "besin_eksikligi",
+        "pm": "hastalik"
+    }
+}

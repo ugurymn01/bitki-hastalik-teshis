@@ -1,0 +1,42 @@
+{
+    "sinif_listesi": [
+        "healthy",
+        "anthracnose",
+        "bacterial_canker",
+        "cutting_weevil",
+        "die_back",
+        "gall_midge",
+        "powdery_mildew",
+        "sooty_mould"
+    ],
+    "sinif_indeksleri": {
+        "healthy": 0,
+        "anthracnose": 1,
+        "bacterial_canker": 2,
+        "cutting_weevil": 3,
+        "die_back": 4,
+        "gall_midge": 5,
+        "powdery_mildew": 6,
+        "sooty_mould": 7
+    },
+    "turkce_sinif_adlari": {
+        "healthy": "Sağlıklı mango yaprağı",
+        "anthracnose": "Antraknoz",
+        "bacterial_canker": "Bakteriyel kanser",
+        "cutting_weevil": "Yaprak kesici böcek (cutting weevil)",
+        "die_back": "Sürgün kuruması (die back)",
+        "gall_midge": "Gal sineği (gall midge)",
+        "powdery_mildew": "Külleme",
+        "sooty_mould": "Is küfü"
+    },
+    "kategoriler": {
+        "healthy": "saglikli",
+        "anthracnose": "hastalik",
+        "bacterial_canker": "hastalik",
+        "cutting_weevil": "zararli",
+        "die_back": "hastalik",
+        "gall_midge": "zararli",
+        "powdery_mildew": "hastalik",
+        "sooty_mould": "hastalik"
+    }
+}

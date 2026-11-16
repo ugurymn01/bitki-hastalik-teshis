@@ -1,0 +1,50 @@
+{
+    "bitki": "Mango gün bazlı doğrulama DENEYİ (kullanılmaz)",
+    "plant_id": "mango_gun_deneyi",
+    "toplam_goruntu": 4000,
+    "toplam_sinif": 8,
+    "toplam_benzerlik_grubu": 2432,
+    "birden_fazla_goruntulu_grup": 706,
+    "en_buyuk_grup": 48,
+    "bolum_sayilari": {
+        "egitim": 2935,
+        "test": 545,
+        "dogrulama": 520
+    },
+    "goruntu_boyutu": 224,
+    "on_isleme": {
+        "crop_leaf": false,
+        "pad_to_square": true,
+        "pad_color": [
+            0,
+            0,
+            0
+        ],
+        "leaf_saturation_threshold": 30,
+        "leaf_margin_ratio": 0.08,
+        "leaf_max_side": 600
+    },
+    "artirma": {
+        "horizontal_flip": true,
+        "vertical_flip": false,
+        "rotation_degrees": 0,
+        "color_jitter": false
+    },
+    "uyarilar": [
+        "'test' bölümünde örneği olmayan sınıf indeksleri: [0, 2, 3, 5]",
+        "2 yakın görüntü çiftinin etiketleri farklı (olası etiket çelişkisi)."
+    ],
+    "yakin_komsu_kontrolu": {
+        "yakin_cift_sayisi": 0,
+        "etkilenen_goruntu_sayisi": 0,
+        "bolum_ciftleri": {},
+        "test_goruntusu_etkilenen": 0,
+        "dhash_esigi": 4,
+        "phash_esigi": 8,
+        "embedding_esigi": 0.97,
+        "farkli_sinifli_yakin_cift": 2,
+        "test_goruntu_sayisi": 545,
+        "politika": "error"
+    },
+    "olusturma": "2026-11-04T14:21:21"
+}

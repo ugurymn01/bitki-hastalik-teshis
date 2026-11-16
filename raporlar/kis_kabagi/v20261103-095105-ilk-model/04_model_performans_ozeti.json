@@ -1,0 +1,81 @@
+{
+    "test_goruntu_sayisi": 149,
+    "test_dogrulugu_guven_araligi95": [
+        0.5373897256618678,
+        0.6916055217053412
+    ],
+    "otomatik_sonuc_dogrulugu_guven_araligi95": [
+        0.6230710799856808,
+        0.8448308477702616
+    ],
+    "test_dogrulugu": 0.6174496644295302,
+    "weighted_f1": 0.6156086604131038,
+    "guven_esigi": 0.7,
+    "deneysel_sinif_tahmini_sayisi": 24,
+    "otomatik_sonuc_sayisi": 56,
+    "otomatik_sonuc_orani": 0.37583892617449666,
+    "otomatik_sonuc_dogrulugu": 0.75,
+    "incelemeye_giden": 93,
+    "otomatikten_gecen_yanlis": 14,
+    "yuksek_guvenli_yanlis_sayisi": 15,
+    "kategori_bazli": [
+        {
+            "kategori": "saglikli",
+            "kategori_adi": "Sağlıklı",
+            "sinif_sayisi": 1,
+            "destek": 12,
+            "tam_sinif_dogru": 5,
+            "tam_sinif_dogruluk": 0.4166666666666667,
+            "tam_sinif_alt_sinir95": 0.19325746190524656,
+            "tam_sinif_ust_sinir95": 0.6804926643446272,
+            "tur_dogru": 5,
+            "tur_dogruluk": 0.4166666666666667,
+            "tur_alt_sinir95": 0.19325746190524656,
+            "tur_ust_sinir95": 0.6804926643446272,
+            "uyari": "destek < 20: sonuç zayıf"
+        },
+        {
+            "kategori": "besin_eksikligi",
+            "kategori_adi": "Besin eksikliği",
+            "sinif_sayisi": 5,
+            "destek": 125,
+            "tam_sinif_dogru": 77,
+            "tam_sinif_dogruluk": 0.616,
+            "tam_sinif_alt_sinir95": 0.5284885300554436,
+            "tam_sinif_ust_sinir95": 0.6965940519677538,
+            "tur_dogru": 110,
+            "tur_dogruluk": 0.88,
+            "tur_alt_sinir95": 0.8114247249397563,
+            "tur_ust_sinir95": 0.9259147678948562,
+            "uyari": ""
+        },
+        {
+            "kategori": "hastalik",
+            "kategori_adi": "Hastalık",
+            "sinif_sayisi": 1,
+            "destek": 12,
+            "tam_sinif_dogru": 10,
+            "tam_sinif_dogruluk": 0.8333333333333334,
+            "tam_sinif_alt_sinir95": 0.5519636426153274,
+            "tam_sinif_ust_sinir95": 0.9530358523851776,
+            "tur_dogru": 10,
+            "tur_dogruluk": 0.8333333333333334,
+            "tur_alt_sinir95": 0.5519636426153274,
+            "tur_ust_sinir95": 0.9530358523851776,
+            "uyari": "destek < 20: sonuç zayıf"
+        }
+    ],
+    "model": "resnet18",
+    "plant_id": "kis_kabagi",
+    "model_surumu": "v20261103-095105-ilk-model",
+    "grup_bazli_test_dogrulugu": 0.6174496644295302,
+    "test_grup_sayisi": 149,
+    "zayif_destekli_siniflar": [
+        "Sağlıklı kış kabağı yaprağı",
+        "Potasyum ve magnezyum eksikliği",
+        "Azot eksikliği",
+        "Azot ve magnezyum eksikliği",
+        "Külleme hastalığı"
+    ],
+    "degerlendirme_zamani": "2026-11-03T14:32:52"
+}

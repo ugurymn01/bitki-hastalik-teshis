@@ -1,0 +1,98 @@
+{
+    "test_goruntu_sayisi": 116,
+    "test_dogrulugu_guven_araligi95": [
+        0.4952203383358904,
+        0.6716666191146108
+    ],
+    "otomatik_sonuc_dogrulugu_guven_araligi95": [
+        0.6224802241287064,
+        0.8932411343356381
+    ],
+    "test_dogrulugu": 0.5862068965517241,
+    "weighted_f1": 0.5815367243064685,
+    "guven_esigi": 0.7,
+    "deneysel_sinif_tahmini_sayisi": 26,
+    "otomatik_sonuc_sayisi": 33,
+    "otomatik_sonuc_orani": 0.28448275862068967,
+    "otomatik_sonuc_dogrulugu": 0.7878787878787878,
+    "incelemeye_giden": 83,
+    "otomatikten_gecen_yanlis": 7,
+    "yuksek_guvenli_yanlis_sayisi": 8,
+    "kategori_bazli": [
+        {
+            "kategori": "saglikli",
+            "kategori_adi": "Sağlıklı",
+            "sinif_sayisi": 1,
+            "destek": 27,
+            "tam_sinif_dogru": 22,
+            "tam_sinif_dogruluk": 0.8148148148148148,
+            "tam_sinif_alt_sinir95": 0.6330094349480825,
+            "tam_sinif_ust_sinir95": 0.9181941342571468,
+            "tur_dogru": 22,
+            "tur_dogruluk": 0.8148148148148148,
+            "tur_alt_sinir95": 0.6330094349480825,
+            "tur_ust_sinir95": 0.9181941342571468,
+            "uyari": ""
+        },
+        {
+            "kategori": "zararli",
+            "kategori_adi": "Zararlı (böcek/akar)",
+            "sinif_sayisi": 1,
+            "destek": 5,
+            "tam_sinif_dogru": 5,
+            "tam_sinif_dogruluk": 1.0,
+            "tam_sinif_alt_sinir95": 0.5655085052479191,
+            "tam_sinif_ust_sinir95": 1.0,
+            "tur_dogru": 5,
+            "tur_dogruluk": 1.0,
+            "tur_alt_sinir95": 0.5655085052479191,
+            "tur_ust_sinir95": 1.0,
+            "uyari": "destek < 20: sonuç zayıf"
+        },
+        {
+            "kategori": "besin_eksikligi",
+            "kategori_adi": "Besin eksikliği",
+            "sinif_sayisi": 5,
+            "destek": 72,
+            "tam_sinif_dogru": 40,
+            "tam_sinif_dogruluk": 0.5555555555555556,
+            "tam_sinif_alt_sinir95": 0.44087185773467513,
+            "tam_sinif_ust_sinir95": 0.6646111489529475,
+            "tur_dogru": 58,
+            "tur_dogruluk": 0.8055555555555556,
+            "tur_alt_sinir95": 0.6996702472161007,
+            "tur_ust_sinir95": 0.8804862895658236,
+            "uyari": ""
+        },
+        {
+            "kategori": "hastalik",
+            "kategori_adi": "Hastalık",
+            "sinif_sayisi": 2,
+            "destek": 12,
+            "tam_sinif_dogru": 1,
+            "tam_sinif_dogruluk": 0.08333333333333333,
+            "tam_sinif_alt_sinir95": 0.014864709450773478,
+            "tam_sinif_ust_sinir95": 0.35388592179859524,
+            "tur_dogru": 6,
+            "tur_dogruluk": 0.5,
+            "tur_alt_sinir95": 0.2537781703934222,
+            "tur_ust_sinir95": 0.7462218296065778,
+            "uyari": "destek < 20: sonuç zayıf"
+        }
+    ],
+    "model": "resnet18",
+    "plant_id": "kudret_nari",
+    "model_surumu": "v20261103-165856-ilk-model",
+    "grup_bazli_test_dogrulugu": 0.5862068965517241,
+    "test_grup_sayisi": 116,
+    "zayif_destekli_siniflar": [
+        "Mildiyö hastalığı",
+        "Yaprak piresi zararı",
+        "Potasyum eksikliği",
+        "Potasyum ve magnezyum eksikliği",
+        "Yaprak lekesi hastalığı",
+        "Azot ve potasyum eksikliği",
+        "Azot ve magnezyum eksikliği"
+    ],
+    "degerlendirme_zamani": "2026-11-03T17:03:10"
+}

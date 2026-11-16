@@ -1,0 +1,5 @@
+﻿sinif_indeksi,turkce_sinif,destek,dogru,duyarlilik_recall,recall_alt_sinir95,recall_ust_sinir95,kesinlik_precision,uyari
+0,Narenciye siyah lekesi,2,0,0.0,0.0,0.6576280471103807,0.0,destek < 20: bu sınıfın sonucu istatistiksel olarak zayıf
+1,Narenciye kanseri,0,0,,,,0.0,
+2,Narenciye yeşillenme hastalığı (HLB),0,0,,,,0.0,
+3,Sağlıklı narenciye yaprağı,426,243,0.5704225352112676,0.5229916050273616,0.6165946983923166,1.0,

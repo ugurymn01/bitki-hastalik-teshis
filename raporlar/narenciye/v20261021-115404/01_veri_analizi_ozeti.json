@@ -1,0 +1,35 @@
+{
+    "bitki": "Narenciye Yaprağı Hastalıkları",
+    "plant_id": "narenciye",
+    "toplam_goruntu": 594,
+    "toplam_sinif": 4,
+    "toplam_benzerlik_grubu": 586,
+    "birden_fazla_goruntulu_grup": 7,
+    "en_buyuk_grup": 3,
+    "bolum_sayilari": {
+        "egitim": 415,
+        "dogrulama": 91,
+        "test": 88
+    },
+    "goruntu_boyutu": 224,
+    "on_isleme": {
+        "crop_leaf": false,
+        "pad_to_square": false,
+        "pad_color": [
+            255,
+            255,
+            255
+        ],
+        "leaf_saturation_threshold": 30,
+        "leaf_margin_ratio": 0.08,
+        "leaf_max_side": 600
+    },
+    "artirma": {
+        "horizontal_flip": true,
+        "vertical_flip": false,
+        "rotation_degrees": 0,
+        "color_jitter": false
+    },
+    "uyarilar": [],
+    "olusturma": "2026-10-21T11:54:04"
+}

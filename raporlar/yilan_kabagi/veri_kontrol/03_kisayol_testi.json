@@ -1,0 +1,196 @@
+{
+  "genel": {
+    "ornek_sayisi": 456,
+    "sinif_sayisi": 5,
+    "sans_duzeyi": 0.2,
+    "cogunluk_sinifi_orani": 0.4517543859649123,
+    "kenar": {
+      "dogruluk": 0.48026315789473684,
+      "dengeli_dogruluk": 0.5032750380808149,
+      "fark": 0.30327503808081485,
+      "risk": "yüksek"
+    },
+    "tum_goruntu": {
+      "dogruluk": 0.5087719298245614,
+      "dengeli_dogruluk": 0.5306024650798582,
+      "fark": 0.3306024650798582,
+      "risk": "yüksek"
+    },
+    "dengeli_dogruluk": 0.5032750380808149,
+    "fark": 0.30327503808081485,
+    "risk": "yüksek",
+    "grup_duyarli": true
+  },
+  "sinif_bazli": [
+    {
+      "sinif": "Azot eksikliği",
+      "destek": 102,
+      "recall_yalniz_kenar_sayilariyla": 0.46078431372549017
+    },
+    {
+      "sinif": "Azot ve potasyum eksikliği",
+      "destek": 206,
+      "recall_yalniz_kenar_sayilariyla": 0.45145631067961167
+    },
+    {
+      "sinif": "Potasyum eksikliği",
+      "destek": 56,
+      "recall_yalniz_kenar_sayilariyla": 0.75
+    },
+    {
+      "sinif": "Sağlıklı yılan kabağı yaprağı",
+      "destek": 59,
+      "recall_yalniz_kenar_sayilariyla": 0.3389830508474576
+    },
+    {
+      "sinif": "Yaprak lekesi hastalığı",
+      "destek": 33,
+      "recall_yalniz_kenar_sayilariyla": 0.5151515151515151
+    }
+  ],
+  "yuksek_riskli_cift_sayisi": 1,
+  "en_ayrisan_ciftler": [
+    {
+      "sinif_a": "Potasyum eksikliği",
+      "sinif_b": "Yaprak lekesi hastalığı",
+      "n_a": 56,
+      "n_b": 33,
+      "dengeli_dogruluk": 0.9161255411255411,
+      "dengeli_dogruluk_tum_goruntu": 0.9580627705627706,
+      "risk": "yüksek",
+      "not": ""
+    },
+    {
+      "sinif_a": "Potasyum eksikliği",
+      "sinif_b": "Sağlıklı yılan kabağı yaprağı",
+      "n_a": 56,
+      "n_b": 59,
+      "dengeli_dogruluk": 0.8687953995157385,
+      "dengeli_dogruluk_tum_goruntu": 0.8348970944309928,
+      "risk": "orta",
+      "not": ""
+    },
+    {
+      "sinif_a": "Azot eksikliği",
+      "sinif_b": "Potasyum eksikliği",
+      "n_a": 102,
+      "n_b": 56,
+      "dengeli_dogruluk": 0.8625700280112045,
+      "dengeli_dogruluk_tum_goruntu": 0.853641456582633,
+      "risk": "orta",
+      "not": ""
+    },
+    {
+      "sinif_a": "Azot ve potasyum eksikliği",
+      "sinif_b": "Potasyum eksikliği",
+      "n_a": 206,
+      "n_b": 56,
+      "dengeli_dogruluk": 0.8418862690707352,
+      "dengeli_dogruluk_tum_goruntu": 0.7810332871012483,
+      "risk": "orta",
+      "not": ""
+    },
+    {
+      "sinif_a": "Sağlıklı yılan kabağı yaprağı",
+      "sinif_b": "Yaprak lekesi hastalığı",
+      "n_a": 59,
+      "n_b": 33,
+      "dengeli_dogruluk": 0.8176682074987159,
+      "dengeli_dogruluk_tum_goruntu": 0.8091936312275295,
+      "risk": "orta",
+      "not": ""
+    },
+    {
+      "sinif_a": "Azot eksikliği",
+      "sinif_b": "Yaprak lekesi hastalığı",
+      "n_a": 102,
+      "n_b": 33,
+      "dengeli_dogruluk": 0.8048128342245989,
+      "dengeli_dogruluk_tum_goruntu": 0.9349376114081996,
+      "risk": "orta",
+      "not": ""
+    },
+    {
+      "sinif_a": "Azot ve potasyum eksikliği",
+      "sinif_b": "Yaprak lekesi hastalığı",
+      "n_a": 206,
+      "n_b": 33,
+      "dengeli_dogruluk": 0.7999411591644602,
+      "dengeli_dogruluk_tum_goruntu": 0.9272580170638423,
+      "risk": "düşük",
+      "not": ""
+    },
+    {
+      "sinif_a": "Azot eksikliği",
+      "sinif_b": "Sağlıklı yılan kabağı yaprağı",
+      "n_a": 102,
+      "n_b": 59,
+      "dengeli_dogruluk": 0.6825357261548688,
+      "dengeli_dogruluk_tum_goruntu": 0.5902293120638086,
+      "risk": "düşük",
+      "not": ""
+    }
+  ],
+  "ozellikler": [
+    "tum_gri_ortalama",
+    "tum_gri_std",
+    "tum_koyu_disi_oran",
+    "tum_acik_oran",
+    "tum_kirmizi",
+    "tum_yesil",
+    "tum_mavi",
+    "tum_doygunluk",
+    "kenar_gri_ortalama",
+    "kenar_gri_std",
+    "kenar_koyu_disi_oran",
+    "kenar_acik_oran",
+    "kenar_kirmizi",
+    "kenar_yesil",
+    "kenar_mavi",
+    "kenar_doygunluk"
+  ],
+  "uyarilar": [],
+  "yorum": [
+    "Yalnızca görüntünün DÖRT KÖŞESİNİN (arka plan) genel parlaklık/renk sayılarıyla çalışan basit bir program dengeli doğrulukta %50.3 elde etti (şans düzeyi %20.0). Kısayol riski: yüksek.",
+    "Tüm görüntünün sayılarıyla (yaprak dahil) %53.1: bu kısmen meşru olabilir (hastalıklı yaprak gerçekten daha sarı/kahverengidir), yalnızca bilgi içindir.",
+    "Yalnızca arka plan sayılarıyla %90 ve üzeri ayrışan sınıf çiftleri var: Potasyum eksikliği/Yaprak lekesi hastalığı (%92). Bu çiftlerde yüksek model doğruluğu hastalık/zararlı bilgisinden değil çekim koşulundan gelebilir."
+  ],
+  "oturum_analizi": {
+    "tarihi_olan_goruntu": 382,
+    "toplam": 456,
+    "aylar_sinif_bazli": {
+      "Azot eksikliği": {
+        "2022-07": 81,
+        "2022-08": 4,
+        "2023-05": 17
+      },
+      "Azot ve potasyum eksikliği": {
+        "2022-07": 185,
+        "2022-08": 2,
+        "2023-05": 19
+      },
+      "Potasyum eksikliği": {
+        "2022-07": 1,
+        "2022-08": 3,
+        "2023-05": 26
+      },
+      "Sağlıklı yılan kabağı yaprağı": {
+        "2022-07": 24,
+        "2022-08": 5,
+        "2023-05": 4
+      },
+      "Yaprak lekesi hastalığı": {
+        "2022-08": 11
+      }
+    },
+    "metadata_eksik_oran_sinif_bazli": {
+      "Azot eksikliği": 0.0,
+      "Azot ve potasyum eksikliği": 0.0,
+      "Potasyum eksikliği": 0.4642857142857143,
+      "Sağlıklı yılan kabağı yaprağı": 0.4406779661016949,
+      "Yaprak lekesi hastalığı": 0.6666666666666666
+    },
+    "ayrik_donemli_ciftler": [],
+    "metadata_eksikligi_sinifa_bagli": true
+  }
+}

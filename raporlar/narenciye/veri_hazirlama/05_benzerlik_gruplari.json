@@ -1,0 +1,347 @@
+{
+  "plant_id": "narenciye",
+  "kaynak_klasor": "veri\\ham\\narenciye",
+  "olusturulma_zamani": "2026-10-21T11:33:15",
+  "algilama_yontemi": {
+    "dhash_esigi": 4,
+    "phash_esigi": 8,
+    "kural": "dHash uzaklığı ve pHash uzaklığı eşiklerin ikisini de sağlamalıdır."
+  },
+  "taranan_goruntu_sayisi": 1036,
+  "benzerlik_grubu_sayisi": 18,
+  "benzerlik_grubundaki_goruntu_sayisi": 40,
+  "farkli_sinif_etiketli_benzerlik_grubu_sayisi": 0,
+  "benzerlik_gruplari": [
+    {
+      "benzerlik_grubu": "near_0001",
+      "siniflar": [
+        "Black spot"
+      ],
+      "dosyalar": [
+        "veri\\ham\\narenciye\\Black spot\\b (50).png",
+        "veri\\ham\\narenciye\\Black spot\\b (56).png"
+      ]
+    },
+    {
+      "benzerlik_grubu": "near_0002",
+      "siniflar": [
+        "Black spot"
+      ],
+      "dosyalar": [
+        "veri\\ham\\narenciye\\Black spot\\b (58).png",
+        "veri\\ham\\narenciye\\Black spot\\b (74).png"
+      ]
+    },
+    {
+      "benzerlik_grubu": "near_0003",
+      "siniflar": [
+        "greening"
+      ],
+      "dosyalar": [
+        "veri\\ham\\narenciye\\greening\\g (100).png",
+        "veri\\ham\\narenciye\\greening\\g (108).png"
+      ]
+    },
+    {
+      "benzerlik_grubu": "near_0004",
+      "siniflar": [
+        "greening"
+      ],
+      "dosyalar": [
+        "veri\\ham\\narenciye\\greening\\g (118).png",
+        "veri\\ham\\narenciye\\greening\\g (125).png",
+        "veri\\ham\\narenciye\\greening\\g (140).png"
+      ]
+    },
+    {
+      "benzerlik_grubu": "near_0005",
+      "siniflar": [
+        "greening"
+      ],
+      "dosyalar": [
+        "veri\\ham\\narenciye\\greening\\g (163).png",
+        "veri\\ham\\narenciye\\greening\\g (169).png"
+      ]
+    },
+    {
+      "benzerlik_grubu": "near_0006",
+      "siniflar": [
+        "greening"
+      ],
+      "dosyalar": [
+        "veri\\ham\\narenciye\\greening\\g (165).png",
+        "veri\\ham\\narenciye\\greening\\g (171).png"
+      ]
+    },
+    {
+      "benzerlik_grubu": "near_0007",
+      "siniflar": [
+        "greening"
+      ],
+      "dosyalar": [
+        "veri\\ham\\narenciye\\greening\\g (78).png",
+        "veri\\ham\\narenciye\\greening\\g (85).png"
+      ]
+    },
+    {
+      "benzerlik_grubu": "near_0008",
+      "siniflar": [
+        "healthy"
+      ],
+      "dosyalar": [
+        "veri\\ham\\narenciye\\healthy\\h (10).jpg",
+        "veri\\ham\\narenciye\\healthy\\h (307).jpg",
+        "veri\\ham\\narenciye\\healthy\\h (415).jpg"
+      ]
+    },
+    {
+      "benzerlik_grubu": "near_0009",
+      "siniflar": [
+        "healthy"
+      ],
+      "dosyalar": [
+        "veri\\ham\\narenciye\\healthy\\h (121).jpg",
+        "veri\\ham\\narenciye\\healthy\\h (414).jpg"
+      ]
+    },
+    {
+      "benzerlik_grubu": "near_0010",
+      "siniflar": [
+        "healthy"
+      ],
+      "dosyalar": [
+        "veri\\ham\\narenciye\\healthy\\h (132).jpg",
+        "veri\\ham\\narenciye\\healthy\\h (134).jpg"
+      ]
+    },
+    {
+      "benzerlik_grubu": "near_0011",
+      "siniflar": [
+        "healthy"
+      ],
+      "dosyalar": [
+        "veri\\ham\\narenciye\\healthy\\h (136).jpg",
+        "veri\\ham\\narenciye\\healthy\\h (416).jpg"
+      ]
+    },
+    {
+      "benzerlik_grubu": "near_0012",
+      "siniflar": [
+        "healthy"
+      ],
+      "dosyalar": [
+        "veri\\ham\\narenciye\\healthy\\h (15).jpg",
+        "veri\\ham\\narenciye\\healthy\\h (173).jpg",
+        "veri\\ham\\narenciye\\healthy\\h (421).jpg"
+      ]
+    },
+    {
+      "benzerlik_grubu": "near_0013",
+      "siniflar": [
+        "healthy"
+      ],
+      "dosyalar": [
+        "veri\\ham\\narenciye\\healthy\\h (19).jpg",
+        "veri\\ham\\narenciye\\healthy\\h (373).jpg"
+      ]
+    },
+    {
+      "benzerlik_grubu": "near_0014",
+      "siniflar": [
+        "healthy"
+      ],
+      "dosyalar": [
+        "veri\\ham\\narenciye\\healthy\\h (210).jpg",
+        "veri\\ham\\narenciye\\healthy\\h (211).jpg",
+        "veri\\ham\\narenciye\\healthy\\h (425).jpg"
+      ]
+    },
+    {
+      "benzerlik_grubu": "near_0015",
+      "siniflar": [
+        "healthy"
+      ],
+      "dosyalar": [
+        "veri\\ham\\narenciye\\healthy\\h (222).jpg",
+        "veri\\ham\\narenciye\\healthy\\h (426).jpg"
+      ]
+    },
+    {
+      "benzerlik_grubu": "near_0016",
+      "siniflar": [
+        "healthy"
+      ],
+      "dosyalar": [
+        "veri\\ham\\narenciye\\healthy\\h (269).jpg",
+        "veri\\ham\\narenciye\\healthy\\h (271).jpg"
+      ]
+    },
+    {
+      "benzerlik_grubu": "near_0017",
+      "siniflar": [
+        "healthy"
+      ],
+      "dosyalar": [
+        "veri\\ham\\narenciye\\healthy\\h (405).jpg",
+        "veri\\ham\\narenciye\\healthy\\h (43).jpg"
+      ]
+    },
+    {
+      "benzerlik_grubu": "near_0018",
+      "siniflar": [
+        "healthy"
+      ],
+      "dosyalar": [
+        "veri\\ham\\narenciye\\healthy\\h (409).jpg",
+        "veri\\ham\\narenciye\\healthy\\h (80).jpg"
+      ]
+    }
+  ],
+  "farkli_sinif_etiketli_benzerlik_gruplari": [],
+  "aday_ciftler": [
+    {
+      "ilk_dosya_yolu": "veri\\ham\\narenciye\\Black spot\\b (50).png",
+      "ikinci_dosya_yolu": "veri\\ham\\narenciye\\Black spot\\b (56).png",
+      "dhash_uzakligi": 1,
+      "phash_uzakligi": 2
+    },
+    {
+      "ilk_dosya_yolu": "veri\\ham\\narenciye\\Black spot\\b (58).png",
+      "ikinci_dosya_yolu": "veri\\ham\\narenciye\\Black spot\\b (74).png",
+      "dhash_uzakligi": 1,
+      "phash_uzakligi": 6
+    },
+    {
+      "ilk_dosya_yolu": "veri\\ham\\narenciye\\greening\\g (100).png",
+      "ikinci_dosya_yolu": "veri\\ham\\narenciye\\greening\\g (108).png",
+      "dhash_uzakligi": 3,
+      "phash_uzakligi": 2
+    },
+    {
+      "ilk_dosya_yolu": "veri\\ham\\narenciye\\greening\\g (118).png",
+      "ikinci_dosya_yolu": "veri\\ham\\narenciye\\greening\\g (125).png",
+      "dhash_uzakligi": 4,
+      "phash_uzakligi": 0
+    },
+    {
+      "ilk_dosya_yolu": "veri\\ham\\narenciye\\greening\\g (125).png",
+      "ikinci_dosya_yolu": "veri\\ham\\narenciye\\greening\\g (140).png",
+      "dhash_uzakligi": 3,
+      "phash_uzakligi": 6
+    },
+    {
+      "ilk_dosya_yolu": "veri\\ham\\narenciye\\greening\\g (163).png",
+      "ikinci_dosya_yolu": "veri\\ham\\narenciye\\greening\\g (169).png",
+      "dhash_uzakligi": 3,
+      "phash_uzakligi": 4
+    },
+    {
+      "ilk_dosya_yolu": "veri\\ham\\narenciye\\greening\\g (165).png",
+      "ikinci_dosya_yolu": "veri\\ham\\narenciye\\greening\\g (171).png",
+      "dhash_uzakligi": 3,
+      "phash_uzakligi": 4
+    },
+    {
+      "ilk_dosya_yolu": "veri\\ham\\narenciye\\greening\\g (78).png",
+      "ikinci_dosya_yolu": "veri\\ham\\narenciye\\greening\\g (85).png",
+      "dhash_uzakligi": 2,
+      "phash_uzakligi": 4
+    },
+    {
+      "ilk_dosya_yolu": "veri\\ham\\narenciye\\healthy\\h (10).jpg",
+      "ikinci_dosya_yolu": "veri\\ham\\narenciye\\healthy\\h (307).jpg",
+      "dhash_uzakligi": 0,
+      "phash_uzakligi": 0
+    },
+    {
+      "ilk_dosya_yolu": "veri\\ham\\narenciye\\healthy\\h (10).jpg",
+      "ikinci_dosya_yolu": "veri\\ham\\narenciye\\healthy\\h (415).jpg",
+      "dhash_uzakligi": 3,
+      "phash_uzakligi": 8
+    },
+    {
+      "ilk_dosya_yolu": "veri\\ham\\narenciye\\healthy\\h (121).jpg",
+      "ikinci_dosya_yolu": "veri\\ham\\narenciye\\healthy\\h (414).jpg",
+      "dhash_uzakligi": 0,
+      "phash_uzakligi": 0
+    },
+    {
+      "ilk_dosya_yolu": "veri\\ham\\narenciye\\healthy\\h (132).jpg",
+      "ikinci_dosya_yolu": "veri\\ham\\narenciye\\healthy\\h (134).jpg",
+      "dhash_uzakligi": 0,
+      "phash_uzakligi": 2
+    },
+    {
+      "ilk_dosya_yolu": "veri\\ham\\narenciye\\healthy\\h (136).jpg",
+      "ikinci_dosya_yolu": "veri\\ham\\narenciye\\healthy\\h (416).jpg",
+      "dhash_uzakligi": 3,
+      "phash_uzakligi": 8
+    },
+    {
+      "ilk_dosya_yolu": "veri\\ham\\narenciye\\healthy\\h (15).jpg",
+      "ikinci_dosya_yolu": "veri\\ham\\narenciye\\healthy\\h (421).jpg",
+      "dhash_uzakligi": 4,
+      "phash_uzakligi": 8
+    },
+    {
+      "ilk_dosya_yolu": "veri\\ham\\narenciye\\healthy\\h (173).jpg",
+      "ikinci_dosya_yolu": "veri\\ham\\narenciye\\healthy\\h (421).jpg",
+      "dhash_uzakligi": 2,
+      "phash_uzakligi": 6
+    },
+    {
+      "ilk_dosya_yolu": "veri\\ham\\narenciye\\healthy\\h (19).jpg",
+      "ikinci_dosya_yolu": "veri\\ham\\narenciye\\healthy\\h (373).jpg",
+      "dhash_uzakligi": 0,
+      "phash_uzakligi": 0
+    },
+    {
+      "ilk_dosya_yolu": "veri\\ham\\narenciye\\healthy\\h (210).jpg",
+      "ikinci_dosya_yolu": "veri\\ham\\narenciye\\healthy\\h (211).jpg",
+      "dhash_uzakligi": 0,
+      "phash_uzakligi": 0
+    },
+    {
+      "ilk_dosya_yolu": "veri\\ham\\narenciye\\healthy\\h (210).jpg",
+      "ikinci_dosya_yolu": "veri\\ham\\narenciye\\healthy\\h (425).jpg",
+      "dhash_uzakligi": 0,
+      "phash_uzakligi": 0
+    },
+    {
+      "ilk_dosya_yolu": "veri\\ham\\narenciye\\healthy\\h (211).jpg",
+      "ikinci_dosya_yolu": "veri\\ham\\narenciye\\healthy\\h (425).jpg",
+      "dhash_uzakligi": 0,
+      "phash_uzakligi": 0
+    },
+    {
+      "ilk_dosya_yolu": "veri\\ham\\narenciye\\healthy\\h (222).jpg",
+      "ikinci_dosya_yolu": "veri\\ham\\narenciye\\healthy\\h (426).jpg",
+      "dhash_uzakligi": 0,
+      "phash_uzakligi": 0
+    },
+    {
+      "ilk_dosya_yolu": "veri\\ham\\narenciye\\healthy\\h (269).jpg",
+      "ikinci_dosya_yolu": "veri\\ham\\narenciye\\healthy\\h (271).jpg",
+      "dhash_uzakligi": 2,
+      "phash_uzakligi": 6
+    },
+    {
+      "ilk_dosya_yolu": "veri\\ham\\narenciye\\healthy\\h (307).jpg",
+      "ikinci_dosya_yolu": "veri\\ham\\narenciye\\healthy\\h (415).jpg",
+      "dhash_uzakligi": 3,
+      "phash_uzakligi": 8
+    },
+    {
+      "ilk_dosya_yolu": "veri\\ham\\narenciye\\healthy\\h (405).jpg",
+      "ikinci_dosya_yolu": "veri\\ham\\narenciye\\healthy\\h (43).jpg",
+      "dhash_uzakligi": 0,
+      "phash_uzakligi": 0
+    },
+    {
+      "ilk_dosya_yolu": "veri\\ham\\narenciye\\healthy\\h (409).jpg",
+      "ikinci_dosya_yolu": "veri\\ham\\narenciye\\healthy\\h (80).jpg",
+      "dhash_uzakligi": 0,
+      "phash_uzakligi": 0
+    }
+  ]
+}

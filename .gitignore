@@ -1,0 +1,24 @@
+# Python / ortam
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Ham ve hazır veri (çok büyük, GitHub'a konmaz; README.md "Veri" bölümüne bakın)
+veri/ham/
+veri/router/asma/
+veri/router/kahve/
+veri/router/diger_bilinmiyor/
+**/hazir_goruntuler/
+
+# Eğitilmiş modeller (toplam ~1 GB; README.md "Modeller" bölümüne bakın)
+modeller/
+*.pt
+*.pth
+demo_modelleri.zip
+
+# CLIP deneyinin gömme önbelleği (yeniden hesaplanabilir)
+deneyler/clip/onbellek/
+
+# Bölme CSV'leri, sınıf bilgisi JSON'ları, YAML'lar, raporlar ve model_registry.json repoda KALIR.

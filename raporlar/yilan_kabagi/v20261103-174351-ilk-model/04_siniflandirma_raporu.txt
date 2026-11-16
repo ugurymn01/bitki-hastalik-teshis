@@ -1,0 +1,11 @@
+                               precision    recall  f1-score   support
+
+Sağlıklı yılan kabağı yaprağı     0.1667    0.1111    0.1333         9
+           Potasyum eksikliği     1.0000    0.6250    0.7692         8
+      Yaprak lekesi hastalığı     0.7143    1.0000    0.8333         5
+               Azot eksikliği     0.6923    0.6000    0.6429        15
+   Azot ve potasyum eksikliği     0.6757    0.8065    0.7353        31
+
+                     accuracy                         0.6618        68
+                    macro avg     0.6498    0.6285    0.6228        68
+                 weighted avg     0.6530    0.6618    0.6464        68

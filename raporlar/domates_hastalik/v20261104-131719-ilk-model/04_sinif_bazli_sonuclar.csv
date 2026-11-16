@@ -1,0 +1,7 @@
+﻿sinif_indeksi,turkce_sinif,destek,dogru,duyarlilik_recall,recall_alt_sinir95,recall_ust_sinir95,kesinlik_precision,uyari
+0,Sağlıklı domates yaprağı,16,16,1.0,0.8063865817272802,1.0,1.0,destek < 20: bu sınıfın sonucu istatistiksel olarak zayıf
+1,Bakteriyel leke,16,13,0.8125,0.5699064013154177,0.9340852122641324,0.8125,destek < 20: bu sınıfın sonucu istatistiksel olarak zayıf
+2,Siyah küf,10,6,0.6,0.3126695474501864,0.8318224187964902,0.8571428571428571,destek < 20: bu sınıfın sonucu istatistiksel olarak zayıf
+3,Gri leke,12,6,0.5,0.2537781703934222,0.7462218296065778,0.46153846153846156,destek < 20: bu sınıfın sonucu istatistiksel olarak zayıf
+4,Geç yanıklık,15,13,0.8666666666666667,0.6211750079348376,0.9626395301086407,0.8125,destek < 20: bu sınıfın sonucu istatistiksel olarak zayıf
+5,Külleme,23,20,0.8695652173913043,0.678721020269818,0.954624234856553,0.8333333333333334,

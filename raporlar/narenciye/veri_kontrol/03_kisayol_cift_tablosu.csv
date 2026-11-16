@@ -1,0 +1,7 @@
+﻿sinif_a,sinif_b,n_a,n_b,dengeli_dogruluk,dengeli_dogruluk_tum_goruntu,risk,not
+Narenciye siyah lekesi,Sağlıklı narenciye yaprağı,158,58,0.9827586206896552,0.8962243561763421,yüksek,
+Narenciye kanseri,Narenciye siyah lekesi,162,158,0.9718315361775278,0.8900218784185029,yüksek,
+Narenciye kanseri,Narenciye yeşillenme hastalığı (HLB),162,190,0.9613385315139701,0.9055230669265757,yüksek,
+Narenciye kanseri,Sağlıklı narenciye yaprağı,162,58,0.9476372924648787,0.9562579821200511,yüksek,
+Narenciye yeşillenme hastalığı (HLB),Sağlıklı narenciye yaprağı,190,58,0.9200544464609801,0.9205081669691471,yüksek,
+Narenciye siyah lekesi,Narenciye yeşillenme hastalığı (HLB),158,190,0.6433710859427049,0.7818454363757494,düşük,

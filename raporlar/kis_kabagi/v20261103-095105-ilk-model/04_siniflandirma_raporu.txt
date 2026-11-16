@@ -1,0 +1,13 @@
+                                 precision    recall  f1-score   support
+
+    Sağlıklı kış kabağı yaprağı     0.3333    0.4167    0.3704        12
+             Potasyum eksikliği     0.6047    0.5909    0.5977        44
+Potasyum ve magnezyum eksikliği     0.4615    0.7500    0.5714         8
+                 Azot eksikliği     0.2000    0.1111    0.1429         9
+     Azot ve potasyum eksikliği     0.7885    0.7069    0.7455        58
+    Azot ve magnezyum eksikliği     0.5000    0.5000    0.5000         6
+              Külleme hastalığı     0.6667    0.8333    0.7407        12
+
+                       accuracy                         0.6174       149
+                      macro avg     0.5078    0.5584    0.5241       149
+                   weighted avg     0.6230    0.6174    0.6156       149

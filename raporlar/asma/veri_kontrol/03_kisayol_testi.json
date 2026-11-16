@@ -1,0 +1,138 @@
+{
+  "genel": {
+    "ornek_sayisi": 2070,
+    "sinif_sayisi": 4,
+    "sans_duzeyi": 0.25,
+    "cogunluk_sinifi_orani": 0.46618357487922707,
+    "kenar": {
+      "dogruluk": 0.8159420289855073,
+      "dengeli_dogruluk": 0.774988948263742,
+      "fark": 0.524988948263742,
+      "risk": "yüksek"
+    },
+    "tum_goruntu": {
+      "dogruluk": 0.8289855072463768,
+      "dengeli_dogruluk": 0.7981709680254008,
+      "fark": 0.5481709680254008,
+      "risk": "yüksek"
+    },
+    "dengeli_dogruluk": 0.774988948263742,
+    "fark": 0.524988948263742,
+    "risk": "yüksek",
+    "grup_duyarli": true
+  },
+  "sinif_bazli": [
+    {
+      "sinif": "Asma Küllemesi",
+      "destek": 390,
+      "recall_yalniz_kenar_sayilariyla": 0.7153846153846154
+    },
+    {
+      "sinif": "Asma Mildiyösü",
+      "destek": 965,
+      "recall_yalniz_kenar_sayilariyla": 0.8435233160621761
+    },
+    {
+      "sinif": "Bakteriyel Yaprak Lekesi",
+      "destek": 98,
+      "recall_yalniz_kenar_sayilariyla": 0.6836734693877551
+    },
+    {
+      "sinif": "Sağlıklı Yaprak",
+      "destek": 617,
+      "recall_yalniz_kenar_sayilariyla": 0.8573743922204214
+    }
+  ],
+  "yuksek_riskli_cift_sayisi": 3,
+  "en_ayrisan_ciftler": [
+    {
+      "sinif_a": "Asma Mildiyösü",
+      "sinif_b": "Bakteriyel Yaprak Lekesi",
+      "n_a": 965,
+      "n_b": 98,
+      "dengeli_dogruluk": 0.9375806281061647,
+      "dengeli_dogruluk_tum_goruntu": 0.9018663423918791,
+      "risk": "yüksek",
+      "not": ""
+    },
+    {
+      "sinif_a": "Bakteriyel Yaprak Lekesi",
+      "sinif_b": "Sağlıklı Yaprak",
+      "n_a": 98,
+      "n_b": 617,
+      "dengeli_dogruluk": 0.922568054774584,
+      "dengeli_dogruluk_tum_goruntu": 0.9064515595541296,
+      "risk": "yüksek",
+      "not": ""
+    },
+    {
+      "sinif_a": "Asma Küllemesi",
+      "sinif_b": "Sağlıklı Yaprak",
+      "n_a": 390,
+      "n_b": 617,
+      "dengeli_dogruluk": 0.9091426671653576,
+      "dengeli_dogruluk_tum_goruntu": 0.8621057224784939,
+      "risk": "yüksek",
+      "not": ""
+    },
+    {
+      "sinif_a": "Asma Mildiyösü",
+      "sinif_b": "Sağlıklı Yaprak",
+      "n_a": 965,
+      "n_b": 617,
+      "dengeli_dogruluk": 0.8957255985421688,
+      "dengeli_dogruluk_tum_goruntu": 0.9072698415364332,
+      "risk": "orta",
+      "not": ""
+    },
+    {
+      "sinif_a": "Asma Küllemesi",
+      "sinif_b": "Bakteriyel Yaprak Lekesi",
+      "n_a": 390,
+      "n_b": 98,
+      "dengeli_dogruluk": 0.86716378859236,
+      "dengeli_dogruluk_tum_goruntu": 0.9386708529565673,
+      "risk": "orta",
+      "not": ""
+    },
+    {
+      "sinif_a": "Asma Küllemesi",
+      "sinif_b": "Asma Mildiyösü",
+      "n_a": 390,
+      "n_b": 965,
+      "dengeli_dogruluk": 0.8442805898764447,
+      "dengeli_dogruluk_tum_goruntu": 0.9186661352464461,
+      "risk": "orta",
+      "not": ""
+    }
+  ],
+  "ozellikler": [
+    "tum_gri_ortalama",
+    "tum_gri_std",
+    "tum_koyu_disi_oran",
+    "tum_acik_oran",
+    "tum_kirmizi",
+    "tum_yesil",
+    "tum_mavi",
+    "tum_doygunluk",
+    "kenar_gri_ortalama",
+    "kenar_gri_std",
+    "kenar_koyu_disi_oran",
+    "kenar_acik_oran",
+    "kenar_kirmizi",
+    "kenar_yesil",
+    "kenar_mavi",
+    "kenar_doygunluk"
+  ],
+  "uyarilar": [],
+  "yorum": [
+    "Yalnızca görüntünün DÖRT KÖŞESİNİN (arka plan) genel parlaklık/renk sayılarıyla çalışan basit bir program dengeli doğrulukta %77.5 elde etti (şans düzeyi %25.0). Kısayol riski: yüksek.",
+    "Tüm görüntünün sayılarıyla (yaprak dahil) %79.8: bu kısmen meşru olabilir (hastalıklı yaprak gerçekten daha sarı/kahverengidir), yalnızca bilgi içindir.",
+    "Yalnızca arka plan sayılarıyla %90 ve üzeri ayrışan sınıf çiftleri var: Asma Mildiyösü/Bakteriyel Yaprak Lekesi (%94), Bakteriyel Yaprak Lekesi/Sağlıklı Yaprak (%92), Asma Küllemesi/Sağlıklı Yaprak (%91). Bu çiftlerde yüksek model doğruluğu hastalık/zararlı bilgisinden değil çekim koşulundan gelebilir."
+  ],
+  "oturum_analizi": {
+    "tarihi_olan_goruntu": 0,
+    "toplam": 2070,
+    "not": "EXIF çekim tarihi yok; oturum analizi yapılamadı."
+  }
+}

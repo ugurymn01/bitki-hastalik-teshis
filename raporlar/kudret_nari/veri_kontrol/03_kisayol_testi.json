@@ -1,0 +1,233 @@
+{
+  "genel": {
+    "ornek_sayisi": 783,
+    "sinif_sayisi": 9,
+    "sans_duzeyi": 0.1111111111111111,
+    "cogunluk_sinifi_orani": 0.22988505747126436,
+    "kenar": {
+      "dogruluk": 0.3128991060025543,
+      "dengeli_dogruluk": 0.3486136802243518,
+      "fark": 0.2375025691132407,
+      "risk": "orta"
+    },
+    "tum_goruntu": {
+      "dogruluk": 0.41762452107279696,
+      "dengeli_dogruluk": 0.45004766941691243,
+      "fark": 0.3389365583058013,
+      "risk": "yüksek"
+    },
+    "dengeli_dogruluk": 0.3486136802243518,
+    "fark": 0.2375025691132407,
+    "risk": "orta",
+    "grup_duyarli": true
+  },
+  "sinif_bazli": [
+    {
+      "sinif": "Azot eksikliği",
+      "destek": 146,
+      "recall_yalniz_kenar_sayilariyla": 0.1780821917808219
+    },
+    {
+      "sinif": "Azot ve magnezyum eksikliği",
+      "destek": 116,
+      "recall_yalniz_kenar_sayilariyla": 0.29310344827586204
+    },
+    {
+      "sinif": "Azot ve potasyum eksikliği",
+      "destek": 128,
+      "recall_yalniz_kenar_sayilariyla": 0.296875
+    },
+    {
+      "sinif": "Mildiyö hastalığı",
+      "destek": 48,
+      "recall_yalniz_kenar_sayilariyla": 0.22916666666666666
+    },
+    {
+      "sinif": "Potasyum eksikliği",
+      "destek": 55,
+      "recall_yalniz_kenar_sayilariyla": 0.7454545454545455
+    },
+    {
+      "sinif": "Potasyum ve magnezyum eksikliği",
+      "destek": 40,
+      "recall_yalniz_kenar_sayilariyla": 0.375
+    },
+    {
+      "sinif": "Sağlıklı kudret narı yaprağı",
+      "destek": 180,
+      "recall_yalniz_kenar_sayilariyla": 0.3055555555555556
+    },
+    {
+      "sinif": "Yaprak lekesi hastalığı",
+      "destek": 35,
+      "recall_yalniz_kenar_sayilariyla": 0.2
+    },
+    {
+      "sinif": "Yaprak piresi zararı",
+      "destek": 35,
+      "recall_yalniz_kenar_sayilariyla": 0.5142857142857142
+    }
+  ],
+  "yuksek_riskli_cift_sayisi": 3,
+  "en_ayrisan_ciftler": [
+    {
+      "sinif_a": "Mildiyö hastalığı",
+      "sinif_b": "Potasyum eksikliği",
+      "n_a": 48,
+      "n_b": 55,
+      "dengeli_dogruluk": 0.9414772727272727,
+      "dengeli_dogruluk_tum_goruntu": 0.9037878787878788,
+      "risk": "yüksek",
+      "not": ""
+    },
+    {
+      "sinif_a": "Azot ve potasyum eksikliği",
+      "sinif_b": "Potasyum eksikliği",
+      "n_a": 128,
+      "n_b": 55,
+      "dengeli_dogruluk": 0.9154829545454546,
+      "dengeli_dogruluk_tum_goruntu": 0.9350142045454546,
+      "risk": "yüksek",
+      "not": ""
+    },
+    {
+      "sinif_a": "Azot ve magnezyum eksikliği",
+      "sinif_b": "Potasyum eksikliği",
+      "n_a": 116,
+      "n_b": 55,
+      "dengeli_dogruluk": 0.9071316614420062,
+      "dengeli_dogruluk_tum_goruntu": 0.9239028213166144,
+      "risk": "yüksek",
+      "not": ""
+    },
+    {
+      "sinif_a": "Potasyum eksikliği",
+      "sinif_b": "Sağlıklı kudret narı yaprağı",
+      "n_a": 55,
+      "n_b": 180,
+      "dengeli_dogruluk": 0.8946969696969697,
+      "dengeli_dogruluk_tum_goruntu": 0.9148989898989899,
+      "risk": "orta",
+      "not": ""
+    },
+    {
+      "sinif_a": "Mildiyö hastalığı",
+      "sinif_b": "Yaprak piresi zararı",
+      "n_a": 48,
+      "n_b": 35,
+      "dengeli_dogruluk": 0.8946428571428571,
+      "dengeli_dogruluk_tum_goruntu": 0.8973214285714286,
+      "risk": "orta",
+      "not": ""
+    },
+    {
+      "sinif_a": "Potasyum eksikliği",
+      "sinif_b": "Yaprak lekesi hastalığı",
+      "n_a": 55,
+      "n_b": 35,
+      "dengeli_dogruluk": 0.8688311688311688,
+      "dengeli_dogruluk_tum_goruntu": 0.9025974025974026,
+      "risk": "orta",
+      "not": ""
+    },
+    {
+      "sinif_a": "Potasyum eksikliği",
+      "sinif_b": "Yaprak piresi zararı",
+      "n_a": 55,
+      "n_b": 35,
+      "dengeli_dogruluk": 0.861038961038961,
+      "dengeli_dogruluk_tum_goruntu": 0.8792207792207791,
+      "risk": "orta",
+      "not": ""
+    },
+    {
+      "sinif_a": "Azot ve magnezyum eksikliği",
+      "sinif_b": "Yaprak piresi zararı",
+      "n_a": 116,
+      "n_b": 35,
+      "dengeli_dogruluk": 0.856896551724138,
+      "dengeli_dogruluk_tum_goruntu": 0.9385467980295567,
+      "risk": "orta",
+      "not": ""
+    }
+  ],
+  "ozellikler": [
+    "tum_gri_ortalama",
+    "tum_gri_std",
+    "tum_koyu_disi_oran",
+    "tum_acik_oran",
+    "tum_kirmizi",
+    "tum_yesil",
+    "tum_mavi",
+    "tum_doygunluk",
+    "kenar_gri_ortalama",
+    "kenar_gri_std",
+    "kenar_koyu_disi_oran",
+    "kenar_acik_oran",
+    "kenar_kirmizi",
+    "kenar_yesil",
+    "kenar_mavi",
+    "kenar_doygunluk"
+  ],
+  "uyarilar": [],
+  "yorum": [
+    "Yalnızca görüntünün DÖRT KÖŞESİNİN (arka plan) genel parlaklık/renk sayılarıyla çalışan basit bir program dengeli doğrulukta %34.9 elde etti (şans düzeyi %11.1). Kısayol riski: orta.",
+    "Tüm görüntünün sayılarıyla (yaprak dahil) %45.0: bu kısmen meşru olabilir (hastalıklı yaprak gerçekten daha sarı/kahverengidir), yalnızca bilgi içindir.",
+    "Yalnızca arka plan sayılarıyla %90 ve üzeri ayrışan sınıf çiftleri var: Mildiyö hastalığı/Potasyum eksikliği (%94), Azot ve potasyum eksikliği/Potasyum eksikliği (%92), Azot ve magnezyum eksikliği/Potasyum eksikliği (%91). Bu çiftlerde yüksek model doğruluğu hastalık/zararlı bilgisinden değil çekim koşulundan gelebilir."
+  ],
+  "oturum_analizi": {
+    "tarihi_olan_goruntu": 711,
+    "toplam": 783,
+    "aylar_sinif_bazli": {
+      "Azot eksikliği": {
+        "2022-07": 99,
+        "2022-08": 45,
+        "2023-05": 2
+      },
+      "Azot ve magnezyum eksikliği": {
+        "2022-07": 116
+      },
+      "Azot ve potasyum eksikliği": {
+        "2022-07": 119,
+        "2022-08": 7,
+        "2023-05": 2
+      },
+      "Mildiyö hastalığı": {
+        "2022-07": 30,
+        "2022-08": 18
+      },
+      "Potasyum eksikliği": {
+        "2022-07": 2,
+        "2023-05": 42
+      },
+      "Potasyum ve magnezyum eksikliği": {
+        "2022-07": 15
+      },
+      "Sağlıklı kudret narı yaprağı": {
+        "2022-07": 98,
+        "2022-08": 82
+      },
+      "Yaprak lekesi hastalığı": {
+        "2022-07": 4,
+        "2022-08": 16
+      },
+      "Yaprak piresi zararı": {
+        "2022-07": 2,
+        "2022-08": 12
+      }
+    },
+    "metadata_eksik_oran_sinif_bazli": {
+      "Azot eksikliği": 0.0,
+      "Azot ve magnezyum eksikliği": 0.0,
+      "Azot ve potasyum eksikliği": 0.0,
+      "Mildiyö hastalığı": 0.0,
+      "Potasyum eksikliği": 0.2,
+      "Potasyum ve magnezyum eksikliği": 0.625,
+      "Sağlıklı kudret narı yaprağı": 0.0,
+      "Yaprak lekesi hastalığı": 0.42857142857142855,
+      "Yaprak piresi zararı": 0.6
+    },
+    "ayrik_donemli_ciftler": [],
+    "metadata_eksikligi_sinifa_bagli": true
+  }
+}

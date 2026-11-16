@@ -1,0 +1,623 @@
+﻿dosya_yolu,sinif,turkce_sinif,sinif_indeksi,benzerlik_grubu,eski_veri_bolumu,yeni_veri_bolumu
+veri/ham/domates_hastalik/health/h100.jpg,health,Sağlıklı domates yaprağı,0,grup_0262,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/health/h103.jpg,health,Sağlıklı domates yaprağı,0,grup_0265,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/health/h12.jpg,health,Sağlıklı domates yaprağı,0,grup_0270,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/health/h16.jpg,health,Sağlıklı domates yaprağı,0,grup_0274,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/health/h26.jpg,health,Sağlıklı domates yaprağı,0,grup_0282,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/health/h32.jpg,health,Sağlıklı domates yaprağı,0,grup_0288,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/health/h33.jpg,health,Sağlıklı domates yaprağı,0,grup_0289,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/health/h43.jpg,health,Sağlıklı domates yaprağı,0,grup_0299,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/health/h45.jpg,health,Sağlıklı domates yaprağı,0,grup_0301,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/health/h67.jpg,health,Sağlıklı domates yaprağı,0,grup_0313,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/health/h68.jpg,health,Sağlıklı domates yaprağı,0,grup_0314,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/health/h73.jpg,health,Sağlıklı domates yaprağı,0,grup_0318,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/health/h79.jpg,health,Sağlıklı domates yaprağı,0,grup_0323,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/health/h80.jpg,health,Sağlıklı domates yaprağı,0,grup_0325,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/health/h9.jpg,health,Sağlıklı domates yaprağı,0,grup_0333,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/health/h90.jpg,health,Sağlıklı domates yaprağı,0,grup_0334,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/bacterial_spot/Bs100.JPG,bacterial_spot,Bakteriyel leke,1,grup_0002,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/bacterial_spot/Bs102.JPG,bacterial_spot,Bakteriyel leke,1,grup_0004,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/bacterial_spot/Bs109.JPG,bacterial_spot,Bakteriyel leke,1,grup_0011,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/bacterial_spot/Bs11.JPG,bacterial_spot,Bakteriyel leke,1,grup_0012,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/bacterial_spot/Bs17.JPG,bacterial_spot,Bakteriyel leke,1,grup_0019,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/bacterial_spot/Bs23.JPG,bacterial_spot,Bakteriyel leke,1,grup_0025,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/bacterial_spot/Bs25.JPG,bacterial_spot,Bakteriyel leke,1,grup_0027,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/bacterial_spot/Bs26.JPG,bacterial_spot,Bakteriyel leke,1,grup_0028,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/bacterial_spot/Bs35.JPG,bacterial_spot,Bakteriyel leke,1,grup_0038,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/bacterial_spot/Bs70.JPG,bacterial_spot,Bakteriyel leke,1,grup_0077,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/bacterial_spot/Bs74.JPG,bacterial_spot,Bakteriyel leke,1,grup_0081,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/bacterial_spot/Bs79.JPG,bacterial_spot,Bakteriyel leke,1,grup_0086,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/bacterial_spot/Bs85.JPG,bacterial_spot,Bakteriyel leke,1,grup_0093,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/bacterial_spot/Bs86.JPG,bacterial_spot,Bakteriyel leke,1,grup_0094,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/bacterial_spot/Bs90.JPG,bacterial_spot,Bakteriyel leke,1,grup_0099,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/bacterial_spot/Bs93.JPG,bacterial_spot,Bakteriyel leke,1,grup_0102,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/bacterial_spot/Bs95.JPG,bacterial_spot,Bakteriyel leke,1,grup_0104,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/black_mold/Blm12.jpg,black_mold,Siyah küf,2,grup_0112,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/black_mold/Blm15.jpg,black_mold,Siyah küf,2,grup_0115,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/black_mold/Blm19.jpg,black_mold,Siyah küf,2,grup_0119,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/black_mold/Blm26.jpg,black_mold,Siyah küf,2,grup_0127,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/black_mold/Blm31.JPG,black_mold,Siyah küf,2,grup_0133,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/black_mold/Blm38.JPG,black_mold,Siyah küf,2,grup_0140,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/black_mold/Blm39.JPG,black_mold,Siyah küf,2,grup_0141,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/black_mold/Blm48.JPG,black_mold,Siyah küf,2,grup_0151,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/black_mold/Blm56.JPG,black_mold,Siyah küf,2,grup_0160,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/black_mold/Blm66.JPG,black_mold,Siyah küf,2,grup_0171,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/gray_spot/Gls10.jpg,gray_spot,Gri leke,3,grup_0177,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/gray_spot/Gls13.jpg,gray_spot,Gri leke,3,grup_0180,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/gray_spot/Gls16.JPG,gray_spot,Gri leke,3,grup_0183,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/gray_spot/Gls22.jpg,gray_spot,Gri leke,3,grup_0190,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/gray_spot/Gls26.jpg,gray_spot,Gri leke,3,grup_0194,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/gray_spot/Gls35.jpg,gray_spot,Gri leke,3,grup_0204,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/gray_spot/Gls56.JPG,gray_spot,Gri leke,3,grup_0227,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/gray_spot/Gls57.JPG,gray_spot,Gri leke,3,grup_0228,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/gray_spot/Gls63.JPG,gray_spot,Gri leke,3,grup_0235,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/gray_spot/Gls69.JPG,gray_spot,Gri leke,3,grup_0241,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/gray_spot/Gls79.JPG,gray_spot,Gri leke,3,grup_0252,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/gray_spot/Gls8.jpg,gray_spot,Gri leke,3,grup_0253,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/gray_spot/Gls83.JPG,gray_spot,Gri leke,3,grup_0257,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/late_blight/Lb13.JPG,late_blight,Geç yanıklık,4,grup_0345,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/late_blight/Lb25.JPG,late_blight,Geç yanıklık,4,grup_0358,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/late_blight/Lb27.JPG,late_blight,Geç yanıklık,4,grup_0360,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/late_blight/Lb35.JPG,late_blight,Geç yanıklık,4,grup_0369,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/late_blight/Lb44.JPG,late_blight,Geç yanıklık,4,grup_0379,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/late_blight/Lb46.JPG,late_blight,Geç yanıklık,4,grup_0381,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/late_blight/Lb48.JPG,late_blight,Geç yanıklık,4,grup_0383,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/late_blight/Lb56.JPG,late_blight,Geç yanıklık,4,grup_0392,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/late_blight/Lb57.JPG,late_blight,Geç yanıklık,4,grup_0393,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/late_blight/Lb62.JPG,late_blight,Geç yanıklık,4,grup_0399,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/late_blight/Lb64.JPG,late_blight,Geç yanıklık,4,grup_0401,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/late_blight/Lb65.JPG,late_blight,Geç yanıklık,4,grup_0402,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/late_blight/Lb67.JPG,late_blight,Geç yanıklık,4,grup_0404,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/late_blight/Lb8.JPG,late_blight,Geç yanıklık,4,grup_0418,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/late_blight/Lb93.JPG,late_blight,Geç yanıklık,4,grup_0432,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/powdery_mildew/pm1.jpg,powdery_mildew,Külleme,5,grup_0436,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/powdery_mildew/pm100.jpg,powdery_mildew,Külleme,5,grup_0438,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/powdery_mildew/pm126.jpg,powdery_mildew,Külleme,5,grup_0466,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/powdery_mildew/pm137.jpg,powdery_mildew,Külleme,5,grup_0478,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/powdery_mildew/pm147.jpg,powdery_mildew,Külleme,5,grup_0489,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/powdery_mildew/pm151.jpg,powdery_mildew,Külleme,5,grup_0494,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/powdery_mildew/pm154.jpg,powdery_mildew,Külleme,5,grup_0497,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/powdery_mildew/pm2.JPG,powdery_mildew,Külleme,5,grup_0505,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/powdery_mildew/pm23.JPG,powdery_mildew,Külleme,5,grup_0509,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/powdery_mildew/pm24.JPG,powdery_mildew,Külleme,5,grup_0510,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/powdery_mildew/pm26.jpg,powdery_mildew,Külleme,5,grup_0512,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/powdery_mildew/pm35.jpg,powdery_mildew,Külleme,5,grup_0522,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/powdery_mildew/pm36.jpg,powdery_mildew,Külleme,5,grup_0523,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/powdery_mildew/pm38.jpg,powdery_mildew,Külleme,5,grup_0525,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/powdery_mildew/pm39.jpg,powdery_mildew,Külleme,5,grup_0526,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/powdery_mildew/pm41.JPG,powdery_mildew,Külleme,5,grup_0529,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/powdery_mildew/pm46.jpg,powdery_mildew,Külleme,5,grup_0534,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/powdery_mildew/pm54.jpg,powdery_mildew,Külleme,5,grup_0543,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/powdery_mildew/pm67.JPG,powdery_mildew,Külleme,5,grup_0557,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/powdery_mildew/pm77.JPG,powdery_mildew,Külleme,5,grup_0568,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/powdery_mildew/pm79.JPG,powdery_mildew,Külleme,5,grup_0570,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/powdery_mildew/pm85.JPG,powdery_mildew,Külleme,5,grup_0577,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/powdery_mildew/pm91.jpg,powdery_mildew,Külleme,5,grup_0584,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/powdery_mildew/pm97.jpg,powdery_mildew,Külleme,5,grup_0590,kaynakta_bolum_yok,dogrulama
+veri/ham/domates_hastalik/health/h1.jpg,health,Sağlıklı domates yaprağı,0,grup_0260,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h102.jpg,health,Sağlıklı domates yaprağı,0,grup_0264,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h105.jpg,health,Sağlıklı domates yaprağı,0,grup_0267,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h106.jpg,health,Sağlıklı domates yaprağı,0,grup_0268,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h11.jpg,health,Sağlıklı domates yaprağı,0,grup_0269,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h13.jpg,health,Sağlıklı domates yaprağı,0,grup_0271,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h14.jpg,health,Sağlıklı domates yaprağı,0,grup_0272,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h2.jpg,health,Sağlıklı domates yaprağı,0,grup_0278,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h20.jpg,health,Sağlıklı domates yaprağı,0,grup_0279,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h21.jpg,health,Sağlıklı domates yaprağı,0,grup_0279,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h22.jpg,health,Sağlıklı domates yaprağı,0,grup_0280,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h23.jpg,health,Sağlıklı domates yaprağı,0,grup_0280,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h24.jpg,health,Sağlıklı domates yaprağı,0,grup_0280,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h27.jpg,health,Sağlıklı domates yaprağı,0,grup_0283,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h28.jpg,health,Sağlıklı domates yaprağı,0,grup_0284,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h29.jpg,health,Sağlıklı domates yaprağı,0,grup_0285,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h3.jpg,health,Sağlıklı domates yaprağı,0,grup_0310,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h34.jpg,health,Sağlıklı domates yaprağı,0,grup_0290,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h35.jpg,health,Sağlıklı domates yaprağı,0,grup_0291,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h39.jpg,health,Sağlıklı domates yaprağı,0,grup_0295,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h4.jpg,health,Sağlıklı domates yaprağı,0,grup_0310,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h40.jpg,health,Sağlıklı domates yaprağı,0,grup_0296,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h41.jpg,health,Sağlıklı domates yaprağı,0,grup_0297,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h42.jpg,health,Sağlıklı domates yaprağı,0,grup_0298,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h46.jpg,health,Sağlıklı domates yaprağı,0,grup_0302,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h47.jpg,health,Sağlıklı domates yaprağı,0,grup_0302,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h49.jpg,health,Sağlıklı domates yaprağı,0,grup_0308,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h5.jpg,health,Sağlıklı domates yaprağı,0,grup_0310,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h50.jpg,health,Sağlıklı domates yaprağı,0,grup_0308,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h51.jpg,health,Sağlıklı domates yaprağı,0,grup_0308,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h52.jpg,health,Sağlıklı domates yaprağı,0,grup_0308,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h53.jpg,health,Sağlıklı domates yaprağı,0,grup_0308,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h54.jpg,health,Sağlıklı domates yaprağı,0,grup_0304,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h55.jpg,health,Sağlıklı domates yaprağı,0,grup_0305,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h56.jpg,health,Sağlıklı domates yaprağı,0,grup_0306,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h57.jpg,health,Sağlıklı domates yaprağı,0,grup_0307,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h58.jpg,health,Sağlıklı domates yaprağı,0,grup_0308,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h59.jpg,health,Sağlıklı domates yaprağı,0,grup_0308,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h6.jpg,health,Sağlıklı domates yaprağı,0,grup_0309,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h60.jpg,health,Sağlıklı domates yaprağı,0,grup_0308,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h61.jpg,health,Sağlıklı domates yaprağı,0,grup_0310,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h62.jpg,health,Sağlıklı domates yaprağı,0,grup_0310,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h63.jpg,health,Sağlıklı domates yaprağı,0,grup_0310,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h64.jpg,health,Sağlıklı domates yaprağı,0,grup_0311,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h65.jpg,health,Sağlıklı domates yaprağı,0,grup_0311,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h66.jpg,health,Sağlıklı domates yaprağı,0,grup_0312,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h69.jpg,health,Sağlıklı domates yaprağı,0,grup_0315,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h7.jpg,health,Sağlıklı domates yaprağı,0,grup_0316,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h70.jpg,health,Sağlıklı domates yaprağı,0,grup_0321,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h71.jpg,health,Sağlıklı domates yaprağı,0,grup_0317,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h72.jpg,health,Sağlıklı domates yaprağı,0,grup_0317,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h74.jpg,health,Sağlıklı domates yaprağı,0,grup_0319,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h75.jpg,health,Sağlıklı domates yaprağı,0,grup_0320,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h76.jpg,health,Sağlıklı domates yaprağı,0,grup_0321,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h77.jpg,health,Sağlıklı domates yaprağı,0,grup_0322,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h78.jpg,health,Sağlıklı domates yaprağı,0,grup_0321,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h8.jpg,health,Sağlıklı domates yaprağı,0,grup_0324,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h81.jpg,health,Sağlıklı domates yaprağı,0,grup_0326,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h83.jpg,health,Sağlıklı domates yaprağı,0,grup_0328,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h84.jpg,health,Sağlıklı domates yaprağı,0,grup_0329,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h85.jpg,health,Sağlıklı domates yaprağı,0,grup_0330,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h86.jpg,health,Sağlıklı domates yaprağı,0,grup_0331,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h87.jpg,health,Sağlıklı domates yaprağı,0,grup_0331,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h88.jpg,health,Sağlıklı domates yaprağı,0,grup_0332,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h89.jpg,health,Sağlıklı domates yaprağı,0,grup_0332,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h91.jpg,health,Sağlıklı domates yaprağı,0,grup_0268,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h92.jpg,health,Sağlıklı domates yaprağı,0,grup_0335,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h93.jpg,health,Sağlıklı domates yaprağı,0,grup_0336,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h94.jpg,health,Sağlıklı domates yaprağı,0,grup_0337,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h95.jpg,health,Sağlıklı domates yaprağı,0,grup_0337,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h96.jpg,health,Sağlıklı domates yaprağı,0,grup_0338,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h97.jpg,health,Sağlıklı domates yaprağı,0,grup_0339,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h98.jpg,health,Sağlıklı domates yaprağı,0,grup_0339,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h99.jpg,health,Sağlıklı domates yaprağı,0,grup_0340,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs1.JPG,bacterial_spot,Bakteriyel leke,1,grup_0000,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs10.JPG,bacterial_spot,Bakteriyel leke,1,grup_0001,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs103.JPG,bacterial_spot,Bakteriyel leke,1,grup_0005,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs104.JPG,bacterial_spot,Bakteriyel leke,1,grup_0006,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs105.JPG,bacterial_spot,Bakteriyel leke,1,grup_0007,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs106.JPG,bacterial_spot,Bakteriyel leke,1,grup_0008,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs107.JPG,bacterial_spot,Bakteriyel leke,1,grup_0009,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs108.JPG,bacterial_spot,Bakteriyel leke,1,grup_0010,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs110.JPG,bacterial_spot,Bakteriyel leke,1,grup_0013,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs111.JPG,bacterial_spot,Bakteriyel leke,1,grup_0013,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs12.JPG,bacterial_spot,Bakteriyel leke,1,grup_0014,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs13.JPG,bacterial_spot,Bakteriyel leke,1,grup_0015,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs14.JPG,bacterial_spot,Bakteriyel leke,1,grup_0016,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs15.JPG,bacterial_spot,Bakteriyel leke,1,grup_0017,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs16.JPG,bacterial_spot,Bakteriyel leke,1,grup_0018,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs19.JPG,bacterial_spot,Bakteriyel leke,1,grup_0021,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs2.JPG,bacterial_spot,Bakteriyel leke,1,grup_0022,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs21.JPG,bacterial_spot,Bakteriyel leke,1,grup_0023,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs22.JPG,bacterial_spot,Bakteriyel leke,1,grup_0024,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs24.JPG,bacterial_spot,Bakteriyel leke,1,grup_0026,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs27.JPG,bacterial_spot,Bakteriyel leke,1,grup_0029,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs28.JPG,bacterial_spot,Bakteriyel leke,1,grup_0030,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs3.JPG,bacterial_spot,Bakteriyel leke,1,grup_0032,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs30.JPG,bacterial_spot,Bakteriyel leke,1,grup_0033,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs31.JPG,bacterial_spot,Bakteriyel leke,1,grup_0034,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs32.JPG,bacterial_spot,Bakteriyel leke,1,grup_0035,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs33.JPG,bacterial_spot,Bakteriyel leke,1,grup_0036,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs34.JPG,bacterial_spot,Bakteriyel leke,1,grup_0037,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs36.JPG,bacterial_spot,Bakteriyel leke,1,grup_0039,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs37.JPG,bacterial_spot,Bakteriyel leke,1,grup_0040,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs38.JPG,bacterial_spot,Bakteriyel leke,1,grup_0041,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs39.JPG,bacterial_spot,Bakteriyel leke,1,grup_0042,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs4.JPG,bacterial_spot,Bakteriyel leke,1,grup_0043,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs41.JPG,bacterial_spot,Bakteriyel leke,1,grup_0045,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs42.JPG,bacterial_spot,Bakteriyel leke,1,grup_0046,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs43.JPG,bacterial_spot,Bakteriyel leke,1,grup_0047,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs45.JPG,bacterial_spot,Bakteriyel leke,1,grup_0049,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs46.JPG,bacterial_spot,Bakteriyel leke,1,grup_0050,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs48.JPG,bacterial_spot,Bakteriyel leke,1,grup_0052,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs50.JPG,bacterial_spot,Bakteriyel leke,1,grup_0055,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs51.JPG,bacterial_spot,Bakteriyel leke,1,grup_0056,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs52.JPG,bacterial_spot,Bakteriyel leke,1,grup_0057,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs53.JPG,bacterial_spot,Bakteriyel leke,1,grup_0058,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs54.JPG,bacterial_spot,Bakteriyel leke,1,grup_0059,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs55.JPG,bacterial_spot,Bakteriyel leke,1,grup_0060,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs56.JPG,bacterial_spot,Bakteriyel leke,1,grup_0061,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs57.JPG,bacterial_spot,Bakteriyel leke,1,grup_0062,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs58.JPG,bacterial_spot,Bakteriyel leke,1,grup_0063,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs6.JPG,bacterial_spot,Bakteriyel leke,1,grup_0065,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs60.JPG,bacterial_spot,Bakteriyel leke,1,grup_0066,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs61.JPG,bacterial_spot,Bakteriyel leke,1,grup_0067,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs62.JPG,bacterial_spot,Bakteriyel leke,1,grup_0068,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs64.JPG,bacterial_spot,Bakteriyel leke,1,grup_0070,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs66.JPG,bacterial_spot,Bakteriyel leke,1,grup_0072,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs68.JPG,bacterial_spot,Bakteriyel leke,1,grup_0074,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs69.JPG,bacterial_spot,Bakteriyel leke,1,grup_0075,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs7.JPG,bacterial_spot,Bakteriyel leke,1,grup_0076,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs71.JPG,bacterial_spot,Bakteriyel leke,1,grup_0078,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs72.JPG,bacterial_spot,Bakteriyel leke,1,grup_0079,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs73.JPG,bacterial_spot,Bakteriyel leke,1,grup_0080,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs75.JPG,bacterial_spot,Bakteriyel leke,1,grup_0082,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs76.JPG,bacterial_spot,Bakteriyel leke,1,grup_0083,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs77.JPG,bacterial_spot,Bakteriyel leke,1,grup_0084,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs78.JPG,bacterial_spot,Bakteriyel leke,1,grup_0085,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs8.JPG,bacterial_spot,Bakteriyel leke,1,grup_0087,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs80.JPG,bacterial_spot,Bakteriyel leke,1,grup_0088,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs81.JPG,bacterial_spot,Bakteriyel leke,1,grup_0089,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs82.JPG,bacterial_spot,Bakteriyel leke,1,grup_0090,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs83.JPG,bacterial_spot,Bakteriyel leke,1,grup_0091,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs84.JPG,bacterial_spot,Bakteriyel leke,1,grup_0092,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs88.JPG,bacterial_spot,Bakteriyel leke,1,grup_0096,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs91.JPG,bacterial_spot,Bakteriyel leke,1,grup_0100,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs92.JPG,bacterial_spot,Bakteriyel leke,1,grup_0101,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs94.JPG,bacterial_spot,Bakteriyel leke,1,grup_0103,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs97.JPG,bacterial_spot,Bakteriyel leke,1,grup_0106,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs98.JPG,bacterial_spot,Bakteriyel leke,1,grup_0107,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/bacterial_spot/Bs99.JPG,bacterial_spot,Bakteriyel leke,1,grup_0108,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/black_mold/Blm1.jpg,black_mold,Siyah küf,2,grup_0109,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/black_mold/Blm11.jpg,black_mold,Siyah küf,2,grup_0111,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/black_mold/Blm13.JPG,black_mold,Siyah küf,2,grup_0113,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/black_mold/Blm14.jpg,black_mold,Siyah küf,2,grup_0114,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/black_mold/Blm17.jpg,black_mold,Siyah küf,2,grup_0117,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/black_mold/Blm18.jpg,black_mold,Siyah küf,2,grup_0118,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/black_mold/Blm20.jpg,black_mold,Siyah küf,2,grup_0121,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/black_mold/Blm21.jpg,black_mold,Siyah küf,2,grup_0122,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/black_mold/Blm22.jpg,black_mold,Siyah küf,2,grup_0123,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/black_mold/Blm23.jpg,black_mold,Siyah küf,2,grup_0124,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/black_mold/Blm24.jpg,black_mold,Siyah küf,2,grup_0125,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/black_mold/Blm25.jpg,black_mold,Siyah küf,2,grup_0126,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/black_mold/Blm27.jpg,black_mold,Siyah küf,2,grup_0128,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/black_mold/Blm28.jpg,black_mold,Siyah küf,2,grup_0129,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/black_mold/Blm29.jpg,black_mold,Siyah küf,2,grup_0130,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/black_mold/Blm3.jpg,black_mold,Siyah küf,2,grup_0131,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/black_mold/Blm32.JPG,black_mold,Siyah küf,2,grup_0134,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/black_mold/Blm33.JPG,black_mold,Siyah küf,2,grup_0135,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/black_mold/Blm34.JPG,black_mold,Siyah küf,2,grup_0136,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/black_mold/Blm35.JPG,black_mold,Siyah küf,2,grup_0137,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/black_mold/Blm36.JPG,black_mold,Siyah küf,2,grup_0138,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/black_mold/Blm37.JPG,black_mold,Siyah küf,2,grup_0139,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/black_mold/Blm4.jpg,black_mold,Siyah küf,2,grup_0142,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/black_mold/Blm40.JPG,black_mold,Siyah küf,2,grup_0143,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/black_mold/Blm43.JPG,black_mold,Siyah küf,2,grup_0146,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/black_mold/Blm45.JPG,black_mold,Siyah küf,2,grup_0148,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/black_mold/Blm46.JPG,black_mold,Siyah küf,2,grup_0149,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/black_mold/Blm47.JPG,black_mold,Siyah küf,2,grup_0150,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/black_mold/Blm49.JPG,black_mold,Siyah küf,2,grup_0152,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/black_mold/Blm5.jpg,black_mold,Siyah küf,2,grup_0153,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/black_mold/Blm50.JPG,black_mold,Siyah küf,2,grup_0154,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/black_mold/Blm51.JPG,black_mold,Siyah küf,2,grup_0155,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/black_mold/Blm52.JPG,black_mold,Siyah küf,2,grup_0156,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/black_mold/Blm53.JPG,black_mold,Siyah küf,2,grup_0157,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/black_mold/Blm54.JPG,black_mold,Siyah küf,2,grup_0158,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/black_mold/Blm57.JPG,black_mold,Siyah küf,2,grup_0161,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/black_mold/Blm58.JPG,black_mold,Siyah küf,2,grup_0162,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/black_mold/Blm59.JPG,black_mold,Siyah küf,2,grup_0163,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/black_mold/Blm6.jpg,black_mold,Siyah küf,2,grup_0164,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/black_mold/Blm60.JPG,black_mold,Siyah küf,2,grup_0165,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/black_mold/Blm61.JPG,black_mold,Siyah küf,2,grup_0166,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/black_mold/Blm62.JPG,black_mold,Siyah küf,2,grup_0167,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/black_mold/Blm63.JPG,black_mold,Siyah küf,2,grup_0168,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/black_mold/Blm64.JPG,black_mold,Siyah küf,2,grup_0169,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/black_mold/Blm67.JPG,black_mold,Siyah küf,2,grup_0172,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/black_mold/Blm7.jpg,black_mold,Siyah küf,2,grup_0173,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/black_mold/Blm9.jpg,black_mold,Siyah küf,2,grup_0175,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls1.jpg,gray_spot,Gri leke,3,grup_0176,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls11.jpg,gray_spot,Gri leke,3,grup_0178,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls14.jpg,gray_spot,Gri leke,3,grup_0181,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls15.JPG,gray_spot,Gri leke,3,grup_0182,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls17.jpg,gray_spot,Gri leke,3,grup_0184,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls18.jpg,gray_spot,Gri leke,3,grup_0185,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls2.JPG,gray_spot,Gri leke,3,grup_0187,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls20.jpg,gray_spot,Gri leke,3,grup_0188,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls21.jpg,gray_spot,Gri leke,3,grup_0189,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls23.jpg,gray_spot,Gri leke,3,grup_0191,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls24.jpg,gray_spot,Gri leke,3,grup_0192,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls27.jpg,gray_spot,Gri leke,3,grup_0195,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls29.jpg,gray_spot,Gri leke,3,grup_0197,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls3.jpg,gray_spot,Gri leke,3,grup_0198,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls30.jpg,gray_spot,Gri leke,3,grup_0199,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls31.jpg,gray_spot,Gri leke,3,grup_0200,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls32.jpg,gray_spot,Gri leke,3,grup_0201,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls33.jpg,gray_spot,Gri leke,3,grup_0202,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls34.jpg,gray_spot,Gri leke,3,grup_0203,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls36.jpg,gray_spot,Gri leke,3,grup_0205,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls37.jpg,gray_spot,Gri leke,3,grup_0206,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls38.jpg,gray_spot,Gri leke,3,grup_0207,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls39.jpg,gray_spot,Gri leke,3,grup_0208,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls4.jpg,gray_spot,Gri leke,3,grup_0209,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls40.jpg,gray_spot,Gri leke,3,grup_0210,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls41.jpg,gray_spot,Gri leke,3,grup_0211,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls42.jpg,gray_spot,Gri leke,3,grup_0212,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls43.jpg,gray_spot,Gri leke,3,grup_0213,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls44.jpg,gray_spot,Gri leke,3,grup_0214,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls45.jpg,gray_spot,Gri leke,3,grup_0215,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls47.jpg,gray_spot,Gri leke,3,grup_0217,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls48.JPG,gray_spot,Gri leke,3,grup_0218,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls49.JPG,gray_spot,Gri leke,3,grup_0219,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls5.JPG,gray_spot,Gri leke,3,grup_0220,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls51.JPG,gray_spot,Gri leke,3,grup_0222,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls52.JPG,gray_spot,Gri leke,3,grup_0223,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls54.JPG,gray_spot,Gri leke,3,grup_0225,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls55.JPG,gray_spot,Gri leke,3,grup_0226,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls59.JPG,gray_spot,Gri leke,3,grup_0230,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls6.jpg,gray_spot,Gri leke,3,grup_0231,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls60.JPG,gray_spot,Gri leke,3,grup_0232,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls61.JPG,gray_spot,Gri leke,3,grup_0233,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls62.JPG,gray_spot,Gri leke,3,grup_0234,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls64.JPG,gray_spot,Gri leke,3,grup_0236,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls65.JPG,gray_spot,Gri leke,3,grup_0237,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls67.JPG,gray_spot,Gri leke,3,grup_0239,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls68.JPG,gray_spot,Gri leke,3,grup_0240,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls7.jpg,gray_spot,Gri leke,3,grup_0242,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls70.jpg,gray_spot,Gri leke,3,grup_0243,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls71.jpg,gray_spot,Gri leke,3,grup_0244,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls73.jpg,gray_spot,Gri leke,3,grup_0246,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls74.jpg,gray_spot,Gri leke,3,grup_0247,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls76.JPG,gray_spot,Gri leke,3,grup_0249,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls77.JPG,gray_spot,Gri leke,3,grup_0250,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls78.JPG,gray_spot,Gri leke,3,grup_0251,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls81.JPG,gray_spot,Gri leke,3,grup_0255,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls82.JPG,gray_spot,Gri leke,3,grup_0256,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls84.JPG,gray_spot,Gri leke,3,grup_0258,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/gray_spot/Gls9.jpg,gray_spot,Gri leke,3,grup_0259,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb1.JPG,late_blight,Geç yanıklık,4,grup_0341,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb10.JPG,late_blight,Geç yanıklık,4,grup_0342,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb11.JPG,late_blight,Geç yanıklık,4,grup_0343,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb12.JPG,late_blight,Geç yanıklık,4,grup_0344,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb14.JPG,late_blight,Geç yanıklık,4,grup_0346,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb15.JPG,late_blight,Geç yanıklık,4,grup_0347,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb16.JPG,late_blight,Geç yanıklık,4,grup_0348,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb19.JPG,late_blight,Geç yanıklık,4,grup_0351,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb2.JPG,late_blight,Geç yanıklık,4,grup_0352,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb20.JPG,late_blight,Geç yanıklık,4,grup_0353,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb21.JPG,late_blight,Geç yanıklık,4,grup_0354,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb22.JPG,late_blight,Geç yanıklık,4,grup_0355,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb23.JPG,late_blight,Geç yanıklık,4,grup_0356,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb24.JPG,late_blight,Geç yanıklık,4,grup_0357,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb26.JPG,late_blight,Geç yanıklık,4,grup_0359,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb28.JPG,late_blight,Geç yanıklık,4,grup_0361,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb29.JPG,late_blight,Geç yanıklık,4,grup_0362,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb3.JPG,late_blight,Geç yanıklık,4,grup_0363,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb30.JPG,late_blight,Geç yanıklık,4,grup_0364,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb31.JPG,late_blight,Geç yanıklık,4,grup_0365,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb32.JPG,late_blight,Geç yanıklık,4,grup_0366,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb33.JPG,late_blight,Geç yanıklık,4,grup_0367,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb36.JPG,late_blight,Geç yanıklık,4,grup_0370,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb37.JPG,late_blight,Geç yanıklık,4,grup_0371,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb38.JPG,late_blight,Geç yanıklık,4,grup_0372,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb4.JPG,late_blight,Geç yanıklık,4,grup_0374,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb40.JPG,late_blight,Geç yanıklık,4,grup_0375,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb41.JPG,late_blight,Geç yanıklık,4,grup_0376,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb42.JPG,late_blight,Geç yanıklık,4,grup_0377,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb45.JPG,late_blight,Geç yanıklık,4,grup_0380,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb47.JPG,late_blight,Geç yanıklık,4,grup_0382,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb49.JPG,late_blight,Geç yanıklık,4,grup_0384,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb5.JPG,late_blight,Geç yanıklık,4,grup_0385,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb51.JPG,late_blight,Geç yanıklık,4,grup_0387,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb52.JPG,late_blight,Geç yanıklık,4,grup_0388,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb53.JPG,late_blight,Geç yanıklık,4,grup_0389,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb54.JPG,late_blight,Geç yanıklık,4,grup_0390,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb58.JPG,late_blight,Geç yanıklık,4,grup_0394,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb59.JPG,late_blight,Geç yanıklık,4,grup_0395,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb6.JPG,late_blight,Geç yanıklık,4,grup_0396,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb60.JPG,late_blight,Geç yanıklık,4,grup_0397,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb61.JPG,late_blight,Geç yanıklık,4,grup_0398,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb63.JPG,late_blight,Geç yanıklık,4,grup_0400,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb66.JPG,late_blight,Geç yanıklık,4,grup_0403,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb68.JPG,late_blight,Geç yanıklık,4,grup_0405,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb69.JPG,late_blight,Geç yanıklık,4,grup_0406,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb7.JPG,late_blight,Geç yanıklık,4,grup_0407,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb70.JPG,late_blight,Geç yanıklık,4,grup_0408,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb72.JPG,late_blight,Geç yanıklık,4,grup_0410,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb73.JPG,late_blight,Geç yanıklık,4,grup_0411,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb74.JPG,late_blight,Geç yanıklık,4,grup_0412,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb75.JPG,late_blight,Geç yanıklık,4,grup_0413,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb76.JPG,late_blight,Geç yanıklık,4,grup_0414,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb77.JPG,late_blight,Geç yanıklık,4,grup_0415,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb79.JPG,late_blight,Geç yanıklık,4,grup_0417,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb80.JPG,late_blight,Geç yanıklık,4,grup_0419,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb82.JPG,late_blight,Geç yanıklık,4,grup_0421,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb86.JPG,late_blight,Geç yanıklık,4,grup_0425,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb87.JPG,late_blight,Geç yanıklık,4,grup_0426,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb89.JPG,late_blight,Geç yanıklık,4,grup_0408,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb9.JPG,late_blight,Geç yanıklık,4,grup_0428,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb90.JPG,late_blight,Geç yanıklık,4,grup_0429,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb91.JPG,late_blight,Geç yanıklık,4,grup_0430,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb92.JPG,late_blight,Geç yanıklık,4,grup_0431,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb94.JPG,late_blight,Geç yanıklık,4,grup_0433,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb95.JPG,late_blight,Geç yanıklık,4,grup_0434,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb96.JPG,late_blight,Geç yanıklık,4,grup_0407,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/late_blight/Lb97.JPG,late_blight,Geç yanıklık,4,grup_0429,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm10.jpg,powdery_mildew,Külleme,5,grup_0437,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm101.jpg,powdery_mildew,Külleme,5,grup_0439,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm102.jpg,powdery_mildew,Külleme,5,grup_0440,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm103.jpg,powdery_mildew,Külleme,5,grup_0441,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm104.jpg,powdery_mildew,Külleme,5,grup_0442,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm105.jpg,powdery_mildew,Külleme,5,grup_0443,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm106.jpg,powdery_mildew,Külleme,5,grup_0444,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm107.jpg,powdery_mildew,Külleme,5,grup_0445,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm109.jpg,powdery_mildew,Külleme,5,grup_0447,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm11.jpg,powdery_mildew,Külleme,5,grup_0448,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm110.jpg,powdery_mildew,Külleme,5,grup_0449,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm112.jpg,powdery_mildew,Külleme,5,grup_0451,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm113.jpg,powdery_mildew,Külleme,5,grup_0452,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm114.jpg,powdery_mildew,Külleme,5,grup_0453,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm115.jpg,powdery_mildew,Külleme,5,grup_0454,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm116.jpg,powdery_mildew,Külleme,5,grup_0455,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm117.jpg,powdery_mildew,Külleme,5,grup_0456,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm118.jpg,powdery_mildew,Külleme,5,grup_0457,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm119.jpg,powdery_mildew,Külleme,5,grup_0458,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm12.JPG,powdery_mildew,Külleme,5,grup_0459,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm120.jpg,powdery_mildew,Külleme,5,grup_0460,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm124.jpg,powdery_mildew,Külleme,5,grup_0464,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm127.jpg,powdery_mildew,Külleme,5,grup_0467,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm129.jpg,powdery_mildew,Külleme,5,grup_0469,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm13.jpg,powdery_mildew,Külleme,5,grup_0470,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm130.jpg,powdery_mildew,Külleme,5,grup_0471,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm131.jpg,powdery_mildew,Külleme,5,grup_0472,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm132.jpg,powdery_mildew,Külleme,5,grup_0473,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm133.jpg,powdery_mildew,Külleme,5,grup_0474,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm134.jpg,powdery_mildew,Külleme,5,grup_0475,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm135.jpg,powdery_mildew,Külleme,5,grup_0476,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm136.jpg,powdery_mildew,Külleme,5,grup_0477,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm138.jpg,powdery_mildew,Külleme,5,grup_0479,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm139.jpg,powdery_mildew,Külleme,5,grup_0480,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm141.jpg,powdery_mildew,Külleme,5,grup_0483,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm142.jpg,powdery_mildew,Külleme,5,grup_0484,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm143.jpg,powdery_mildew,Külleme,5,grup_0485,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm144.jpg,powdery_mildew,Külleme,5,grup_0486,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm145.jpg,powdery_mildew,Külleme,5,grup_0487,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm146.jpg,powdery_mildew,Külleme,5,grup_0488,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm148.jpg,powdery_mildew,Külleme,5,grup_0490,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm149.jpg,powdery_mildew,Külleme,5,grup_0491,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm15.JPG,powdery_mildew,Külleme,5,grup_0492,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm150.jpg,powdery_mildew,Külleme,5,grup_0493,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm152.jpg,powdery_mildew,Külleme,5,grup_0495,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm153.jpg,powdery_mildew,Külleme,5,grup_0496,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm155.jpg,powdery_mildew,Külleme,5,grup_0498,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm156.JPG,powdery_mildew,Külleme,5,grup_0499,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm157.JPG,powdery_mildew,Külleme,5,grup_0500,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm16.JPG,powdery_mildew,Külleme,5,grup_0501,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm17.jpg,powdery_mildew,Külleme,5,grup_0502,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm18.JPG,powdery_mildew,Külleme,5,grup_0503,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm19.JPG,powdery_mildew,Külleme,5,grup_0504,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm20.JPG,powdery_mildew,Külleme,5,grup_0506,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm22.JPG,powdery_mildew,Külleme,5,grup_0508,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm25.jpg,powdery_mildew,Külleme,5,grup_0511,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm27.jpg,powdery_mildew,Külleme,5,grup_0513,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm28.jpg,powdery_mildew,Külleme,5,grup_0514,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm29.jpg,powdery_mildew,Külleme,5,grup_0515,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm3.JPG,powdery_mildew,Külleme,5,grup_0516,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm30.jpg,powdery_mildew,Külleme,5,grup_0517,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm31.jpg,powdery_mildew,Külleme,5,grup_0518,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm32.jpg,powdery_mildew,Külleme,5,grup_0519,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm33.jpg,powdery_mildew,Külleme,5,grup_0520,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm34.JPG,powdery_mildew,Külleme,5,grup_0521,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm37.jpg,powdery_mildew,Külleme,5,grup_0524,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm4.JPG,powdery_mildew,Külleme,5,grup_0527,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm40.jpg,powdery_mildew,Külleme,5,grup_0528,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm42.JPG,powdery_mildew,Külleme,5,grup_0530,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm44.jpg,powdery_mildew,Külleme,5,grup_0532,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm45.jpg,powdery_mildew,Külleme,5,grup_0533,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm47.jpg,powdery_mildew,Külleme,5,grup_0535,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm48.jpg,powdery_mildew,Külleme,5,grup_0536,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm49.jpg,powdery_mildew,Külleme,5,grup_0537,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm5.JPG,powdery_mildew,Külleme,5,grup_0538,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm50.jpg,powdery_mildew,Külleme,5,grup_0539,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm51.jpg,powdery_mildew,Külleme,5,grup_0540,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm52.jpg,powdery_mildew,Külleme,5,grup_0541,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm53.jpg,powdery_mildew,Külleme,5,grup_0542,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm55.jpg,powdery_mildew,Külleme,5,grup_0544,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm58.jpg,powdery_mildew,Külleme,5,grup_0547,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm59.jpg,powdery_mildew,Külleme,5,grup_0548,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm60.JPG,powdery_mildew,Külleme,5,grup_0550,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm61.JPG,powdery_mildew,Külleme,5,grup_0551,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm62.JPG,powdery_mildew,Külleme,5,grup_0552,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm64.JPG,powdery_mildew,Külleme,5,grup_0554,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm65.JPG,powdery_mildew,Külleme,5,grup_0555,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm66.JPG,powdery_mildew,Külleme,5,grup_0556,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm68.JPG,powdery_mildew,Külleme,5,grup_0558,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm70.JPG,powdery_mildew,Külleme,5,grup_0561,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm71.JPG,powdery_mildew,Külleme,5,grup_0562,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm72.JPG,powdery_mildew,Külleme,5,grup_0563,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm73.JPG,powdery_mildew,Külleme,5,grup_0564,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm74.JPG,powdery_mildew,Külleme,5,grup_0565,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm75.JPG,powdery_mildew,Külleme,5,grup_0566,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm8.jpg,powdery_mildew,Külleme,5,grup_0571,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm80.JPG,powdery_mildew,Külleme,5,grup_0572,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm81.JPG,powdery_mildew,Külleme,5,grup_0573,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm82.JPG,powdery_mildew,Külleme,5,grup_0574,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm83.JPG,powdery_mildew,Külleme,5,grup_0575,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm84.JPG,powdery_mildew,Külleme,5,grup_0576,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm86.JPG,powdery_mildew,Külleme,5,grup_0578,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm87.JPG,powdery_mildew,Külleme,5,grup_0579,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm89.JPG,powdery_mildew,Külleme,5,grup_0581,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm90.jpg,powdery_mildew,Külleme,5,grup_0583,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm93.jpg,powdery_mildew,Külleme,5,grup_0586,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm94.jpg,powdery_mildew,Külleme,5,grup_0587,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm95.jpg,powdery_mildew,Külleme,5,grup_0588,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm96.jpg,powdery_mildew,Külleme,5,grup_0589,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/powdery_mildew/pm99.jpg,powdery_mildew,Külleme,5,grup_0592,kaynakta_bolum_yok,egitim
+veri/ham/domates_hastalik/health/h10.jpg,health,Sağlıklı domates yaprağı,0,grup_0261,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/health/h101.jpg,health,Sağlıklı domates yaprağı,0,grup_0263,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/health/h104.jpg,health,Sağlıklı domates yaprağı,0,grup_0266,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/health/h15.jpg,health,Sağlıklı domates yaprağı,0,grup_0273,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/health/h17.jpg,health,Sağlıklı domates yaprağı,0,grup_0275,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/health/h18.jpg,health,Sağlıklı domates yaprağı,0,grup_0276,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/health/h19.jpg,health,Sağlıklı domates yaprağı,0,grup_0277,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/health/h25.jpg,health,Sağlıklı domates yaprağı,0,grup_0281,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/health/h30.jpg,health,Sağlıklı domates yaprağı,0,grup_0286,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/health/h31.jpg,health,Sağlıklı domates yaprağı,0,grup_0287,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/health/h36.jpg,health,Sağlıklı domates yaprağı,0,grup_0292,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/health/h37.jpg,health,Sağlıklı domates yaprağı,0,grup_0293,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/health/h38.jpg,health,Sağlıklı domates yaprağı,0,grup_0294,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/health/h44.jpg,health,Sağlıklı domates yaprağı,0,grup_0300,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/health/h48.jpg,health,Sağlıklı domates yaprağı,0,grup_0303,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/health/h82.jpg,health,Sağlıklı domates yaprağı,0,grup_0327,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/bacterial_spot/Bs101.JPG,bacterial_spot,Bakteriyel leke,1,grup_0003,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/bacterial_spot/Bs18.JPG,bacterial_spot,Bakteriyel leke,1,grup_0020,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/bacterial_spot/Bs29.JPG,bacterial_spot,Bakteriyel leke,1,grup_0031,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/bacterial_spot/Bs40.JPG,bacterial_spot,Bakteriyel leke,1,grup_0044,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/bacterial_spot/Bs44.JPG,bacterial_spot,Bakteriyel leke,1,grup_0048,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/bacterial_spot/Bs47.JPG,bacterial_spot,Bakteriyel leke,1,grup_0051,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/bacterial_spot/Bs49.JPG,bacterial_spot,Bakteriyel leke,1,grup_0053,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/bacterial_spot/Bs5.JPG,bacterial_spot,Bakteriyel leke,1,grup_0054,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/bacterial_spot/Bs59.JPG,bacterial_spot,Bakteriyel leke,1,grup_0064,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/bacterial_spot/Bs63.JPG,bacterial_spot,Bakteriyel leke,1,grup_0069,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/bacterial_spot/Bs65.JPG,bacterial_spot,Bakteriyel leke,1,grup_0071,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/bacterial_spot/Bs67.JPG,bacterial_spot,Bakteriyel leke,1,grup_0073,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/bacterial_spot/Bs87.JPG,bacterial_spot,Bakteriyel leke,1,grup_0095,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/bacterial_spot/Bs89.JPG,bacterial_spot,Bakteriyel leke,1,grup_0097,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/bacterial_spot/Bs9.JPG,bacterial_spot,Bakteriyel leke,1,grup_0098,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/bacterial_spot/Bs96.JPG,bacterial_spot,Bakteriyel leke,1,grup_0105,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/black_mold/Blm10.jpg,black_mold,Siyah küf,2,grup_0110,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/black_mold/Blm16.jpg,black_mold,Siyah küf,2,grup_0116,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/black_mold/Blm2.jpg,black_mold,Siyah küf,2,grup_0120,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/black_mold/Blm30.JPG,black_mold,Siyah küf,2,grup_0132,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/black_mold/Blm41.JPG,black_mold,Siyah küf,2,grup_0144,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/black_mold/Blm42.JPG,black_mold,Siyah küf,2,grup_0145,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/black_mold/Blm44.JPG,black_mold,Siyah küf,2,grup_0147,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/black_mold/Blm55.JPG,black_mold,Siyah küf,2,grup_0159,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/black_mold/Blm65.JPG,black_mold,Siyah küf,2,grup_0170,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/black_mold/Blm8.jpg,black_mold,Siyah küf,2,grup_0174,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/gray_spot/Gls12.jpg,gray_spot,Gri leke,3,grup_0179,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/gray_spot/Gls19.jpg,gray_spot,Gri leke,3,grup_0186,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/gray_spot/Gls25.jpg,gray_spot,Gri leke,3,grup_0193,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/gray_spot/Gls28.JPG,gray_spot,Gri leke,3,grup_0196,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/gray_spot/Gls46.jpg,gray_spot,Gri leke,3,grup_0216,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/gray_spot/Gls50.JPG,gray_spot,Gri leke,3,grup_0221,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/gray_spot/Gls53.JPG,gray_spot,Gri leke,3,grup_0224,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/gray_spot/Gls58.JPG,gray_spot,Gri leke,3,grup_0229,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/gray_spot/Gls66.JPG,gray_spot,Gri leke,3,grup_0238,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/gray_spot/Gls72.jpg,gray_spot,Gri leke,3,grup_0245,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/gray_spot/Gls75.jpg,gray_spot,Gri leke,3,grup_0248,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/gray_spot/Gls80.JPG,gray_spot,Gri leke,3,grup_0254,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/late_blight/Lb17.JPG,late_blight,Geç yanıklık,4,grup_0349,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/late_blight/Lb18.JPG,late_blight,Geç yanıklık,4,grup_0350,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/late_blight/Lb34.JPG,late_blight,Geç yanıklık,4,grup_0368,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/late_blight/Lb39.JPG,late_blight,Geç yanıklık,4,grup_0373,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/late_blight/Lb43.JPG,late_blight,Geç yanıklık,4,grup_0378,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/late_blight/Lb50.JPG,late_blight,Geç yanıklık,4,grup_0386,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/late_blight/Lb55.JPG,late_blight,Geç yanıklık,4,grup_0391,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/late_blight/Lb71.JPG,late_blight,Geç yanıklık,4,grup_0409,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/late_blight/Lb78.JPG,late_blight,Geç yanıklık,4,grup_0416,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/late_blight/Lb81.JPG,late_blight,Geç yanıklık,4,grup_0420,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/late_blight/Lb83.JPG,late_blight,Geç yanıklık,4,grup_0422,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/late_blight/Lb84.JPG,late_blight,Geç yanıklık,4,grup_0423,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/late_blight/Lb85.JPG,late_blight,Geç yanıklık,4,grup_0424,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/late_blight/Lb88.JPG,late_blight,Geç yanıklık,4,grup_0427,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/late_blight/Lb98.JPG,late_blight,Geç yanıklık,4,grup_0435,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/powdery_mildew/pm108.jpg,powdery_mildew,Külleme,5,grup_0446,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/powdery_mildew/pm111.jpg,powdery_mildew,Külleme,5,grup_0450,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/powdery_mildew/pm121.jpg,powdery_mildew,Külleme,5,grup_0461,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/powdery_mildew/pm122.jpg,powdery_mildew,Külleme,5,grup_0462,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/powdery_mildew/pm123.jpg,powdery_mildew,Külleme,5,grup_0463,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/powdery_mildew/pm125.jpg,powdery_mildew,Külleme,5,grup_0465,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/powdery_mildew/pm128.jpg,powdery_mildew,Külleme,5,grup_0468,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/powdery_mildew/pm14.JPG,powdery_mildew,Külleme,5,grup_0481,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/powdery_mildew/pm140.jpg,powdery_mildew,Külleme,5,grup_0482,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/powdery_mildew/pm21.JPG,powdery_mildew,Külleme,5,grup_0507,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/powdery_mildew/pm43.JPG,powdery_mildew,Külleme,5,grup_0531,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/powdery_mildew/pm56.JPG,powdery_mildew,Külleme,5,grup_0545,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/powdery_mildew/pm57.jpg,powdery_mildew,Külleme,5,grup_0546,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/powdery_mildew/pm6.jpg,powdery_mildew,Külleme,5,grup_0549,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/powdery_mildew/pm63.JPG,powdery_mildew,Külleme,5,grup_0553,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/powdery_mildew/pm69.JPG,powdery_mildew,Külleme,5,grup_0559,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/powdery_mildew/pm7.jpg,powdery_mildew,Külleme,5,grup_0560,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/powdery_mildew/pm76.JPG,powdery_mildew,Külleme,5,grup_0567,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/powdery_mildew/pm78.JPG,powdery_mildew,Külleme,5,grup_0569,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/powdery_mildew/pm88.JPG,powdery_mildew,Külleme,5,grup_0580,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/powdery_mildew/pm9.jpg,powdery_mildew,Külleme,5,grup_0582,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/powdery_mildew/pm92.jpg,powdery_mildew,Külleme,5,grup_0585,kaynakta_bolum_yok,test
+veri/ham/domates_hastalik/powdery_mildew/pm98.jpg,powdery_mildew,Külleme,5,grup_0591,kaynakta_bolum_yok,test

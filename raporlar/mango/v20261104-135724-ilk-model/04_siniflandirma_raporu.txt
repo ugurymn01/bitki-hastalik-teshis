@@ -1,0 +1,14 @@
+                                      precision    recall  f1-score   support
+
+              Sağlıklı mango yaprağı     1.0000    1.0000    1.0000        75
+                           Antraknoz     0.9615    1.0000    0.9804        75
+                   Bakteriyel kanser     1.0000    0.9867    0.9933        75
+Yaprak kesici böcek (cutting weevil)     1.0000    0.9730    0.9863        74
+          Sürgün kuruması (die back)     1.0000    0.9867    0.9933        75
+             Gal sineği (gall midge)     1.0000    1.0000    1.0000        75
+                             Külleme     1.0000    1.0000    1.0000        75
+                             Is küfü     0.9868    1.0000    0.9934        75
+
+                            accuracy                         0.9933       599
+                           macro avg     0.9935    0.9933    0.9933       599
+                        weighted avg     0.9935    0.9933    0.9933       599

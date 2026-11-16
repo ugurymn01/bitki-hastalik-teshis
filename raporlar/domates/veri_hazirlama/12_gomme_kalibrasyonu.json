@@ -1,0 +1,58 @@
+{
+  "plant_id": "domates",
+  "kaynak_klasor": "veri\\ham\\sebze_verisi",
+  "olusturulma_zamani": "2026-10-21T17:02:48",
+  "ayni_sinif_cift_sayisi": 71938,
+  "kosinus_yuzdelikleri": {
+    "p50": 0.8688,
+    "p90": 0.9179,
+    "p99": 0.9443,
+    "p99.9": 0.9579,
+    "p99.99": 0.9702
+  },
+  "esik_tablosu": [
+    {
+      "esik": 0.85,
+      "ayni_sinif_cift_sayisi": 46440,
+      "birlesen_grup_sayisi": 7,
+      "en_buyuk_grup": 236
+    },
+    {
+      "esik": 0.88,
+      "ayni_sinif_cift_sayisi": 28978,
+      "birlesen_grup_sayisi": 8,
+      "en_buyuk_grup": 236
+    },
+    {
+      "esik": 0.9,
+      "ayni_sinif_cift_sayisi": 16535,
+      "birlesen_grup_sayisi": 12,
+      "en_buyuk_grup": 233
+    },
+    {
+      "esik": 0.92,
+      "ayni_sinif_cift_sayisi": 6384,
+      "birlesen_grup_sayisi": 33,
+      "en_buyuk_grup": 199
+    },
+    {
+      "esik": 0.94,
+      "ayni_sinif_cift_sayisi": 1248,
+      "birlesen_grup_sayisi": 48,
+      "en_buyuk_grup": 146
+    },
+    {
+      "esik": 0.96,
+      "ayni_sinif_cift_sayisi": 50,
+      "birlesen_grup_sayisi": 36,
+      "en_buyuk_grup": 6
+    },
+    {
+      "esik": 0.98,
+      "ayni_sinif_cift_sayisi": 2,
+      "birlesen_grup_sayisi": 2,
+      "en_buyuk_grup": 2
+    }
+  ],
+  "nasil_okunur": "Önizleme sayfasında yüksek kosinüslü bantlardan örnek çiftler var. Aynı yaprak çiftlerinin bittiği, farklı yaprakların başladığı aralığın hemen üstünü eşik seçin. 'en_buyuk_grup' değeri hızla büyüyorsa eşik fazla gevşektir."
+}

@@ -1,0 +1,3 @@
+﻿bolum_a,bolum_b,dosya_a,dosya_b,dhash_uzakligi,phash_uzakligi,kosinus,yontem,sinif_a,sinif_b,ayni_grup
+dogrulama,egitim,C:\Users\ugur.yaman\Desktop\bitki-hastalik-teshis\veri\ham\mango\Bacterial Canker\IMG_20211106_121102 (Custom).jpg,C:\Users\ugur.yaman\Desktop\bitki-hastalik-teshis\veri\ham\mango\Gall Midge\IMG_20211106_162943 (Custom).jpg,2,8,0.7389928102493286,hash,2,5,False
+egitim,test,C:\Users\ugur.yaman\Desktop\bitki-hastalik-teshis\veri\ham\mango\Healthy\20211231_124240 (Custom).jpg,C:\Users\ugur.yaman\Desktop\bitki-hastalik-teshis\veri\ham\mango\Powdery Mildew\20211109_121504 (Custom).jpg,4,8,0.6269150972366333,hash,0,6,False

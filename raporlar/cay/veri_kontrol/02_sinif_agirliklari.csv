@@ -1,0 +1,8 @@
+﻿sinif_indeksi,sinif,turkce_sinif,egitim_goruntu_sayisi,sinif_agirligi,egitimde_kullanildi
+0,healthy_leaf,Sağlıklı çay yaprağı,655,0.80567066521265,True
+1,tea_algal_leaf_spot,Alg yaprak lekesi (tea algal leaf spot),292,1.8072407045009784,True
+2,brown_blight,Kahverengi yanıklık (brown blight),354,1.4907183212267958,True
+3,gray_blight,Gri yanıklık (gray blight),709,0.7443078782994157,True
+4,helopeltis,Helopeltis (çay sivrisinek böceği),425,1.2416806722689075,True
+5,red_spider,Kırmızı örümcek akarı (red spider),361,1.4618124258013454,True
+6,green_mirid_bug,Yeşil mirid böceği (green mirid bug),898,0.5876551065860642,True

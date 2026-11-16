@@ -1,0 +1,10 @@
+# defterler/*.ipynb ve deneyler/clip için ek paketler (requirements-training.txt'e EKLENİR).
+#   pip install -r requirements-training.txt -r requirements-defterler.txt
+jupyterlab>=4.0
+ipykernel>=6.0
+seaborn>=0.13
+ImageHash>=4.3
+ftfy
+regex
+# CLIP karşılaştırması (deneyler/clip) için OpenAI'ın resmî paketi PyPI'da değil, GitHub'dan kurulur:
+#   pip install git+https://github.com/openai/CLIP.git

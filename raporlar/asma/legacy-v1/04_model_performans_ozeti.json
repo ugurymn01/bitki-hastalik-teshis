@@ -1,0 +1,29 @@
+{
+    "test_goruntu_sayisi": 312,
+    "test_dogrulugu_guven_araligi95": [
+        0.9544203264428626,
+        0.9890905980205393
+    ],
+    "otomatik_sonuc_dogrulugu_guven_araligi95": [
+        0.9761785615617218,
+        0.9981820224791673
+    ],
+    "test_dogrulugu": 0.9775641025641025,
+    "weighted_f1": 0.9775996188008187,
+    "guven_esigi": 0.7,
+    "otomatik_sonuc_sayisi": 302,
+    "otomatik_sonuc_orani": 0.967948717948718,
+    "otomatik_sonuc_dogrulugu": 0.9933774834437086,
+    "incelemeye_giden": 10,
+    "otomatikten_gecen_yanlis": 2,
+    "yuksek_guvenli_yanlis_sayisi": 2,
+    "model": "resnet18",
+    "plant_id": "asma",
+    "model_surumu": "legacy-v1",
+    "grup_bazli_test_dogrulugu": 0.9770491803278688,
+    "test_grup_sayisi": 305,
+    "zayif_destekli_siniflar": [
+        "Bakteriyel Yaprak Lekesi"
+    ],
+    "degerlendirme_zamani": "2026-10-21T14:12:41"
+}

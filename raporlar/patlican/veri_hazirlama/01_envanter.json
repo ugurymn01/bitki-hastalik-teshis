@@ -1,0 +1,48 @@
+{
+  "plant_id": "patlican",
+  "kaynak_klasor": "veri\\ham\\sebze_verisi",
+  "olusturulma_zamani": "2026-11-02T14:27:06",
+  "sinif_sayisi": 9,
+  "toplam_goruntu_sayisi": 685,
+  "dosya_turleri": {
+    ".jpg": 685
+  },
+  "siniflar": [
+    {
+      "sinif": "eggplant__EB",
+      "goruntu_sayisi": 74
+    },
+    {
+      "sinif": "eggplant__FB",
+      "goruntu_sayisi": 36
+    },
+    {
+      "sinif": "eggplant__healthy",
+      "goruntu_sayisi": 92
+    },
+    {
+      "sinif": "eggplant__JAS",
+      "goruntu_sayisi": 34
+    },
+    {
+      "sinif": "eggplant__K",
+      "goruntu_sayisi": 106
+    },
+    {
+      "sinif": "eggplant__MIT",
+      "goruntu_sayisi": 75
+    },
+    {
+      "sinif": "eggplant__MIT_EB",
+      "goruntu_sayisi": 95
+    },
+    {
+      "sinif": "eggplant__N",
+      "goruntu_sayisi": 67
+    },
+    {
+      "sinif": "eggplant__N_K",
+      "goruntu_sayisi": 106
+    }
+  ]
+}

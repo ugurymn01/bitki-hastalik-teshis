@@ -1,0 +1,96 @@
+# Domates yaprağı zararlı ve besin eksikliği uzman modeli (OLID I veri seti, domates bölümü).
+# NOT: Bu veri setinde domates için HASTALIK (mantar/bakteri/virüs) sınıfı yoktur; yalnızca sağlıklı,
+# zararlı (böcek/akar) ve besin eksikliği sınıfları vardır.
+#
+# DİKKAT (veri uyarıları, ayrıntı: raporlar/domates/veri_hazirlama/):
+#  - Çekim ayı sınıfla örtüşüyor (galeri sineği: Mart 2022; akar: Ağustos 2022). Model hastalığı değil
+#    mevsim/ışığı öğrenmiş olabilir. Kısayol testi (13_kisayol_testi.json): arka plan sayılarıyla bile
+#    sınıflar yüksek oranda ayrışıyor. Sonuçlara temkinli bakın, mümkünse farklı kaynaktan dış doğrulama ekleyin.
+#  - 4 küçük sınıfta (n, k, n_k, jas_mit) test kümesinde yalnızca 4-5 görüntü var.
+#  - Aynı yaprağın üst/alt yüzü ayrı fotoğraf olabilir; bunlar benzerlik kontrolüyle yakalanamaz.
+plant_id: domates
+display_name: Domates Yaprağı Zararlı ve Besin Eksikliği
+
+# --- veri (bölme: prepare_dataset.py --step export-split --suffix _v1 ile üretildi) ---
+# Aynı yaprağın tekrar çekimleri gruplanarak bölündü; iki farklı sınıfta görünen 47 görüntü (etiket çelişkisi)
+# çıkarıldı. Ham veri ve çıkarılanların listesi: raporlar/domates/veri_hazirlama/10_bolunme_disa_aktarma_v1.json
+split_csv: veri/islenmis/domates/domates_grup_tabanli_bolumler_v1.csv
+class_info_json: veri/islenmis/domates/domates_sinif_bilgileri.json
+prepared_image_column: hazir_dosya_yolu
+raw_image_column: dosya_yolu
+label_column: sinif_indeksi
+group_column: benzerlik_grubu
+split_column: yeni_veri_bolumu
+train_split_name: egitim
+validation_split_name: dogrulama
+test_split_name: test
+prepared_image_directory: veri/islenmis/domates/hazir_goruntuler
+
+# --- model ---
+model_architecture: resnet18
+pretrained: true
+image_size: 224          # küçük belirtiler (akar) için sonra 384 denenebilir
+batch_size: 32
+num_workers: 0
+
+# --- eğitim ---
+stage1_epochs: 8
+fine_tune_epochs: 15
+early_stopping_patience: 5
+stage1_early_stopping_patience: 3
+stage1_learning_rate: 0.001
+backbone_learning_rate: 0.0001
+classifier_learning_rate: 0.0005
+weight_decay: 0.0001
+use_class_weights: true  # sınıflar dengesiz (220'ye karşı 30)
+grad_clip_norm: 5.0
+random_seed: 42
+retrain_stage1: false
+
+# --- güven eşiği ---
+confidence_threshold: 0.70
+confidence_threshold_mode: validation
+
+# --- dönüşümler ---
+# Fotoğraflar 3024x3024 (neredeyse kare), siyah zemin üzerinde tek yaprak, yaprak ortada:
+# yaprak kırpma kapalı; kare olmayan birkaç görüntü için kareye tamamlama SİYAH dolguyla yapılır.
+preprocessing:
+  crop_leaf: false
+  pad_to_square: true
+  pad_color: [0, 0, 0]
+augmentation:
+  horizontal_flip: true
+  vertical_flip: false
+  rotation_degrees: 0
+  color_jitter: false    # renk önemli; kısayol riski için parlaklık artırması ayrı bir deneme olarak düşünülebilir
+
+# --- bağımsız yakın-komşu (sızıntı) kontrolü: eğitimden önce görüntüler yeniden karşılaştırılır ---
+# Bölmede kullanılanlarla AYNI eşikler (siyah arka plan hash'i gevşek eşikte aşırı birleştirir, bu yüzden katı).
+near_duplicate_policy: error            # warn | error | off
+near_duplicate_dhash_threshold: 4
+near_duplicate_phash_threshold: 8
+near_duplicate_embedding_threshold: 0.96   # veri setine bağlı; prepare_dataset --step embedding-calibration ile seçildi
+
+# --- az örnekli (güvenilmez) sınıflar ---
+# Eğitimde 21-26, testte 4-5 görüntü var. Model bu sınıflardan birini tahmin ederse karar güven ne olursa olsun
+# "incelemeye yönlendirildi" olur ve tahmin çıktısında "deneysel" uyarısı görünür. Daha fazla veri gelince listeden çıkarın.
+low_reliability_classes: [jas_mit, k, n, n_k]
+
+# --- çıktılar ---
+output_model_directory: modeller/domates
+report_directory: raporlar/domates
+
+# >>> hazirlik (defter tarafından yönetilir; elle değiştirmek serbest) >>>
+hazirlik:
+  source: veri/ham/sebze_verisi
+  class_prefix: tomato__
+  similarity:
+    dhash: 4
+    phash: 8
+    embedding: 0.96
+  exclude_label_conflicts: true
+  split_suffix: _v1
+  notlar: OLID I domates. Siyah arka planda hash gevşek eşikte farklı yaprakları birleştirdi
+    (dev grup), bu yüzden hash katı (4/8); gömme eşiği 0.96 kalibrasyon önizlemesine
+    bakılarak seçildi. 47 çelişen (iki sınıfta görünen) görüntü bölmeden çıkarıldı.
+# <<< hazirlik <<<

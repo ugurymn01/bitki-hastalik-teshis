@@ -1,0 +1,47 @@
+{
+    "bitki": "Lif Kabağı Yaprağı Zararlı ve Besin Eksikliği",
+    "plant_id": "lif_kabagi",
+    "toplam_goruntu": 430,
+    "toplam_sinif": 7,
+    "toplam_benzerlik_grubu": 423,
+    "birden_fazla_goruntulu_grup": 7,
+    "en_buyuk_grup": 2,
+    "bolum_sayilari": {
+        "egitim": 300,
+        "dogrulama": 66,
+        "test": 64
+    },
+    "goruntu_boyutu": 224,
+    "on_isleme": {
+        "crop_leaf": false,
+        "pad_to_square": true,
+        "pad_color": [
+            0,
+            0,
+            0
+        ],
+        "leaf_saturation_threshold": 30,
+        "leaf_margin_ratio": 0.08,
+        "leaf_max_side": 600
+    },
+    "artirma": {
+        "horizontal_flip": true,
+        "vertical_flip": false,
+        "rotation_degrees": 0,
+        "color_jitter": false
+    },
+    "uyarilar": [],
+    "yakin_komsu_kontrolu": {
+        "yakin_cift_sayisi": 0,
+        "etkilenen_goruntu_sayisi": 0,
+        "bolum_ciftleri": {},
+        "test_goruntusu_etkilenen": 0,
+        "dhash_esigi": 2,
+        "phash_esigi": 4,
+        "embedding_esigi": 0.98,
+        "farkli_sinifli_yakin_cift": 0,
+        "test_goruntu_sayisi": 64,
+        "politika": "error"
+    },
+    "olusturma": "2026-11-03T17:25:27"
+}

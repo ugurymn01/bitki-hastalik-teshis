@@ -1,0 +1,49 @@
+{
+    "bitki": "Çay Yaprağı Hastalık ve Zararlı (teaLeafBD)",
+    "plant_id": "cay",
+    "toplam_goruntu": 5276,
+    "toplam_sinif": 7,
+    "toplam_benzerlik_grubu": 3238,
+    "birden_fazla_goruntulu_grup": 1252,
+    "en_buyuk_grup": 20,
+    "bolum_sayilari": {
+        "egitim": 3694,
+        "dogrulama": 791,
+        "test": 791
+    },
+    "goruntu_boyutu": 224,
+    "on_isleme": {
+        "crop_leaf": false,
+        "pad_to_square": true,
+        "pad_color": [
+            255,
+            255,
+            255
+        ],
+        "leaf_saturation_threshold": 30,
+        "leaf_margin_ratio": 0.08,
+        "leaf_max_side": 600
+    },
+    "artirma": {
+        "horizontal_flip": true,
+        "vertical_flip": false,
+        "rotation_degrees": 0,
+        "color_jitter": false
+    },
+    "uyarilar": [
+        "40 yakın görüntü çiftinin etiketleri farklı (olası etiket çelişkisi)."
+    ],
+    "yakin_komsu_kontrolu": {
+        "yakin_cift_sayisi": 0,
+        "etkilenen_goruntu_sayisi": 0,
+        "bolum_ciftleri": {},
+        "test_goruntusu_etkilenen": 0,
+        "dhash_esigi": 4,
+        "phash_esigi": 8,
+        "embedding_esigi": 0.97,
+        "farkli_sinifli_yakin_cift": 40,
+        "test_goruntu_sayisi": 791,
+        "politika": "error"
+    },
+    "olusturma": "2026-11-04T16:45:36"
+}

@@ -1,0 +1,120 @@
+# YENİ BİTKİ İÇİN YAML ŞABLONU — kopyalayın: configs/cilek.yaml
+# `<...>` ile işaretli yerleri doldurun. Bu dosya configs/sablon/ altında olduğu için train_all.py tarafından
+# OTOMATİK ÇALIŞTIRILMAZ. Ayrıntılı adımlar: YENI_VERI_RECETESI.md
+#
+# Not: Bu şablondaki değerlerin çoğu (eşikler, ön işleme) VERİ SETİNE BAĞLIDIR; örnek değerleri
+# configs/narenciye.yaml ve configs/domates.yaml dosyalarında görebilirsiniz.
+
+plant_id: cilek                      # küçük harf, rakam, alt çizgi (örn. domates)
+display_name: Çilek Hastalıkları (yaprak, meyve, çiçek)             # örn. Domates Yaprağı Zararlı ve Besin Eksikliği
+
+# --- veri (prepare_dataset.py --step export-split ile üretildi) ---
+split_csv: veri/islenmis/cilek/cilek_grup_tabanli_bolumler_v1.csv
+class_info_json: veri/islenmis/cilek/cilek_sinif_bilgileri.json
+prepared_image_column: hazir_dosya_yolu
+raw_image_column: dosya_yolu
+label_column: sinif_indeksi
+group_column: benzerlik_grubu
+split_column: yeni_veri_bolumu
+train_split_name: egitim
+validation_split_name: dogrulama
+test_split_name: test
+prepared_image_directory: veri/islenmis/cilek/hazir_goruntuler
+
+# --- model ---
+model_architecture: resnet18
+pretrained: true
+image_size: 224                        # küçük belirtiler için 384 denenebilir
+batch_size: 32
+num_workers: 0                         # Windows/Jupyter için 0
+
+# --- eğitim ---
+stage1_epochs: 8
+fine_tune_epochs: 15
+early_stopping_patience: 5
+stage1_early_stopping_patience: 3
+stage1_learning_rate: 0.001
+backbone_learning_rate: 0.0001
+classifier_learning_rate: 0.0005
+weight_decay: 0.0001
+use_class_weights: true                # sınıflar dengesizse true
+grad_clip_norm: 5.0
+random_seed: 42
+retrain_stage1: false
+
+# --- güven eşiği ---
+confidence_threshold: 0.70             # doğrulamadan seçilemezse yedek değer
+confidence_threshold_mode: validation
+
+# --- dönüşümler ---
+preprocessing:
+  crop_leaf: false                     # yaprak ortada/kırpılmışsa false; geniş sahnelerde true
+  pad_to_square: true
+  pad_color: [255, 255, 255]                 # arka plan siyahsa [0,0,0], beyazsa [255,255,255]
+augmentation:
+  horizontal_flip: true
+  vertical_flip: false
+  rotation_degrees: 0
+  color_jitter: false                  # renk önemli: bilinçli karar olmadan açmayın
+
+# --- bağımsız yakın-komşu (sızıntı) kontrolü: bölmede kullandığınız eşiklerle AYNI olmalı ---
+near_duplicate_policy: error           # warn | error | off
+near_duplicate_dhash_threshold: 4
+near_duplicate_phash_threshold: 8
+near_duplicate_embedding_threshold: 0.97
+
+# --- az örnekli (güvenilmez) sınıflar: bu sınıflar tahmin edilirse karar hep "incelemeye yönlendirildi" ---
+# low_reliability_classes: []
+
+# --- dış doğrulama (isteğe bağlı; model seçiminde kullanılmaz, yalnızca raporlanır) ---
+# external_validation_csv: veri/islenmis/cilek/cilek_dis_dogrulama.csv
+
+# --- veri hazırlama kararları (İSTEĞE BAĞLI) ---
+# Yazılırsa `prepare_dataset.py --config configs/cilek.yaml --step ...` uzun seçenekler olmadan çalışır; komuttaki
+# seçenekler YAML'ın üzerine geçer. Defter (defterler/10_*_veri_analizi.ipynb) bu bloğu src/hazirlik_yaz.py ile yazar; elle de yazılabilir.
+# hazirlik:
+#   source: veri/ham/<klasor>            # ham veri klasörü
+#   class_prefix: <onek>__               # klasörde birden fazla bitki varsa
+#   extensions: [.jpg]                   # (isteğe bağlı) yalnızca bu dosya türleri
+#   exact_size: 256x256                  # (isteğe bağlı) yalnızca tam bu boyut
+#   min_edge: 224                        # (isteğe bağlı) en kısa kenar en az bu kadar
+#   exclude_classes: []                  # bölmeden çıkarılacak ham sınıf klasörleri
+#   similarity: {dhash: 4, phash: 8, embedding: 0.0}   # kalibrasyonla seçilir (0 = gömme kapalı)
+#   exclude_label_conflicts: false
+#   split_suffix: _v1
+#   notlar: "neden bu ayarlar seçildi"
+
+# --- çıktılar ---
+output_model_directory: modeller/cilek
+report_directory: raporlar/cilek
+
+# >>> hazirlik (defter tarafından yönetilir; elle değiştirmek serbest) >>>
+hazirlik:
+  source: veri/ham/cilek_birlesik
+  class_prefix: ''
+  similarity:
+    dhash: 4
+    phash: 8
+    embedding: 0.97
+  exclude_label_conflicts: true
+  split_suffix: _v1
+  notlar: 'Çilek (Kaggle Strawberry Disease Detection Dataset, usmanafzaal; Afzaal
+    ve ark., Sensors 2021, 21, 6565; lisans doğrulanmadı, kaynak kredileri veri/ham/çilek/Dataset.txt
+    içinde: Bugwood, üniversiteler, PaDIL vb.): orijinal veri örnek segmentasyonu
+    (çokgen JSON) verisi; biz fotoğraf başına tek etiket kullandık. 2500 benzersiz
+    fotoğraf (train 1450 + val 307 + test 743); ''Test Disease Severity Level'' klasörü
+    test klasörünün kopyası olduğu için KULLANILMADI. 2 farklı hastalık içeren 9 fotoğraf
+    çıkarıldı. SAĞLIKLI SINIF YOK: model hiçbir zaman sağlıklı diyemez. Sınıfların
+    bir kısmı yaprak değil meyve/çiçek hastalığı (gray_mold, anthracnose_fruit_rot,
+    blossom_blight, powdery_mildew_fruit). Yazarların hazır bölmesinde test fotoğraflarının
+    %6''sının (gömme>=0.97) ve %11''inin (>=0.95) train''de çok yakın benzeri var;
+    bu bölme kullanılmadı, gruplu bölme yapıldı. Gömme eşiği 0.97: 0.96''da powdery_mildew_fruit
+    sınıfında zincirleme birleşme (26), 0.95''te 180 grup oluşuyor. blossom_blight
+    sınıfında aynı çiçeğin 25 art arda karesi gerçekten tek sahne (blossom_blight54-78),
+    bu yüzden dev grup sınırı bu defterde %15''e çıkarıldı (DEV_GRUP_ORANI). Etiket
+    çelişkisi 2 foto (çıkarıldı), birebir aynı 37 grup. Kısayol riski YÜKSEK (arka
+    plan %65, şans %14.3), ama çiçek/yaprak/meyve sınıfları sahnede farklı organ taşıdığı
+    için bu kısmen meşru. Fotoğraflar farklı kaynaklardan ve 2004-2020 arası EXIF
+    tarihleriyle karışık. Zaman kuralı kapalı (dosya adlarında çekim zamanı yok).
+    anthracnose_fruit_rot testte 14 foto.'
+# <<< hazirlik <<<

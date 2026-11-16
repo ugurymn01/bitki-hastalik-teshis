@@ -1,0 +1,232 @@
+{
+  "genel": {
+    "ornek_sayisi": 685,
+    "sinif_sayisi": 9,
+    "sans_duzeyi": 0.1111111111111111,
+    "cogunluk_sinifi_orani": 0.15474452554744525,
+    "kenar": {
+      "dogruluk": 0.4058394160583942,
+      "dengeli_dogruluk": 0.41301529852753904,
+      "fark": 0.30190418741642794,
+      "risk": "yüksek"
+    },
+    "tum_goruntu": {
+      "dogruluk": 0.38394160583941606,
+      "dengeli_dogruluk": 0.3962535757775043,
+      "fark": 0.2851424646663932,
+      "risk": "yüksek"
+    },
+    "dengeli_dogruluk": 0.41301529852753904,
+    "fark": 0.30190418741642794,
+    "risk": "yüksek",
+    "grup_duyarli": false
+  },
+  "sinif_bazli": [
+    {
+      "sinif": "eb",
+      "destek": 74,
+      "recall_yalniz_kenar_sayilariyla": 0.33783783783783783
+    },
+    {
+      "sinif": "fb",
+      "destek": 36,
+      "recall_yalniz_kenar_sayilariyla": 0.5277777777777778
+    },
+    {
+      "sinif": "healthy",
+      "destek": 92,
+      "recall_yalniz_kenar_sayilariyla": 0.5108695652173914
+    },
+    {
+      "sinif": "jas",
+      "destek": 34,
+      "recall_yalniz_kenar_sayilariyla": 0.38235294117647056
+    },
+    {
+      "sinif": "k",
+      "destek": 106,
+      "recall_yalniz_kenar_sayilariyla": 0.4811320754716981
+    },
+    {
+      "sinif": "mit",
+      "destek": 75,
+      "recall_yalniz_kenar_sayilariyla": 0.18666666666666668
+    },
+    {
+      "sinif": "mit_eb",
+      "destek": 95,
+      "recall_yalniz_kenar_sayilariyla": 0.5157894736842106
+    },
+    {
+      "sinif": "n",
+      "destek": 67,
+      "recall_yalniz_kenar_sayilariyla": 0.5671641791044776
+    },
+    {
+      "sinif": "n_k",
+      "destek": 106,
+      "recall_yalniz_kenar_sayilariyla": 0.20754716981132076
+    }
+  ],
+  "yuksek_riskli_cift_sayisi": 8,
+  "en_ayrisan_ciftler": [
+    {
+      "sinif_a": "fb",
+      "sinif_b": "mit_eb",
+      "n_a": 36,
+      "n_b": 95,
+      "dengeli_dogruluk": 0.9564327485380117,
+      "dengeli_dogruluk_tum_goruntu": 0.968421052631579,
+      "risk": "yüksek",
+      "not": ""
+    },
+    {
+      "sinif_a": "fb",
+      "sinif_b": "mit",
+      "n_a": 36,
+      "n_b": 75,
+      "dengeli_dogruluk": 0.9322222222222223,
+      "dengeli_dogruluk_tum_goruntu": 0.9122222222222223,
+      "risk": "yüksek",
+      "not": ""
+    },
+    {
+      "sinif_a": "fb",
+      "sinif_b": "n",
+      "n_a": 36,
+      "n_b": 67,
+      "dengeli_dogruluk": 0.9264096185737977,
+      "dengeli_dogruluk_tum_goruntu": 0.9701492537313433,
+      "risk": "yüksek",
+      "not": ""
+    },
+    {
+      "sinif_a": "mit_eb",
+      "sinif_b": "n",
+      "n_a": 95,
+      "n_b": 67,
+      "dengeli_dogruluk": 0.9214454045561665,
+      "dengeli_dogruluk_tum_goruntu": 0.8705420267085624,
+      "risk": "yüksek",
+      "not": ""
+    },
+    {
+      "sinif_a": "mit_eb",
+      "sinif_b": "n_k",
+      "n_a": 95,
+      "n_b": 106,
+      "dengeli_dogruluk": 0.9212512413108243,
+      "dengeli_dogruluk_tum_goruntu": 0.8366931479642503,
+      "risk": "yüksek",
+      "not": ""
+    },
+    {
+      "sinif_a": "k",
+      "sinif_b": "mit_eb",
+      "n_a": 106,
+      "n_b": 95,
+      "dengeli_dogruluk": 0.9165342601787487,
+      "dengeli_dogruluk_tum_goruntu": 0.9001986097318768,
+      "risk": "yüksek",
+      "not": ""
+    },
+    {
+      "sinif_a": "eb",
+      "sinif_b": "fb",
+      "n_a": 74,
+      "n_b": 36,
+      "dengeli_dogruluk": 0.9106606606606606,
+      "dengeli_dogruluk_tum_goruntu": 0.8626126126126126,
+      "risk": "yüksek",
+      "not": ""
+    },
+    {
+      "sinif_a": "k",
+      "sinif_b": "n",
+      "n_a": 106,
+      "n_b": 67,
+      "dengeli_dogruluk": 0.9100253449732469,
+      "dengeli_dogruluk_tum_goruntu": 0.9249507181075753,
+      "risk": "yüksek",
+      "not": ""
+    }
+  ],
+  "ozellikler": [
+    "tum_gri_ortalama",
+    "tum_gri_std",
+    "tum_koyu_disi_oran",
+    "tum_acik_oran",
+    "tum_kirmizi",
+    "tum_yesil",
+    "tum_mavi",
+    "tum_doygunluk",
+    "kenar_gri_ortalama",
+    "kenar_gri_std",
+    "kenar_koyu_disi_oran",
+    "kenar_acik_oran",
+    "kenar_kirmizi",
+    "kenar_yesil",
+    "kenar_mavi",
+    "kenar_doygunluk"
+  ],
+  "uyarilar": [],
+  "yorum": [
+    "Yalnızca görüntünün DÖRT KÖŞESİNİN (arka plan) genel parlaklık/renk sayılarıyla çalışan basit bir program dengeli doğrulukta %41.3 elde etti (şans düzeyi %11.1). Kısayol riski: yüksek.",
+    "Tüm görüntünün sayılarıyla (yaprak dahil) %39.6: bu kısmen meşru olabilir (hastalıklı yaprak gerçekten daha sarı/kahverengidir), yalnızca bilgi içindir.",
+    "Yalnızca arka plan sayılarıyla %90 ve üzeri ayrışan sınıf çiftleri var: fb/mit_eb (%96), fb/mit (%93), fb/n (%93). Bu çiftlerde yüksek model doğruluğu hastalık/zararlı bilgisinden değil çekim koşulundan gelebilir."
+  ],
+  "oturum_analizi": {
+    "tarihi_olan_goruntu": 621,
+    "toplam": 685,
+    "aylar_sinif_bazli": {
+      "eb": {
+        "2022-04": 74
+      },
+      "fb": {
+        "2022-04": 3,
+        "2022-08": 11
+      },
+      "healthy": {
+        "2022-04": 76,
+        "2022-08": 16
+      },
+      "jas": {
+        "2022-04": 7,
+        "2022-08": 6
+      },
+      "k": {
+        "2022-04": 15,
+        "2022-08": 91
+      },
+      "mit": {
+        "2022-04": 70,
+        "2022-08": 5
+      },
+      "mit_eb": {
+        "2022-04": 95
+      },
+      "n": {
+        "2022-04": 45,
+        "2022-08": 1
+      },
+      "n_k": {
+        "2022-04": 66,
+        "2022-08": 40
+      }
+    },
+    "metadata_eksik_oran_sinif_bazli": {
+      "eb": 0.0,
+      "fb": 0.6111111111111112,
+      "healthy": 0.0,
+      "jas": 0.6176470588235294,
+      "k": 0.0,
+      "mit": 0.0,
+      "mit_eb": 0.0,
+      "n": 0.31343283582089554,
+      "n_k": 0.0
+    },
+    "ayrik_donemli_ciftler": [],
+    "metadata_eksikligi_sinifa_bagli": true
+  },
+  "not": "Ham klasörden çalıştı: benzerlik grupları kullanılmadı; tekrarlar sonucu hafifçe şişirebilir."
+}

@@ -1,0 +1,178 @@
+{
+  "genel": {
+    "ornek_sayisi": 3505,
+    "sinif_sayisi": 8,
+    "sans_duzeyi": 0.125,
+    "cogunluk_sinifi_orani": 0.21283880171184022,
+    "kenar": {
+      "dogruluk": 0.2085592011412268,
+      "dengeli_dogruluk": 0.20188798610557496,
+      "fark": 0.07688798610557496,
+      "risk": "düşük"
+    },
+    "tum_goruntu": {
+      "dogruluk": 0.5121255349500713,
+      "dengeli_dogruluk": 0.49227603526097263,
+      "fark": 0.36727603526097263,
+      "risk": "yüksek"
+    },
+    "dengeli_dogruluk": 0.20188798610557496,
+    "fark": 0.07688798610557496,
+    "risk": "düşük",
+    "grup_duyarli": true
+  },
+  "sinif_bazli": [
+    {
+      "sinif": "Akar zararı (mite disease)",
+      "destek": 527,
+      "recall_yalniz_kenar_sayilariyla": 0.06261859582542695
+    },
+    {
+      "sinif": "Antraknoz (anthracnose)",
+      "destek": 227,
+      "recall_yalniz_kenar_sayilariyla": 0.3964757709251101
+    },
+    {
+      "sinif": "Bakteriyel yaprak lekesi (bacterial spot)",
+      "destek": 200,
+      "recall_yalniz_kenar_sayilariyla": 0.16
+    },
+    {
+      "sinif": "Halkalı leke hastalığı (ringspot)",
+      "destek": 514,
+      "recall_yalniz_kenar_sayilariyla": 0.4727626459143969
+    },
+    {
+      "sinif": "Mozaik hastalığı (mosaic)",
+      "destek": 520,
+      "recall_yalniz_kenar_sayilariyla": 0.04038461538461539
+    },
+    {
+      "sinif": "Sağlıklı papaya yaprağı",
+      "destek": 589,
+      "recall_yalniz_kenar_sayilariyla": 0.0899830220713073
+    },
+    {
+      "sinif": "Unlu bit zararı (mealybug)",
+      "destek": 182,
+      "recall_yalniz_kenar_sayilariyla": 0.06043956043956044
+    },
+    {
+      "sinif": "Yaprak kıvırcıklığı (curl)",
+      "destek": 746,
+      "recall_yalniz_kenar_sayilariyla": 0.3324396782841823
+    }
+  ],
+  "yuksek_riskli_cift_sayisi": 0,
+  "en_ayrisan_ciftler": [
+    {
+      "sinif_a": "Antraknoz (anthracnose)",
+      "sinif_b": "Mozaik hastalığı (mosaic)",
+      "n_a": 227,
+      "n_b": 520,
+      "dengeli_dogruluk": 0.7158039647577092,
+      "dengeli_dogruluk_tum_goruntu": 0.8154481531684175,
+      "risk": "düşük",
+      "not": ""
+    },
+    {
+      "sinif_a": "Antraknoz (anthracnose)",
+      "sinif_b": "Sağlıklı papaya yaprağı",
+      "n_a": 227,
+      "n_b": 589,
+      "dengeli_dogruluk": 0.7054665938684996,
+      "dengeli_dogruluk_tum_goruntu": 0.7716842554018982,
+      "risk": "düşük",
+      "not": ""
+    },
+    {
+      "sinif_a": "Antraknoz (anthracnose)",
+      "sinif_b": "Halkalı leke hastalığı (ringspot)",
+      "n_a": 227,
+      "n_b": 514,
+      "dengeli_dogruluk": 0.7028660073021478,
+      "dengeli_dogruluk_tum_goruntu": 0.787852037230669,
+      "risk": "düşük",
+      "not": ""
+    },
+    {
+      "sinif_a": "Antraknoz (anthracnose)",
+      "sinif_b": "Yaprak kıvırcıklığı (curl)",
+      "n_a": 227,
+      "n_b": 746,
+      "dengeli_dogruluk": 0.7022681909980986,
+      "dengeli_dogruluk_tum_goruntu": 0.8012867451665859,
+      "risk": "düşük",
+      "not": ""
+    },
+    {
+      "sinif_a": "Antraknoz (anthracnose)",
+      "sinif_b": "Bakteriyel yaprak lekesi (bacterial spot)",
+      "n_a": 227,
+      "n_b": 200,
+      "dengeli_dogruluk": 0.6971145374449339,
+      "dengeli_dogruluk_tum_goruntu": 0.7512885462555066,
+      "risk": "düşük",
+      "not": ""
+    },
+    {
+      "sinif_a": "Antraknoz (anthracnose)",
+      "sinif_b": "Unlu bit zararı (mealybug)",
+      "n_a": 227,
+      "n_b": 182,
+      "dengeli_dogruluk": 0.6901171515708961,
+      "dengeli_dogruluk_tum_goruntu": 0.7871302706104468,
+      "risk": "düşük",
+      "not": ""
+    },
+    {
+      "sinif_a": "Akar zararı (mite disease)",
+      "sinif_b": "Antraknoz (anthracnose)",
+      "n_a": 527,
+      "n_b": 227,
+      "dengeli_dogruluk": 0.6697080139431074,
+      "dengeli_dogruluk_tum_goruntu": 0.76913206663936,
+      "risk": "düşük",
+      "not": ""
+    },
+    {
+      "sinif_a": "Bakteriyel yaprak lekesi (bacterial spot)",
+      "sinif_b": "Halkalı leke hastalığı (ringspot)",
+      "n_a": 200,
+      "n_b": 514,
+      "dengeli_dogruluk": 0.6091439688715953,
+      "dengeli_dogruluk_tum_goruntu": 0.7989980544747082,
+      "risk": "düşük",
+      "not": ""
+    }
+  ],
+  "ozellikler": [
+    "tum_gri_ortalama",
+    "tum_gri_std",
+    "tum_koyu_disi_oran",
+    "tum_acik_oran",
+    "tum_kirmizi",
+    "tum_yesil",
+    "tum_mavi",
+    "tum_doygunluk",
+    "kenar_gri_ortalama",
+    "kenar_gri_std",
+    "kenar_koyu_disi_oran",
+    "kenar_acik_oran",
+    "kenar_kirmizi",
+    "kenar_yesil",
+    "kenar_mavi",
+    "kenar_doygunluk"
+  ],
+  "uyarilar": [],
+  "yorum": [
+    "Yalnızca görüntünün DÖRT KÖŞESİNİN (arka plan) genel parlaklık/renk sayılarıyla çalışan basit bir program dengeli doğrulukta %20.2 elde etti (şans düzeyi %12.5). Kısayol riski: düşük.",
+    "Tüm görüntünün sayılarıyla (yaprak dahil) %49.2: bu kısmen meşru olabilir (hastalıklı yaprak gerçekten daha sarı/kahverengidir), yalnızca bilgi içindir.",
+    "Arka plan sayılarıyla belirgin bir kısayol görünmüyor (bu, kısayol olmadığını KANITLAMAZ)."
+  ],
+  "oturum_analizi": {
+    "tarihi_olan_goruntu": 0,
+    "toplam": 3505,
+    "not": "EXIF çekim tarihi yok; oturum analizi yapılamadı."
+  }
+}

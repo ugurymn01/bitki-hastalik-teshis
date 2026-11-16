@@ -1,0 +1,10 @@
+﻿sinif_indeksi,turkce_sinif,destek,dogru,duyarlilik_recall,recall_alt_sinir95,recall_ust_sinir95,kesinlik_precision,uyari
+0,Sağlıklı patlıcan yaprağı,13,7,0.5384615384615384,0.2914343243183205,0.7679424569851186,0.6363636363636364,destek < 20: bu sınıfın sonucu istatistiksel olarak zayıf
+1,Epilachna böceği zararı,11,9,0.8181818181818182,0.5230138624217553,0.9486333993289995,0.5625,destek < 20: bu sınıfın sonucu istatistiksel olarak zayıf
+2,Pire böceği zararı,5,4,0.8,0.3755282641185388,0.9637768390302125,0.6666666666666666,destek < 20: bu sınıfın sonucu istatistiksel olarak zayıf
+3,Yaprak piresi zararı,5,5,1.0,0.5655085052479191,1.0,1.0,destek < 20: bu sınıfın sonucu istatistiksel olarak zayıf
+4,Potasyum eksikliği,16,11,0.6875,0.4440393186673406,0.8583556494803894,0.6111111111111112,destek < 20: bu sınıfın sonucu istatistiksel olarak zayıf
+5,Akar zararı,11,7,0.6363636363636364,0.35379677689163724,0.8483377638586862,0.5384615384615384,destek < 20: bu sınıfın sonucu istatistiksel olarak zayıf
+6,Akar ve Epilachna böceği zararı,14,9,0.6428571428571429,0.3876400468214042,0.8365550926279727,1.0,destek < 20: bu sınıfın sonucu istatistiksel olarak zayıf
+7,Azot eksikliği,10,8,0.8,0.49015684672072335,0.9433190520193067,0.6153846153846154,destek < 20: bu sınıfın sonucu istatistiksel olarak zayıf
+8,Azot ve potasyum eksikliği,16,6,0.375,0.18480982554752806,0.613593529020652,0.6,destek < 20: bu sınıfın sonucu istatistiksel olarak zayıf

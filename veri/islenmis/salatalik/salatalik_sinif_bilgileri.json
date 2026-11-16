@@ -1,0 +1,26 @@
+{
+    "sinif_listesi": [
+        "healthy",
+        "k",
+        "n",
+        "n_k"
+    ],
+    "sinif_indeksleri": {
+        "healthy": 0,
+        "k": 1,
+        "n": 2,
+        "n_k": 3
+    },
+    "turkce_sinif_adlari": {
+        "healthy": "Sağlıklı salatalık yaprağı",
+        "k": "Potasyum eksikliği",
+        "n": "Azot eksikliği",
+        "n_k": "Azot ve potasyum eksikliği"
+    },
+    "kategoriler": {
+        "healthy": "saglikli",
+        "k": "besin_eksikligi",
+        "n": "besin_eksikligi",
+        "n_k": "besin_eksikligi"
+    }
+}

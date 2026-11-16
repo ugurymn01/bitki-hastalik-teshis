@@ -1,0 +1,4 @@
+﻿sinif_indeksi,turkce_sinif,destek,dogru,duyarlilik_recall,recall_alt_sinir95,recall_ust_sinir95,kesinlik_precision,uyari
+0,Alternarya yaprak lekesi (alternaria),382,315,0.824607329842932,0.7832907244887897,0.8594600830964993,0.9936908517350158,
+1,Elma mozaik hastalığı (apple mosaic),380,380,1.0,0.9899917049116094,1.0,0.9718670076726342,
+2,Sağlıklı elma yaprağı,158,156,0.9873417721518988,0.955025847724761,0.9965218384078528,0.7358490566037735,

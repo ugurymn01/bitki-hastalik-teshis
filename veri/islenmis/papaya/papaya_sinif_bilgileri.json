@@ -1,0 +1,42 @@
+{
+    "sinif_listesi": [
+        "anthracnose",
+        "bacterialspot",
+        "curl",
+        "healthy",
+        "mealybug",
+        "mite_disease",
+        "mosaic",
+        "ringspot"
+    ],
+    "sinif_indeksleri": {
+        "anthracnose": 0,
+        "bacterialspot": 1,
+        "curl": 2,
+        "healthy": 3,
+        "mealybug": 4,
+        "mite_disease": 5,
+        "mosaic": 6,
+        "ringspot": 7
+    },
+    "turkce_sinif_adlari": {
+        "anthracnose": "Antraknoz (anthracnose)",
+        "bacterialspot": "Bakteriyel yaprak lekesi (bacterial spot)",
+        "curl": "Yaprak kıvırcıklığı (curl)",
+        "healthy": "Sağlıklı papaya yaprağı",
+        "mealybug": "Unlu bit zararı (mealybug)",
+        "mite_disease": "Akar zararı (mite disease)",
+        "mosaic": "Mozaik hastalığı (mosaic)",
+        "ringspot": "Halkalı leke hastalığı (ringspot)"
+    },
+    "kategoriler": {
+        "anthracnose": "hastalik",
+        "bacterialspot": "hastalik",
+        "curl": "hastalik",
+        "healthy": "saglikli",
+        "mealybug": "zararli",
+        "mite_disease": "zararli",
+        "mosaic": "hastalik",
+        "ringspot": "hastalik"
+    }
+}

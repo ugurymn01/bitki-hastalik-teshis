@@ -1,0 +1,8 @@
+﻿sinif_indeksi,turkce_sinif,destek,dogru,duyarlilik_recall,recall_alt_sinir95,recall_ust_sinir95,kesinlik_precision,uyari
+0,Sağlıklı lif kabağı yaprağı,10,1,0.1,0.01787574951572113,0.4041563854975721,0.3333333333333333,destek < 20: bu sınıfın sonucu istatistiksel olarak zayıf
+1,Azot eksikliği,22,20,0.9090909090909091,0.7218461934161421,0.9747051037171622,0.7692307692307693,
+2,Azot ve magnezyum eksikliği,5,4,0.8,0.3755282641185388,0.9637768390302125,1.0,destek < 20: bu sınıfın sonucu istatistiksel olarak zayıf
+3,Kabak tırtılı zararı,5,0,0.0,0.0,0.43449149475208104,0.0,destek < 20: bu sınıfın sonucu istatistiksel olarak zayıf
+4,Kabak yaprak yiyen böcek zararı,12,9,0.75,0.46768966087934005,0.9110599603710386,0.45,destek < 20: bu sınıfın sonucu istatistiksel olarak zayıf
+5,Kabak yaprak yiyen böcek ve böcek yumurta kümesi zararı,6,2,0.3333333333333333,0.09676933255921683,0.7000116786584712,0.6666666666666666,destek < 20: bu sınıfın sonucu istatistiksel olarak zayıf
+6,Kabak yaprak yiyen böcek ve akar zararı,4,3,0.75,0.3006360524426366,0.9544139373553637,0.42857142857142855,destek < 20: bu sınıfın sonucu istatistiksel olarak zayıf

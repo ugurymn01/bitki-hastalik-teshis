@@ -1,0 +1,21 @@
+{
+  "plant_id": "narenciye",
+  "secim_kriterleri": {
+    "uzanti": ".png",
+    "boyut": [
+      256,
+      256
+    ],
+    "haric_siniflar": [
+      "Melanose"
+    ]
+  },
+  "toplam_satir_sayisi": 594,
+  "bolum_sayilari": {
+    "dogrulama": 91,
+    "egitim": 415,
+    "test": 88
+  },
+  "bolunme_csv_yolu": "veri\\islenmis\\narenciye\\narenciye_grup_tabanli_bolumler.csv",
+  "dry_run": false
+}

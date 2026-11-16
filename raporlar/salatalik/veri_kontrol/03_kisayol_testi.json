@@ -1,0 +1,158 @@
+{
+  "genel": {
+    "ornek_sayisi": 249,
+    "sinif_sayisi": 4,
+    "sans_duzeyi": 0.25,
+    "cogunluk_sinifi_orani": 0.357429718875502,
+    "kenar": {
+      "dogruluk": 0.4779116465863454,
+      "dengeli_dogruluk": 0.5019273315476398,
+      "fark": 0.2519273315476398,
+      "risk": "yüksek"
+    },
+    "tum_goruntu": {
+      "dogruluk": 0.5421686746987951,
+      "dengeli_dogruluk": 0.5536555988450969,
+      "fark": 0.30365559884509685,
+      "risk": "yüksek"
+    },
+    "dengeli_dogruluk": 0.5019273315476398,
+    "fark": 0.2519273315476398,
+    "risk": "yüksek",
+    "grup_duyarli": true
+  },
+  "sinif_bazli": [
+    {
+      "sinif": "Azot eksikliği",
+      "destek": 89,
+      "recall_yalniz_kenar_sayilariyla": 0.42696629213483145
+    },
+    {
+      "sinif": "Azot ve potasyum eksikliği",
+      "destek": 76,
+      "recall_yalniz_kenar_sayilariyla": 0.47368421052631576
+    },
+    {
+      "sinif": "Potasyum eksikliği",
+      "destek": 50,
+      "recall_yalniz_kenar_sayilariyla": 0.46
+    },
+    {
+      "sinif": "Sağlıklı salatalık yaprağı",
+      "destek": 34,
+      "recall_yalniz_kenar_sayilariyla": 0.6470588235294118
+    }
+  ],
+  "yuksek_riskli_cift_sayisi": 0,
+  "en_ayrisan_ciftler": [
+    {
+      "sinif_a": "Azot ve potasyum eksikliği",
+      "sinif_b": "Sağlıklı salatalık yaprağı",
+      "n_a": 76,
+      "n_b": 34,
+      "dengeli_dogruluk": 0.8003095975232198,
+      "dengeli_dogruluk_tum_goruntu": 0.8034055727554179,
+      "risk": "orta",
+      "not": ""
+    },
+    {
+      "sinif_a": "Potasyum eksikliği",
+      "sinif_b": "Sağlıklı salatalık yaprağı",
+      "n_a": 50,
+      "n_b": 34,
+      "dengeli_dogruluk": 0.7476470588235294,
+      "dengeli_dogruluk_tum_goruntu": 0.7429411764705882,
+      "risk": "düşük",
+      "not": ""
+    },
+    {
+      "sinif_a": "Azot eksikliği",
+      "sinif_b": "Sağlıklı salatalık yaprağı",
+      "n_a": 89,
+      "n_b": 34,
+      "dengeli_dogruluk": 0.721083939193655,
+      "dengeli_dogruluk_tum_goruntu": 0.7232319894249835,
+      "risk": "düşük",
+      "not": ""
+    },
+    {
+      "sinif_a": "Azot eksikliği",
+      "sinif_b": "Potasyum eksikliği",
+      "n_a": 89,
+      "n_b": 50,
+      "dengeli_dogruluk": 0.7176404494382023,
+      "dengeli_dogruluk_tum_goruntu": 0.7432584269662921,
+      "risk": "düşük",
+      "not": ""
+    },
+    {
+      "sinif_a": "Azot eksikliği",
+      "sinif_b": "Azot ve potasyum eksikliği",
+      "n_a": 89,
+      "n_b": 76,
+      "dengeli_dogruluk": 0.6201212300413956,
+      "dengeli_dogruluk_tum_goruntu": 0.710156712004731,
+      "risk": "düşük",
+      "not": ""
+    },
+    {
+      "sinif_a": "Azot ve potasyum eksikliği",
+      "sinif_b": "Potasyum eksikliği",
+      "n_a": 76,
+      "n_b": 50,
+      "dengeli_dogruluk": 0.6123684210526316,
+      "dengeli_dogruluk_tum_goruntu": 0.6984210526315789,
+      "risk": "düşük",
+      "not": ""
+    }
+  ],
+  "ozellikler": [
+    "tum_gri_ortalama",
+    "tum_gri_std",
+    "tum_koyu_disi_oran",
+    "tum_acik_oran",
+    "tum_kirmizi",
+    "tum_yesil",
+    "tum_mavi",
+    "tum_doygunluk",
+    "kenar_gri_ortalama",
+    "kenar_gri_std",
+    "kenar_koyu_disi_oran",
+    "kenar_acik_oran",
+    "kenar_kirmizi",
+    "kenar_yesil",
+    "kenar_mavi",
+    "kenar_doygunluk"
+  ],
+  "uyarilar": [],
+  "yorum": [
+    "Yalnızca görüntünün DÖRT KÖŞESİNİN (arka plan) genel parlaklık/renk sayılarıyla çalışan basit bir program dengeli doğrulukta %50.2 elde etti (şans düzeyi %25.0). Kısayol riski: yüksek.",
+    "Tüm görüntünün sayılarıyla (yaprak dahil) %55.4: bu kısmen meşru olabilir (hastalıklı yaprak gerçekten daha sarı/kahverengidir), yalnızca bilgi içindir."
+  ],
+  "oturum_analizi": {
+    "tarihi_olan_goruntu": 203,
+    "toplam": 249,
+    "aylar_sinif_bazli": {
+      "Azot eksikliği": {
+        "2023-05": 89
+      },
+      "Azot ve potasyum eksikliği": {
+        "2023-05": 76
+      },
+      "Potasyum eksikliği": {
+        "2023-05": 24
+      },
+      "Sağlıklı salatalık yaprağı": {
+        "2023-05": 14
+      }
+    },
+    "metadata_eksik_oran_sinif_bazli": {
+      "Azot eksikliği": 0.0,
+      "Azot ve potasyum eksikliği": 0.0,
+      "Potasyum eksikliği": 0.52,
+      "Sağlıklı salatalık yaprağı": 0.5882352941176471
+    },
+    "ayrik_donemli_ciftler": [],
+    "metadata_eksikligi_sinifa_bagli": true
+  }
+}

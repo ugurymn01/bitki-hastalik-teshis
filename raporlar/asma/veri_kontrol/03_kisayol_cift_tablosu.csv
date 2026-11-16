@@ -1,0 +1,7 @@
+﻿sinif_a,sinif_b,n_a,n_b,dengeli_dogruluk,dengeli_dogruluk_tum_goruntu,risk,not
+Asma Mildiyösü,Bakteriyel Yaprak Lekesi,965,98,0.9375806281061647,0.9018663423918791,yüksek,
+Bakteriyel Yaprak Lekesi,Sağlıklı Yaprak,98,617,0.922568054774584,0.9064515595541296,yüksek,
+Asma Küllemesi,Sağlıklı Yaprak,390,617,0.9091426671653576,0.8621057224784939,yüksek,
+Asma Mildiyösü,Sağlıklı Yaprak,965,617,0.8957255985421688,0.9072698415364332,orta,
+Asma Küllemesi,Bakteriyel Yaprak Lekesi,390,98,0.86716378859236,0.9386708529565673,orta,
+Asma Küllemesi,Asma Mildiyösü,390,965,0.8442805898764447,0.9186661352464461,orta,

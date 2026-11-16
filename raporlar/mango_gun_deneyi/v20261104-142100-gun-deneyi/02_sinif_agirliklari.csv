@@ -1,0 +1,9 @@
+﻿sinif_indeksi,sinif,turkce_sinif,egitim_goruntu_sayisi,sinif_agirligi,egitimde_kullanildi
+0,healthy,Sağlıklı mango yaprağı,425,0.8632352941176471,True
+1,anthracnose,Antraknoz,385,0.952922077922078,True
+2,bacterial_canker,Bakteriyel kanser,425,0.8632352941176471,True
+3,cutting_weevil,Yaprak kesici böcek (cutting weevil),424,0.8652712264150944,True
+4,die_back,Sürgün kuruması (die back),326,1.125383435582822,True
+5,gall_midge,Gal sineği (gall midge),425,0.8632352941176471,True
+6,powdery_mildew,Külleme,281,1.3056049822064058,True
+7,sooty_mould,Is küfü,244,1.5035860655737705,True

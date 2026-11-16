@@ -1,0 +1,183 @@
+{
+  "genel": {
+    "ornek_sayisi": 1785,
+    "sinif_sayisi": 9,
+    "sans_duzeyi": 0.1111111111111111,
+    "cogunluk_sinifi_orani": 0.12380952380952381,
+    "kenar": {
+      "dogruluk": 0.4392156862745098,
+      "dengeli_dogruluk": 0.43618352807587246,
+      "fark": 0.32507241696476136,
+      "risk": "yüksek"
+    },
+    "tum_goruntu": {
+      "dogruluk": 0.7210084033613445,
+      "dengeli_dogruluk": 0.7191719656819666,
+      "fark": 0.6080608545708555,
+      "risk": "yüksek"
+    },
+    "dengeli_dogruluk": 0.43618352807587246,
+    "fark": 0.32507241696476136,
+    "risk": "yüksek",
+    "grup_duyarli": true
+  },
+  "sinif_bazli": [
+    {
+      "sinif": "Azot Eksikliği (N)",
+      "destek": 199,
+      "recall_yalniz_kenar_sayilariyla": 0.4271356783919598
+    },
+    {
+      "sinif": "Bor Eksikliği (B)",
+      "destek": 196,
+      "recall_yalniz_kenar_sayilariyla": 0.42857142857142855
+    },
+    {
+      "sinif": "Demir Eksikliği (Fe)",
+      "destek": 197,
+      "recall_yalniz_kenar_sayilariyla": 0.3147208121827411
+    },
+    {
+      "sinif": "Fosfor Eksikliği (P)",
+      "destek": 221,
+      "recall_yalniz_kenar_sayilariyla": 0.5203619909502263
+    },
+    {
+      "sinif": "Kalsiyum Eksikliği (Ca)",
+      "destek": 198,
+      "recall_yalniz_kenar_sayilariyla": 0.3888888888888889
+    },
+    {
+      "sinif": "Magnezyum Eksikliği (Mg)",
+      "destek": 186,
+      "recall_yalniz_kenar_sayilariyla": 0.27956989247311825
+    },
+    {
+      "sinif": "Manganez Eksikliği (Mn)",
+      "destek": 192,
+      "recall_yalniz_kenar_sayilariyla": 0.34375
+    },
+    {
+      "sinif": "Potasyum Eksikliği (K)",
+      "destek": 196,
+      "recall_yalniz_kenar_sayilariyla": 0.3826530612244898
+    },
+    {
+      "sinif": "Sağlıklı Kahve Yaprağı",
+      "destek": 200,
+      "recall_yalniz_kenar_sayilariyla": 0.84
+    }
+  ],
+  "yuksek_riskli_cift_sayisi": 7,
+  "en_ayrisan_ciftler": [
+    {
+      "sinif_a": "Demir Eksikliği (Fe)",
+      "sinif_b": "Sağlıklı Kahve Yaprağı",
+      "n_a": 197,
+      "n_b": 200,
+      "dengeli_dogruluk": 0.9797715736040609,
+      "dengeli_dogruluk_tum_goruntu": 0.9721954314720812,
+      "risk": "yüksek",
+      "not": ""
+    },
+    {
+      "sinif_a": "Potasyum Eksikliği (K)",
+      "sinif_b": "Sağlıklı Kahve Yaprağı",
+      "n_a": 196,
+      "n_b": 200,
+      "dengeli_dogruluk": 0.9618877551020408,
+      "dengeli_dogruluk_tum_goruntu": 0.9873979591836735,
+      "risk": "yüksek",
+      "not": ""
+    },
+    {
+      "sinif_a": "Azot Eksikliği (N)",
+      "sinif_b": "Sağlıklı Kahve Yaprağı",
+      "n_a": 199,
+      "n_b": 200,
+      "dengeli_dogruluk": 0.9498743718592965,
+      "dengeli_dogruluk_tum_goruntu": 0.9824874371859296,
+      "risk": "yüksek",
+      "not": ""
+    },
+    {
+      "sinif_a": "Fosfor Eksikliği (P)",
+      "sinif_b": "Sağlıklı Kahve Yaprağı",
+      "n_a": 221,
+      "n_b": 200,
+      "dengeli_dogruluk": 0.9403506787330317,
+      "dengeli_dogruluk_tum_goruntu": 0.9924999999999999,
+      "risk": "yüksek",
+      "not": ""
+    },
+    {
+      "sinif_a": "Kalsiyum Eksikliği (Ca)",
+      "sinif_b": "Sağlıklı Kahve Yaprağı",
+      "n_a": 198,
+      "n_b": 200,
+      "dengeli_dogruluk": 0.9245707070707071,
+      "dengeli_dogruluk_tum_goruntu": 0.9798989898989898,
+      "risk": "yüksek",
+      "not": ""
+    },
+    {
+      "sinif_a": "Magnezyum Eksikliği (Mg)",
+      "sinif_b": "Sağlıklı Kahve Yaprağı",
+      "n_a": 186,
+      "n_b": 200,
+      "dengeli_dogruluk": 0.924489247311828,
+      "dengeli_dogruluk_tum_goruntu": 0.9848118279569893,
+      "risk": "yüksek",
+      "not": ""
+    },
+    {
+      "sinif_a": "Manganez Eksikliği (Mn)",
+      "sinif_b": "Sağlıklı Kahve Yaprağı",
+      "n_a": 192,
+      "n_b": 200,
+      "dengeli_dogruluk": 0.9232291666666668,
+      "dengeli_dogruluk_tum_goruntu": 0.9796875,
+      "risk": "yüksek",
+      "not": ""
+    },
+    {
+      "sinif_a": "Bor Eksikliği (B)",
+      "sinif_b": "Sağlıklı Kahve Yaprağı",
+      "n_a": 196,
+      "n_b": 200,
+      "dengeli_dogruluk": 0.8811224489795919,
+      "dengeli_dogruluk_tum_goruntu": 0.9822448979591837,
+      "risk": "orta",
+      "not": ""
+    }
+  ],
+  "ozellikler": [
+    "tum_gri_ortalama",
+    "tum_gri_std",
+    "tum_koyu_disi_oran",
+    "tum_acik_oran",
+    "tum_kirmizi",
+    "tum_yesil",
+    "tum_mavi",
+    "tum_doygunluk",
+    "kenar_gri_ortalama",
+    "kenar_gri_std",
+    "kenar_koyu_disi_oran",
+    "kenar_acik_oran",
+    "kenar_kirmizi",
+    "kenar_yesil",
+    "kenar_mavi",
+    "kenar_doygunluk"
+  ],
+  "uyarilar": [],
+  "yorum": [
+    "Yalnızca görüntünün DÖRT KÖŞESİNİN (arka plan) genel parlaklık/renk sayılarıyla çalışan basit bir program dengeli doğrulukta %43.6 elde etti (şans düzeyi %11.1). Kısayol riski: yüksek.",
+    "Tüm görüntünün sayılarıyla (yaprak dahil) %71.9: bu kısmen meşru olabilir (hastalıklı yaprak gerçekten daha sarı/kahverengidir), yalnızca bilgi içindir.",
+    "Yalnızca arka plan sayılarıyla %90 ve üzeri ayrışan sınıf çiftleri var: Demir Eksikliği (Fe)/Sağlıklı Kahve Yaprağı (%98), Potasyum Eksikliği (K)/Sağlıklı Kahve Yaprağı (%96), Azot Eksikliği (N)/Sağlıklı Kahve Yaprağı (%95). Bu çiftlerde yüksek model doğruluğu hastalık/zararlı bilgisinden değil çekim koşulundan gelebilir."
+  ],
+  "oturum_analizi": {
+    "tarihi_olan_goruntu": 0,
+    "toplam": 1785,
+    "not": "EXIF çekim tarihi yok; oturum analizi yapılamadı."
+  }
+}

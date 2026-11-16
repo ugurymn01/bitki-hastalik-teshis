@@ -1,0 +1,46 @@
+{
+    "sinif_listesi": [
+        "healthy",
+        "eb",
+        "fb",
+        "jas",
+        "k",
+        "mit",
+        "mit_eb",
+        "n",
+        "n_k"
+    ],
+    "sinif_indeksleri": {
+        "healthy": 0,
+        "eb": 1,
+        "fb": 2,
+        "jas": 3,
+        "k": 4,
+        "mit": 5,
+        "mit_eb": 6,
+        "n": 7,
+        "n_k": 8
+    },
+    "turkce_sinif_adlari": {
+        "healthy": "Sağlıklı patlıcan yaprağı",
+        "eb": "Epilachna böceği zararı",
+        "fb": "Pire böceği zararı",
+        "jas": "Yaprak piresi zararı",
+        "k": "Potasyum eksikliği",
+        "mit": "Akar zararı",
+        "mit_eb": "Akar ve Epilachna böceği zararı",
+        "n": "Azot eksikliği",
+        "n_k": "Azot ve potasyum eksikliği"
+    },
+    "kategoriler": {
+        "healthy": "saglikli",
+        "eb": "zararli",
+        "fb": "zararli",
+        "jas": "zararli",
+        "k": "besin_eksikligi",
+        "mit": "zararli",
+        "mit_eb": "zararli",
+        "n": "besin_eksikligi",
+        "n_k": "besin_eksikligi"
+    }
+}
