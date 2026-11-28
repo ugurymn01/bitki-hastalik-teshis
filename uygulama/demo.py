@@ -210,14 +210,63 @@ def main():
             if sonuc.get("uyari"):
                 st.markdown(f'<div class="uyari">{html.escape(sonuc["uyari"])}</div>', unsafe_allow_html=True)
 
+
+            durum = durum_belirle(sonuc)
+
+            st.caption(
+                "Model güven skoru, teşhisin doğru olduğunu garanti etmez."
+            )
+
+
+            durum = durum_belirle(sonuc)
+
+
             st.subheader("Bakım önerisi")
-            satir = bilgi_satiri(pid, sonuc["tahmin_sinif_adi"])
-            if satir is None:
-                st.markdown('<div class="oneri-yok">Bu teşhis için doğrulanmış bakım önerisi henüz eklenmedi.</div>',
-                            unsafe_allow_html=True)
+
+            if durum == "emindegil":
+                st.warning(
+                    "Model güvenilir bir tahmin oluşturamadı. "
+                    "Bir ziraat uzmanına danışın."
+                )
+
+            elif durum == "sinirda":
+                st.warning(
+                    "Tahmin karar eşiğine yakın. "
+                    "Yaprağı farklı bir açıdan tekrar fotoğraflayın."
+                )
+
+            elif not aktif:
+                st.warning(
+                    "Bu model deneysel aşamadadır. "
+                    "Hastalığa özel bakım önerisi sunulmamaktadır."
+                )
+
+            elif sonuc.get("uyari"):
+                st.warning(
+                    "Model sonucunda uyarı bulunduğu için "
+                    "bakım önerisi gösterilmiyor."
+                )
+
             else:
-                st.markdown(f"**Belirti:** {satir['belirti']}\n\n**Önerilen uygulama:** {satir['onerilen_uygulama']}\n\n"
-                            f"**Dikkat:** {satir['dikkat_notu']}\n\n*Kaynak: {satir['kaynak']}*")
+                satir = bilgi_satiri(
+                    pid, sonuc["tahmin_sinif_adi"]
+                )
+
+                if satir is None:
+                    st.info("Bu sınıf için bakım önerisi bulunamadı.")
+
+                else:
+                    st.info(
+                        "Bu bilgiler taslak bakım bilgileridir. "
+                        "Uzman doğrulaması gerektirir."
+                    )
+
+                    st.markdown(
+                        f"**Belirti:** {satir['belirti']}\n\n"
+                        f"**Önerilen uygulama:** {satir['onerilen_uygulama']}\n\n"
+                        f"**Dikkat:** {satir['dikkat_notu']}\n\n"
+                        f"*Kaynak: {satir['kaynak']}*"
+                    )
 
     st.markdown('<div class="altbilgi">Bu bir araştırma prototipidir. Sonuçlar bir ziraat uzmanının yerini tutmaz.</div>',
                 unsafe_allow_html=True)
